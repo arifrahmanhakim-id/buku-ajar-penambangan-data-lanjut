@@ -1,0 +1,8 @@
+indeks Rand yang disesuaikan, 1 = sama persis dengan kelompok aslinya
+
+cara             bulat   sabit  lonjong
+k-means           0.99    0.26     0.99
+Ward              0.99    0.20     0.47
+Gaussian          0.99    0.49     0.99
+DBSCAN            0.98    1.00     0.83
+HDBSCAN           0.96    0.99     0.71

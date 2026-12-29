@@ -1,0 +1,12 @@
+simpul 7, tautan 8, kepadatan 0.381, diameter 4, jarak rata-rata 2.190
+
+simpul derajat  antara  kedekatan  vektor eigen  PageRank  pengelompokan
+   A       2      0.0     0.400        0.335      0.127       1.000
+   B       2      0.0     0.400        0.335      0.127       1.000
+   C       3      8.0     0.545        0.450      0.183       0.333
+   D       2      9.0     0.600        0.384      0.125       0.000
+   E       3      8.0     0.545        0.450      0.183       0.333
+   F       2      0.0     0.400        0.335      0.127       1.000
+   G       2      0.0     0.400        0.335      0.127       1.000
+
+modularitas ABC | DEFG = 0.367, semua satu kelompok = 0.000

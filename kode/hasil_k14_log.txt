@@ -1,0 +1,17 @@
+kasus       kegiatan       waktu
+ C001         Ajukan 05-02 11:30
+ C001 Periksa berkas 05-02 20:10
+ C001    Setuju wali 06-02 15:26
+ C001   Cek keuangan 06-02 16:49
+ C001 Setuju kaprodi 06-02 20:17
+ C001   Terbit surat 07-02 04:18
+
+kasus 500, kejadian 3344, kegiatan 8, jalur berbeda 23
+singkatan A Ajukan, P Periksa berkas, B Perbaiki berkas, K Cek keuangan 
+          W Setuju wali, S Setuju kaprodi, T Tolak, Z Terbit surat
+  A P K W S Z         183   kumulatif 37%
+  A P W K S Z         125   kumulatif 62%
+  A P B P K W S Z      56   kumulatif 73%
+  A P B P W K S Z      37   kumulatif 80%
+  A P K W T            21   kumulatif 84%
+  A P W S Z            16   kumulatif 88%

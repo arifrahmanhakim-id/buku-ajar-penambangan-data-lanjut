@@ -1,0 +1,9 @@
+simpul 37700, tautan 289003, derajat median 6, rata-rata 15.3, terbesar 9458
+1% pengembang teratas memegang 26% ujung tautan
+
+bagian simpul yang masih terhubung dalam komponen terbesar
+dihapus                  0%      1%      5%     10%     20%
+acak                   1.00    1.00    0.99    0.98    0.96
+derajat terbesar       1.00    0.91    0.82    0.73    0.48
+jaringan undian*       1.00    1.00    1.00    1.00    1.00
+* tautan diundi, simpul berderajat terbesar dihapus lebih dahulu

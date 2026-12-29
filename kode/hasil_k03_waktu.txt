@@ -1,0 +1,12 @@
+dilatih sampai Agustus 2016 (12857 jam), dipakai September 2016 - Februari 2017 (4274 jam)
+
+lipatan acak         galat mutlak 16.3
+lipatan berurutan    galat mutlak 77.0
+kenyataan            galat mutlak 69.4
+
+lipatan berurutan pada 12 bulan:
+  1  latih bulan 1-2, uji bulan 3-4
+  2  latih bulan 1-4, uji bulan 5-6
+  3  latih bulan 1-6, uji bulan 7-8
+  4  latih bulan 1-8, uji bulan 9-10
+  5  latih bulan 1-10, uji bulan 11-12

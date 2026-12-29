@@ -1,0 +1,5 @@
+rata-rata orang yang tahu dari 34, 3.000 simulasi
+penyebar awal              p=0.05  p=0.10  p=0.20
+dua derajat terbesar [33, 0]    3.9     6.4    13.2   
+0 dan 2, bertetangga [0, 2]     3.4     5.4    11.3   
+dua derajat terkecil [26, 11]   2.3     2.9     6.1   

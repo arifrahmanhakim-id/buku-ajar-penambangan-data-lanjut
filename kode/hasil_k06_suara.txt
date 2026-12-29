@@ -1,0 +1,13 @@
+pemilih   p=0.45   p=0.60   p=0.70
+      1    0.450    0.600    0.700
+      3    0.425    0.648    0.784
+      5    0.407    0.683    0.837
+     11    0.367    0.753    0.922
+     25    0.306    0.846    0.983
+    101    0.156    0.979    1.000
+
+25 pemilih dengan p=0.70, sebagian menyalin satu pemimpin (200.000 simulasi)
+peluang menyalin 0    ketepatan 0.982
+peluang menyalin 0.3  ketepatan 0.838
+peluang menyalin 0.6  ketepatan 0.702
+peluang menyalin 1    ketepatan 0.701

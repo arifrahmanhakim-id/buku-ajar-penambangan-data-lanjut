@@ -1,0 +1,9 @@
+asli        Makanannya enak BGT!!! tapi pelayanannya gak ramah, saya menunggu 45 menit di http://contoh.id
+bersih      makanannya enak bgt tapi pelayanannya gak ramah saya menunggu menit di
+token       makanannya enak bgt tapi pelayanannya gak ramah saya menunggu menit di
+baku        makanannya enak banget tapi pelayanannya tidak ramah saya menunggu menit di
+tanpa buang makanannya enak banget tapi pelayanannya tidak ramah menunggu menit
+kata dasar  makan enak banget tapi layan tidak ramah tunggu menit
+
+data latih NusaX: 500 teks, 11526 token
+kosakata asli 2741, sesudah kata baku 2739, sesudah kata dasar 2087

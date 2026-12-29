@@ -1,0 +1,7 @@
+kata ulasan yang punya vektor 93.4%
+
+F1 makro menurut banyaknya data latih
+fitur                          50    150    600
+TF-IDF                      0.516  0.604  0.755
+rata-rata vektor            0.552  0.724  0.765
+rata-rata berbobot IDF      0.530  0.700  0.730

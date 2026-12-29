@@ -1,0 +1,7 @@
+kolom sebelum 17 dan sesudah 45
+tanpa kategori  F1 0.741
+dengan kategori F1 0.750
+
+2.000 kolom acak tanpa hubungan dengan kelas, akurasi yang wajar 0.50
+fitur dipilih sebelum data dibagi    0.83
+fitur dipilih di dalam setiap lipatan 0.44

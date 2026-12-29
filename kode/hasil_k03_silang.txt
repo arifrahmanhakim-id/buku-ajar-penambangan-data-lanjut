@@ -1,0 +1,8 @@
+F1 lima lipatan: 0.778 0.757 0.716 0.723 0.731
+rata-rata 0.741, simpangan 0.026
+
+lipatan  dilatih  rata-rata F1  simpangan antarlipatan
+    2      2212        0.737           0.027
+    5      3539        0.741           0.026
+   10      3981        0.742           0.023
+   20      4202        0.741           0.033

@@ -1,0 +1,10 @@
+tebakan awal 18.0  MSE 35.20
+putaran 1: sisa [-8. -6.  2.  6.  6.], batas x < 2.5
+   tambahan [-7.   -7.    4.67  4.67  4.67]
+   tebakan [14.5  14.5  20.33 20.33 20.33]  MSE 10.70
+putaran 2: sisa [-4.5  -2.5  -0.33  3.67  3.67], batas x < 3.5
+   tambahan [-2.44 -2.44 -2.44  3.67  3.67]
+   tebakan [13.28 13.28 19.11 22.17 22.17]  MSE 3.98
+putaran 3: sisa [-3.28 -1.28  0.89  1.83  1.83], batas x < 2.5
+   tambahan [-2.28 -2.28  1.52  1.52  1.52]
+   tebakan [12.14 12.14 19.87 22.93 22.93]  MSE 1.38

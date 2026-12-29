@@ -1,0 +1,25 @@
+latih 600 {'negative': 230, 'positive': 227, 'neutral': 143}
+uji   400 {'negative': 153, 'positive': 151, 'neutral': 96} 
+
+cara                             akurasi  F1 makro
+kamus 22 kata                      0.547     0.544
+Naive Bayes, hitungan kata         0.725     0.683
+regresi logistik, TF-IDF kata      0.772     0.742
+SVM, TF-IDF kata                   0.780     0.750
+SVM, kata dan potongan huruf       0.787     0.772
+
+baris = sebenarnya, kolom = tebakan
+          negative  neutral  positive
+negative       125       17        11
+neutral         25       59        12
+positive        17        3       131
+
+negative  tidak, kurang, saja, ini, kecewa, sudah, sekarang, kotor
+neutral   bekerja, traveloka, membohongi, tolong, kemarin, diberikan, tokopedia, warung
+positive  enak, cocok, sangat, dan, buat, banget, nyaman, pas
+
+contoh kekeliruan
+  [negative -> neutral] Memang lemah kita ini aku juga penakut sebenarnya
+  [negative -> neutral] Saya kapok menggunakan jasa lion air
+  [neutral -> negative] Untuk daerah banda aceh dan sekitarnya masih lancar, tidak ada gangguan sama sekali.
+  [negative -> neutral] Emosi dengan gojek yang selalu nyasar kalau mau ke rumah saya.

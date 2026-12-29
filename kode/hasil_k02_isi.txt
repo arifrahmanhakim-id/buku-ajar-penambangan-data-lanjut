@@ -1,0 +1,5 @@
+cara                   celah 1 jam  celah 24 jam   (rata-rata galat mutlak)
+rata-rata                     22.3          21.4
+nilai terakhir                 5.3          13.6
+garis lurus                    3.4          15.0
+tetangga terdekat              8.1           8.3

@@ -1,0 +1,10 @@
+1000 teks, 645 kata
+
+topik 1 (125 teks, negatif 0.40): cukup, harga, makanan, rasa, mahal, pelayanan
+topik 2 (318 teks, negatif 0.58): mau, sampai, banget, marah, indosat, sekarang
+topik 3 (204 teks, negatif 0.23): tempat, malam, pemandangan, bagus, kota, makanan
+topik 4 (154 teks, negatif 0.17): enak, tempatnya, makan, banget, sini, buat
+topik 5 ( 74 teks, negatif 0.64): orang, sulit, melihat, jalan, bukan, semua
+topik 6 (125 teks, negatif 0.22): goreng, ayam, nasi, makan, pedas, sambal
+
+teks paling khas topik 1: Dengan harga yang murah pelayanan lion air cukup baik

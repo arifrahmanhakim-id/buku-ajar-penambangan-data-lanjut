@@ -1,0 +1,12 @@
+latih 24846 jam, uji 8499 jam
+
+penyajian            kolom     MAE      R2
+tanpa jam               1     46.1  -0.022
+jam sebagai angka       1     43.8   0.068
+sinus dan kosinus       2     40.8   0.196
+24 kolom biner         24     40.7   0.209
+
+rata-rata ozon pukul 0 = 39, pukul 6 = 24, pukul 15 = 102, pukul 23 = 44
+jarak pukul 23 ke 0: 0.26
+jarak pukul 0 ke 1: 0.26
+jarak pukul 0 ke 12: 2.00

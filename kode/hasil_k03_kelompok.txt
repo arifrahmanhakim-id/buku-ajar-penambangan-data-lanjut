@@ -1,0 +1,3 @@
+label diundi, jadi akurasi yang jujur sekitar 0.50
+lipatan acak        0.94
+lipatan per orang   0.49

@@ -1,0 +1,5 @@
+minum    sasaran 1, u.v = 0.220, peluang 0.555, vektor baru [0.511 0.145]
+meja     sasaran 0, u.v = 0.110, peluang 0.527, vektor baru [ 0.168 -0.253]
+langit   sasaran 0, u.v = 0.070, peluang 0.517, vektor baru [-0.229  0.548]
+gradien v [-0.072  0.16 ], vektor kucing baru [0.536 0.12 ]
+kerugian 2.068 menjadi 1.947

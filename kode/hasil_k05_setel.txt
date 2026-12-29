@@ -1,0 +1,9 @@
+F1 validasi pada kisi
+   C     gamma 0.001   0.01    0.1
+  0.1         0.022   0.664  0.647
+    1         0.667   0.686  0.703
+   10         0.690   0.717  0.689
+  100         0.719   0.724  0.671
+bawaan           F1 uji 0.709
+kisi, 12 calon   F1 uji 0.715   C=100, gamma=0.01
+acak, 12 calon   F1 uji 0.711   C=6.43, gamma=0.0123

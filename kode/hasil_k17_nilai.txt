@@ -1,0 +1,7 @@
+anggota  rata-rata diterima  faktor  nilai akhir
+Ani             4.67         1.10       92.4
+Budi            4.00         1.00       84.0
+Citra           5.00         1.10       92.4
+Dodi            2.33         0.80       67.2
+
+nilai rubrik kelompok 83.20

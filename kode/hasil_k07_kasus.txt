@@ -1,0 +1,16 @@
+1. memilih model dengan validasi silang pada data latih (PR-AUC)
+   regresi logistik  0.837
+   random forest     0.837
+2. regresi logistik pada data uji: ROC-AUC 0.888, PR-AUC 0.845
+3. bila pembimbing hanya sanggup menemui sebagian mahasiswa
+    50 teratas:  50 benar putus kuliah, presisi 1.00, recall 0.14, lift 3.12
+   100 teratas:  99 benar putus kuliah, presisi 0.99, recall 0.28, lift 3.08
+   200 teratas: 186 benar putus kuliah, presisi 0.93, recall 0.52, lift 2.90
+   300 teratas: 243 benar putus kuliah, presisi 0.81, recall 0.68, lift 2.52
+4. penurunan PR-AUC bila kolom diacak
+   mk_lulus 0.409, mk_ambil 0.098, ukt_lunas 0.091, usia 0.017
+5. recall pada 300 teratas menurut kelompok
+   perempuan   mahasiswa  728, putus kuliah 27%, ditemukan 0.62
+   laki-laki   mahasiswa  378, putus kuliah 42%, ditemukan 0.76
+   usia < 25   mahasiswa  845, putus kuliah 25%, ditemukan 0.58
+   usia >= 25  mahasiswa  261, putus kuliah 56%, ditemukan 0.83

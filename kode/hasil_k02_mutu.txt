@@ -1,0 +1,14 @@
+35064 jam, 2013-03-01 sampai 2017-02-28
+
+kolom   kosong  persen   celah terpanjang (jam)
+PM2.5      925    2.6%       343
+SO2        935    2.7%       343
+NO2       1023    2.9%       343
+CO        1776    5.1%       343
+O3        1719    4.9%       343
+TEMP        20    0.1%         6
+
+PM2.5: kuartil 22, 58, 114; IQR 92; rata-rata 82.8; simpangan 82.1
+batas IQR 252.0 menandai 1624 jam (4.8%)
+batas 3 simpangan 329.2 menandai 591 jam (1.7%)
+bagian jam yang ditandai IQR pada Januari 6.5% dan Agustus 0.1%

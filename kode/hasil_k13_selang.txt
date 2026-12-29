@@ -1,0 +1,11 @@
+galat mutlak kuantil 90% dari 1089 hari: 43.1
+
+selang              cakupan   setengah lebar   Mei-Agustus   bulan lain
+lebar tetap          89.0%         43.1            74.8%        96.3%
+60 hari terakhir     88.2%         42.4            83.7%        90.5%
+
+contoh empat hari
+  29-07-2016  ramalan 105.6  selang  46.4 sampai 164.8  nyatanya 133.4
+  30-07-2016  ramalan 112.1  selang  52.9 sampai 171.3  nyatanya  77.2
+  31-07-2016  ramalan 107.5  selang  48.3 sampai 166.7  nyatanya  75.3
+  01-08-2016  ramalan 103.1  selang  43.9 sampai 162.3  nyatanya 105.6

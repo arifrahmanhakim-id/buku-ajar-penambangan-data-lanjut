@@ -1,0 +1,21 @@
+log kecil ABCD, ACBD, AED
+    A   B   C   D   E
+A   #  ->  ->   #  ->
+B  <-   #  ||  ->   #
+C  <-  ||   #  ->   #
+D   #  <-  <-   #  <-
+E  <-   #   #  ->   #
+
+log cuti akademik          a>b   b>a  ketergantungan
+Ajukan > Periksa berkas             500     0      1.00
+Setuju kaprodi > Terbit surat       449     0      1.00
+Periksa berkas > Cek keuangan       289     0      1.00
+Cek keuangan > Setuju wali          289   190      0.21
+Setuju wali > Setuju kaprodi        275     0      1.00
+Periksa berkas > Setuju wali        211     0      1.00
+Periksa berkas > Perbaiki berkas    208   208      0.00
+Perbaiki berkas > Periksa berkas    208   208      0.00
+Setuju wali > Cek keuangan          190   289     -0.21
+Cek keuangan > Setuju kaprodi       174     0      0.99
+Setuju wali > Tolak                  35     0      0.97
+Cek keuangan > Tolak                 16     0      0.94

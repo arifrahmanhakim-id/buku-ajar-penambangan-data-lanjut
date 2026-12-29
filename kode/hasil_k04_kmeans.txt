@@ -1,0 +1,4 @@
+putaran 1: kelompok [1 1 2 2 2 2], J = 140.00, pusat baru (1.50; 1.00) (5.50; 5.25)
+putaran 2: kelompok [1 1 1 2 2 2], J = 17.19, pusat baru (1.33; 1.67) (7.00; 6.00)
+putaran 3: kelompok [1 1 1 2 2 2], J = 7.33, pusat baru (1.33; 1.67) (7.00; 6.00)
+pusat tidak berubah, selesai

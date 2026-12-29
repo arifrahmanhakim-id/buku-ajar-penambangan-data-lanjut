@@ -1,0 +1,7 @@
+200 Makanannya hambar dan pelayannya kasar, saya kecewa. 
+    {'peluang_keluhan': 0.771, 'perlu_dibaca_dulu': True}
+200 Tempatnya nyaman dan kopinya enak sekali. 
+    {'peluang_keluhan': 0.051, 'perlu_dibaca_dulu': False}
+422 ok 
+    ditolak, teks terlalu pendek
+jawaban sama bila diulang: ya

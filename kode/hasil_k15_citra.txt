@@ -1,0 +1,6 @@
+satu citra (8, 8) dijadikan 64 angka; 1797 citra
+klasifikasi SVM, akurasi 0.963
+klasterisasi k-means tanpa label, Rand disesuaikan 0.666
+
+tepi mendatar pada baris [10 10 80 80]: [70 70]
+pusat benda pada setiap bingkai: 4.5 8.5 12.5 16.5 20.5 24.5 (kolom)

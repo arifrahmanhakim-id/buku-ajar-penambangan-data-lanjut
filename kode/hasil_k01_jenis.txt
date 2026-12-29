@@ -1,0 +1,7 @@
+    bagus  barang  cepat  lambat  pengiriman  rusak
+U1      2       1      1       0           1      0
+U2      0       1      0       1           1      1
+U3      1       0      1       0           0      0
+
+ukuran tabel lengkap: 3 baris dan 9 kolom
+sel yang bernilai nol: 52%

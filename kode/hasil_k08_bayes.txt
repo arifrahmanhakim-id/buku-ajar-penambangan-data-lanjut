@@ -1,0 +1,4 @@
+positif: 5 kata, P(bagus) = 3/10, P(rusak) = 1/10, P(cepat) = 3/10
+negatif: 4 kata, P(bagus) = 2/9, P(rusak) = 3/9, P(cepat) = 1/9
+skor log positif -5.404, peluang 0.522
+skor log negatif -5.493, peluang 0.478

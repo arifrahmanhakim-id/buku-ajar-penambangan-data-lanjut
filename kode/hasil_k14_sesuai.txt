@@ -1,0 +1,21 @@
+pemeriksaan aturan
+  surat terbit tanpa cek keuangan           19 dari 449 kasus (4.2%)
+  berkas diperbaiki lebih dari sekali       35 dari 500 kasus (7.0%)
+  surat terbit tanpa persetujuan kaprodi     0 dari 449 kasus (0.0%)
+
+waktu dari kegiatan sebelumnya (jam)
+kegiatan          kali  median  rata-rata  bagian waktu
+Setuju kaprodi     449    39.7      58.2         36%
+Periksa berkas     708    14.0      20.7         20%
+Setuju wali        500    20.3      28.4         19%
+Perbaiki berkas    208    30.5      42.3         12%
+Cek keuangan       479     7.7      11.6          8%
+Terbit surat       449     5.3       7.7          5%
+Tolak               51     6.0      11.4          1%
+
+lama kasus (hari) menurut banyaknya perbaikan
+  0 kali: 356 kasus, median 4.3
+  1 kali: 109 kasus, median 6.8
+  2 kali:  21 kasus, median 9.1
+
+hukum Little: 6.71 kasus per hari x 6.12 hari = 41.1 kasus sedang berjalan

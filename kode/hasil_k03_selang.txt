@@ -1,0 +1,12 @@
+data uji 100 mahasiswa
+  regresi logistik  0.921  selang 95% 0.856 sampai 0.969
+  random forest     0.922  selang 95% 0.856 sampai 0.974
+  selisih           +0.001  selang 95% -0.041 sampai +0.038
+data uji 400 mahasiswa
+  regresi logistik  0.930  selang 95% 0.899 sampai 0.955
+  random forest     0.908  selang 95% 0.870 sampai 0.939
+  selisih           -0.023  selang 95% -0.040 sampai -0.006
+data uji 1106 mahasiswa
+  regresi logistik  0.901  selang 95% 0.880 sampai 0.923
+  random forest     0.893  selang 95% 0.871 sampai 0.915
+  selisih           -0.008  selang 95% -0.022 sampai +0.005

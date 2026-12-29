@@ -1,0 +1,14 @@
+latih 600 teks, keluhan 38%; uji 400 teks, keluhan 38%
+
+   C   PR-AUC validasi silang
+   1       0.855
+  10       0.859
+ 100       0.857
+
+ulasan dibaca   keluhan ditemukan   bila urutan acak
+       50             46 (30%)              19
+      100             85 (56%)              38
+      150            112 (73%)              57
+      200            132 (86%)              76
+untuk menemukan 90% keluhan cukup dibaca 217 dari 400 ulasan
+dengan 20 detik per ulasan hemat 48 menit

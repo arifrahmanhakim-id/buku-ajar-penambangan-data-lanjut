@@ -1,0 +1,232 @@
+DAFTAR PUSTAKA — Buku Ajar Penambangan Data Lanjut (Dewi Marini Umi Atmaja)
+Gaya IEEE, urut menurut sitasi pertama dalam buku.
+
+[1] U. Fayyad, G. Piatetsky-Shapiro, and P. Smyth, “The KDD process for extracting useful knowledge from volumes of data,” Commun. ACM, vol. 39, no. 11, pp. 27–34, Nov. 1996, doi: 10.1145/240455.240464.
+
+[2] J. Han, M. Kamber, and J. Pei, Data Mining: Concepts and Techniques, 3rd ed. Waltham, MA, USA: Morgan Kaufmann, 2012, doi: 10.1016/C2009-0-61819-5.
+
+[3] G. Shmueli, “To explain or to predict?,” Statist. Sci., vol. 25, no. 3, pp. 289–310, Aug. 2010, doi: 10.1214/10-STS330.
+
+[4] C. Schröer, F. Kruse, and J. Marx Gómez, “A systematic literature review on applying CRISP-DM process model,” Procedia Comput. Sci., vol. 181, pp. 526–534, 2021, doi: 10.1016/j.procs.2021.01.199.
+
+[5] S. Kaufman, S. Rosset, C. Perlich, and O. Stitelman, “Leakage in data mining: Formulation, detection, and avoidance,” ACM Trans. Knowl. Discov. Data, vol. 6, no. 4, pp. 1–21, Dec. 2012, doi: 10.1145/2382577.2382579.
+
+[6] D. J. Hand, “Classifier technology and the illusion of progress,” Statist. Sci., vol. 21, no. 1, pp. 1–14, Feb. 2006, doi: 10.1214/088342306000000060.
+
+[7] V. Realinho, M. V. Martins, J. Machado, and L. Baptista, “Predict students' dropout and academic success,” UCI Machine Learning Repository, 2021, doi: 10.24432/C5MC89.
+
+[8] V. Realinho, J. Machado, L. Baptista, and M. V. Martins, “Predicting student dropout and academic success,” Data, vol. 7, no. 11, Art. no. 146, Oct. 2022, doi: 10.3390/data7110146.
+
+[9] N. Sambasivan, S. Kapania, H. Highfill, D. Akrong, P. Paritosh, and L. M. Aroyo, “`Everyone wants to do the model work, not the data work': Data cascades in high-stakes AI,” in Proc. CHI Conf. Human Factors Comput. Syst., 2021, pp. 1–15, doi: 10.1145/3411764.3445518.
+
+[10] S. García, J. Luengo, and F. Herrera, Data Preprocessing in Data Mining. Cham, Switzerland: Springer, 2015, doi: 10.1007/978-3-319-10247-4.
+
+[11] S. Chen, “Beijing multi-site air quality,” UCI Machine Learning Repository, 2019, doi: 10.24432/C5RK5G.
+
+[12] S. Zhang et al., “Cautionary tales on air-quality improvement in Beijing,” Proc. R. Soc. A, vol. 473, no. 2205, Art. no. 20170457, Sep. 2017, doi: 10.1098/rspa.2017.0457.
+
+[13] D. B. Rubin, “Inference and missing data,” Biometrika, vol. 63, no. 3, pp. 581–592, 1976, doi: 10.1093/biomet/63.3.581.
+
+[14] C. Leys, C. Ley, O. Klein, P. Bernard, and L. Licata, “Detecting outliers: Do not use standard deviation around the mean, use absolute deviation around the median,” J. Exp. Soc. Psychol., vol. 49, no. 4, pp. 764–766, Jul. 2013, doi: 10.1016/j.jesp.2013.03.013.
+
+[15] D. Micci-Barreca, “A preprocessing scheme for high-cardinality categorical attributes in classification and prediction problems,” ACM SIGKDD Explor. Newsl., vol. 3, no. 1, pp. 27–32, Jul. 2001, doi: 10.1145/507533.507538.
+
+[16] I. Guyon and A. Elisseeff, “An introduction to variable and feature selection,” J. Mach. Learn. Res., vol. 3, pp. 1157–1182, Mar. 2003.
+
+[17] I. T. Jolliffe and J. Cadima, “Principal component analysis: A review and recent developments,” Phil. Trans. R. Soc. A, vol. 374, no. 2065, Art. no. 20150202, Apr. 2016, doi: 10.1098/rsta.2015.0202.
+
+[18] C. Ambroise and G. J. McLachlan, “Selection bias in gene extraction on the basis of microarray gene-expression data,” Proc. Natl. Acad. Sci. USA, vol. 99, no. 10, pp. 6562–6566, 2002, doi: 10.1073/pnas.102102699.
+
+[19] S. Kapoor and A. Narayanan, “Leakage and the reproducibility crisis in machine-learning-based science,” Patterns, vol. 4, no. 9, Art. no. 100804, Sep. 2023, doi: 10.1016/j.patter.2023.100804.
+
+[20] M. Stone, “Cross-validatory choice and assessment of statistical predictions,” J. Roy. Statist. Soc. B, vol. 36, no. 2, pp. 111–133, Jan. 1974, doi: 10.1111/j.2517-6161.1974.tb00994.x.
+
+[21] S. Arlot and A. Celisse, “A survey of cross-validation procedures for model selection,” Statist. Surv., vol. 4, pp. 40–79, Jan. 2010, doi: 10.1214/09-SS054.
+
+[22] D. R. Roberts et al., “Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure,” Ecography, vol. 40, no. 8, pp. 913–929, 2017, doi: 10.1111/ecog.02881.
+
+[23] G. C. Cawley and N. L. C. Talbot, “On over-fitting in model selection and subsequent selection bias in performance evaluation,” J. Mach. Learn. Res., vol. 11, pp. 2079–2107, 2010.
+
+[24] S. Varma and R. Simon, “Bias in error estimation when using cross-validation for model selection,” BMC Bioinf., vol. 7, no. 1, Art. no. 91, Dec. 2006, doi: 10.1186/1471-2105-7-91.
+
+[25] B. Efron, “Bootstrap methods: Another look at the jackknife,” Ann. Statist., vol. 7, no. 1, pp. 1–26, Jan. 1979, doi: 10.1214/aos/1176344552.
+
+[26] S. P. Lloyd, “Least squares quantization in PCM,” IEEE Trans. Inf. Theory, vol. 28, no. 2, pp. 129–137, Mar. 1982, doi: 10.1109/TIT.1982.1056489.
+
+[27] A. K. Jain, “Data clustering: 50 years beyond K-means,” Pattern Recognit. Lett., vol. 31, no. 8, pp. 651–666, Jun. 2010, doi: 10.1016/j.patrec.2009.09.011.
+
+[28] D. Arthur and S. Vassilvitskii, “k-means++: The advantages of careful seeding,” in Proc. 18th Annu. ACM-SIAM Symp. Discrete Algorithms, 2007, pp. 1027–1035.
+
+[29] J. H. Ward, “Hierarchical grouping to optimize an objective function,” J. Amer. Statist. Assoc., vol. 58, no. 301, pp. 236–244, Mar. 1963, doi: 10.1080/01621459.1963.10500845.
+
+[30] M. Ester, H.-P. Kriegel, J. Sander, and X. Xu, “A density-based algorithm for discovering clusters in large spatial databases with noise,” in Proc. 2nd Int. Conf. Knowl. Discovery Data Mining (KDD), 1996, pp. 226–231.
+
+[31] E. Schubert, J. Sander, M. Ester, H. P. Kriegel, and X. Xu, “DBSCAN revisited, revisited: Why and how you should (still) use DBSCAN,” ACM Trans. Database Syst., vol. 42, no. 3, pp. 1–21, Jul. 2017, doi: 10.1145/3068335.
+
+[32] R. J. G. B. Campello, D. Moulavi, and J. Sander, “Density-based clustering based on hierarchical density estimates,” in Advances in Knowledge Discovery and Data Mining. Berlin, Germany: Springer, 2013, pp. 160–172, doi: 10.1007/978-3-642-37456-2_14.
+
+[33] L. Hubert and P. Arabie, “Comparing partitions,” J. Classif., vol. 2, no. 1, pp. 193–218, Dec. 1985, doi: 10.1007/BF01908075.
+
+[34] P. J. Rousseeuw, “Silhouettes: A graphical aid to the interpretation and validation of cluster analysis,” J. Comput. Appl. Math., vol. 20, pp. 53–65, Nov. 1987, doi: 10.1016/0377-0427(87)90125-7.
+
+[35] U. von Luxburg, “Clustering stability: An overview,” Found. Trends Mach. Learn., vol. 2, no. 3, pp. 235–274, 2010, doi: 10.1561/2200000008.
+
+[36] M. M. Breunig, H.-P. Kriegel, R. T. Ng, and J. Sander, “LOF: Identifying density-based local outliers,” ACM SIGMOD Rec., vol. 29, no. 2, pp. 93–104, 2000, doi: 10.1145/335191.335388.
+
+[37] F. T. Liu, K. M. Ting, and Z.-H. Zhou, “Isolation forest,” in Proc. 8th IEEE Int. Conf. Data Min., 2008, pp. 413–422, doi: 10.1109/ICDM.2008.17.
+
+[38] L. Breiman, J. H. Friedman, R. A. Olshen, and C. J. Stone, Classification and Regression Trees. Boca Raton, FL, USA: Chapman & Hall/CRC, 1984, doi: 10.1201/9781315139470.
+
+[39] C. Cortes and V. Vapnik, “Support-vector networks,” Mach. Learn., vol. 20, no. 3, pp. 273–297, Sep. 1995, doi: 10.1007/BF00994018.
+
+[40] N. V. Chawla, K. W. Bowyer, L. O. Hall, and W. P. Kegelmeyer, “SMOTE: Synthetic minority over-sampling technique,” J. Artif. Intell. Res., vol. 16, pp. 321–357, Jun. 2002, doi: 10.1613/jair.953.
+
+[41] J. A. Hanley and B. J. McNeil, “The meaning and use of the area under a receiver operating characteristic (ROC) curve,” Radiology, vol. 143, no. 1, pp. 29–36, Apr. 1982, doi: 10.1148/radiology.143.1.7063747.
+
+[42] T. Saito and M. Rehmsmeier, “The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets,” PLoS ONE, vol. 10, no. 3, Art. no. e0118432, Mar. 2015, doi: 10.1371/journal.pone.0118432.
+
+[43] R. van den Goorbergh, M. van Smeden, D. Timmerman, and B. Van Calster, “The harm of class imbalance corrections for risk prediction models: Illustration and simulation using logistic regression,” J. Amer. Med. Inform. Assoc., vol. 29, no. 9, pp. 1525–1534, 2022, doi: 10.1093/jamia/ocac093.
+
+[44] A. Niculescu-Mizil and R. Caruana, “Predicting good probabilities with supervised learning,” in Proc. 22nd Int. Conf. Mach. Learn., 2005, pp. 625–632, doi: 10.1145/1102351.1102430.
+
+[45] J. Bergstra and Y. Bengio, “Random search for hyper-parameter optimization,” J. Mach. Learn. Res., vol. 13, pp. 281–305, 2012.
+
+[46] L. Breiman, “Bagging predictors,” Mach. Learn., vol. 24, no. 2, pp. 123–140, Aug. 1996, doi: 10.1007/BF00058655.
+
+[47] L. Breiman, “Random forests,” Mach. Learn., vol. 45, no. 1, pp. 5–32, Oct. 2001, doi: 10.1023/A:1010933404324.
+
+[48] Y. Freund and R. E. Schapire, “A decision-theoretic generalization of on-line learning and an application to boosting,” J. Comput. Syst. Sci., vol. 55, no. 1, pp. 119–139, Aug. 1997, doi: 10.1006/jcss.1997.1504.
+
+[49] J. H. Friedman, “Greedy function approximation: A gradient boosting machine,” Ann. Statist., vol. 29, no. 5, pp. 1189–1232, Oct. 2001, doi: 10.1214/aos/1013203451.
+
+[50] T. Chen and C. Guestrin, “XGBoost: A scalable tree boosting system,” in Proc. 22nd ACM SIGKDD Int. Conf. Knowl. Discovery Data Mining, 2016, pp. 785–794, doi: 10.1145/2939672.2939785.
+
+[51] G. Ke et al., “LightGBM: A highly efficient gradient boosting decision tree,” in Adv. Neural Inf. Process. Syst., vol. 30, 2017.
+
+[52] L. Prokhorenkova, G. Gusev, A. Vorobev, A. V. Dorogush, and A. Gulin, “CatBoost: Unbiased boosting with categorical features,” in Adv. Neural Inf. Process. Syst., vol. 31, 2018, pp. 6638–6648.
+
+[53] D. H. Wolpert, “Stacked generalization,” Neural Netw., vol. 5, no. 2, pp. 241–259, Jan. 1992, doi: 10.1016/S0893-6080(05)80023-1.
+
+[54] L. Grinsztajn, E. Oyallon, and G. Varoquaux, “Why do tree-based models still outperform deep learning on typical tabular data?,” in Adv. Neural Inf. Process. Syst., vol. 35, 2022, pp. 507–520.
+
+[55] C. Strobl, A.-L. Boulesteix, A. Zeileis, and T. Hothorn, “Bias in random forest variable importance measures: Illustrations, sources and a solution,” BMC Bioinf., vol. 8, Art. no. 25, Jan. 2007, doi: 10.1186/1471-2105-8-25.
+
+[56] T. Jo, Text Mining: Concepts, Implementation, and Big Data Challenge. Cham, Switzerland: Springer, 2019, doi: 10.1007/978-3-319-91815-0.
+
+[57] G. I. Winata et al., “NusaX: Multilingual parallel sentiment dataset for 10 Indonesian local languages,” in Proc. 17th Conf. Eur. Chapter Assoc. Comput. Linguistics, 2023, pp. 815–834, doi: 10.18653/v1/2023.eacl-main.57.
+
+[58] M. Adriani, J. Asian, B. Nazief, S. M. M. Tahaghoghi, and H. E. Williams, “Stemming Indonesian,” ACM Trans. Asian Lang. Inf. Process., vol. 6, no. 4, pp. 1–33, Dec. 2007, doi: 10.1145/1316457.1316459.
+
+[59] G. Salton and C. Buckley, “Term-weighting approaches in automatic text retrieval,” Inf. Process. Manage., vol. 24, no. 5, pp. 513–523, Jan. 1988, doi: 10.1016/0306-4573(88)90021-0.
+
+[60] B. Pang and L. Lee, “Opinion mining and sentiment analysis,” Found. Trends Inf. Retr., vol. 2, no. 1–2, pp. 1–135, Jul. 2008, doi: 10.1561/1500000011.
+
+[61] A. Vaswani et al., “Attention is all you need,” in Proc. Adv. Neural Inf. Process. Syst., vol. 30, 2017, pp. 5998–6008.
+
+[62] J. Devlin, M.-W. Chang, K. Lee, and K. Toutanova, “BERT: Pre-training of deep bidirectional transformers for language understanding,” in Proc. Conf. North Amer. Chapter Assoc. Comput. Linguistics, 2019, pp. 4171–4186, doi: 10.18653/v1/N19-1423.
+
+[63] F. Koto, A. Rahimi, J. H. Lau, and T. Baldwin, “IndoLEM and IndoBERT: A benchmark dataset and pre-trained language model for Indonesian NLP,” in Proc. 28th Int. Conf. Comput. Linguistics, 2020, pp. 757–770, doi: 10.18653/v1/2020.coling-main.66.
+
+[64] L. Wang, N. Yang, X. Huang, L. Yang, R. Majumder, and F. Wei, “Multilingual E5 text embeddings: A technical report,” 2024, arXiv:2402.05672, doi: 10.48550/arXiv.2402.05672.
+
+[65] Z. S. Harris, “Distributional structure,” Word, vol. 10, no. 2–3, pp. 146–162, Aug. 1954, doi: 10.1080/00437956.1954.11659520.
+
+[66] P. D. Turney and P. Pantel, “From frequency to meaning: Vector space models of semantics,” J. Artif. Intell. Res., vol. 37, pp. 141–188, Feb. 2010, doi: 10.1613/jair.2934.
+
+[67] T. Mikolov, K. Chen, G. Corrado, and J. Dean, “Efficient estimation of word representations in vector space,” 2013, arXiv:1301.3781, doi: 10.48550/arXiv.1301.3781.
+
+[68] T. Mikolov, I. Sutskever, K. Chen, G. Corrado, and J. Dean, “Distributed representations of words and phrases and their compositionality,” 2013, arXiv:1310.4546, doi: 10.48550/arXiv.1310.4546.
+
+[69] Wikimedia Foundation, “Wikimedia downloads: Wikipedia bahasa Indonesia, 20231101,” 2023. [Online]. Available: \urlhttps://huggingface.co/datasets/wikimedia/wikipedia
+
+[70] A. Caliskan, J. J. Bryson, and A. Narayanan, “Semantics derived automatically from language corpora contain human-like biases,” Science, vol. 356, no. 6334, pp. 183–186, Apr. 2017, doi: 10.1126/science.aal4230.
+
+[71] J. Pennington, R. Socher, and C. Manning, “GloVe: Global vectors for word representation,” in Proc. Conf. Empirical Methods Natural Lang. Process., 2014, pp. 1532–1543, doi: 10.3115/v1/D14-1162.
+
+[72] P. Bojanowski, E. Grave, A. Joulin, and T. Mikolov, “Enriching word vectors with subword information,” Trans. Assoc. Comput. Linguist., vol. 5, pp. 135–146, Dec. 2017, doi: 10.1162/tacl_a_00051.
+
+[73] S. Wasserman and K. Faust, Social Network Analysis: Methods and Applications. Cambridge, U.K.: Cambridge Univ. Press, 1994, doi: 10.1017/CBO9780511815478.
+
+[74] D. Knoke and S. Yang, Social Network Analysis, 3rd ed. Thousand Oaks, CA, USA: SAGE, 2020, doi: 10.4135/9781506389332.
+
+[75] L. C. Freeman, “Centrality in social networks: Conceptual clarification,” Soc. Netw., vol. 1, no. 3, pp. 215–239, Jan. 1978, doi: 10.1016/0378-8733(78)90021-7.
+
+[76] P. Bonacich, “Power and centrality: A family of measures,” Amer. J. Sociol., vol. 92, no. 5, pp. 1170–1182, Mar. 1987, doi: 10.1086/228631.
+
+[77] A. A. Hagberg, D. A. Schult, and P. J. Swart, “Exploring network structure, dynamics, and function using NetworkX,” in Proc. 7th Python Sci. Conf., 2008, pp. 11–15, doi: 10.25080/TCWV9851.
+
+[78] M. S. Granovetter, “The strength of weak ties,” Amer. J. Sociol., vol. 78, no. 6, pp. 1360–1380, May 1973, doi: 10.1086/225469.
+
+[79] M. E. J. Newman and M. Girvan, “Finding and evaluating community structure in networks,” Phys. Rev. E, vol. 69, no. 2, Art. no. 026113, 2004, doi: 10.1103/PhysRevE.69.026113.
+
+[80] M. Girvan and M. E. J. Newman, “Community structure in social and biological networks,” Proc. Nat. Acad. Sci. USA, vol. 99, no. 12, pp. 7821–7826, Jun. 2002, doi: 10.1073/pnas.122653799.
+
+[81] V. D. Blondel, J.-L. Guillaume, R. Lambiotte, and E. Lefebvre, “Fast unfolding of communities in large networks,” J. Stat. Mech.: Theory Exp., vol. 2008, no. 10, Art. no. P10008, 2008, doi: 10.1088/1742-5468/2008/10/P10008.
+
+[82] W. W. Zachary, “An information flow model for conflict and fission in small groups,” J. Anthropol. Res., vol. 33, no. 4, pp. 452–473, Dec. 1977, doi: 10.1086/jar.33.4.3629752.
+
+[83] D. Kempe, J. Kleinberg, and É. Tardos, “Maximizing the spread of influence through a social network,” in Proc. 9th ACM SIGKDD Int. Conf. Knowl. Discovery Data Mining, 2003, pp. 137–146, doi: 10.1145/956750.956769.
+
+[84] R. Albert, H. Jeong, and A.-L. Barabási, “Error and attack tolerance of complex networks,” Nature, vol. 406, no. 6794, pp. 378–382, Jul. 2000, doi: 10.1038/35019019.
+
+[85] A. Davis, B. B. Gardner, and M. R. Gardner, Deep South: A Social Anthropological Study of Caste and Class. Chicago, IL, USA: Univ. Chicago Press, 1941.
+
+[86] D. Liben-Nowell and J. Kleinberg, “The link-prediction problem for social networks,” J. Amer. Soc. Inf. Sci. Technol., vol. 58, no. 7, pp. 1019–1031, 2007, doi: 10.1002/asi.20591.
+
+[87] L. A. Adamic and E. Adar, “Friends and neighbors on the Web,” Soc. Netw., vol. 25, no. 3, pp. 211–230, 2003, doi: 10.1016/S0378-8733(03)00009-1.
+
+[88] B. Rozemberczki, C. Allen, and R. Sarkar, “Multi-scale attributed node embedding,” J. Complex Netw., vol. 9, no. 2, Art. no. cnab014, May 2021, doi: 10.1093/comnet/cnab014.
+
+[89] M. McPherson, L. Smith-Lovin, and J. M. Cook, “Birds of a feather: Homophily in social networks,” Annu. Rev. Sociol., vol. 27, no. 1, pp. 415–444, Aug. 2001, doi: 10.1146/annurev.soc.27.1.415.
+
+[90] M. Zimmer, “ `But the data is already public': On the ethics of research in Facebook,” Ethics Inf. Technol., vol. 12, no. 4, pp. 313–325, Dec. 2010, doi: 10.1007/s10676-010-9227-5.
+
+[91] Republik Indonesia, “Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi,” 2022. [Online]. Available: \urlhttps://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022
+
+[92] R. J. Hyndman and A. B. Koehler, “Another look at measures of forecast accuracy,” Int. J. Forecast., vol. 22, no. 4, pp. 679–688, 2006, doi: 10.1016/j.ijforecast.2006.03.001.
+
+[93] D. A. Dickey and W. A. Fuller, “Distribution of the estimators for autoregressive time series with a unit root,” J. Amer. Statist. Assoc., vol. 74, no. 366a, pp. 427–431, Jun. 1979, doi: 10.1080/01621459.1979.10482531.
+
+[94] E. S. Gardner, “Exponential smoothing: The state of the art—Part II,” Int. J. Forecast., vol. 22, no. 4, pp. 637–666, Oct. 2006, doi: 10.1016/j.ijforecast.2006.03.005.
+
+[95] R. J. Hyndman and Y. Khandakar, “Automatic time series forecasting: The forecast package for R,” J. Statist. Softw., vol. 27, no. 3, pp. 1–22, 2008, doi: 10.18637/jss.v027.i03.
+
+[96] L. J. Tashman, “Out-of-sample tests of forecasting accuracy: An analysis and review,” Int. J. Forecast., vol. 16, no. 4, pp. 437–450, Oct. 2000, doi: 10.1016/S0169-2070(00)00065-0.
+
+[97] S. Makridakis, E. Spiliotis, and V. Assimakopoulos, “The M4 competition: 100,000 time series and 61 forecasting methods,” Int. J. Forecast., vol. 36, no. 1, pp. 54–74, 2020, doi: 10.1016/j.ijforecast.2019.04.014.
+
+[98] H. Hewamalage, K. Ackermann, and C. Bergmeir, “Forecast evaluation for data scientists: Common pitfalls and best practices,” Data Min. Knowl. Discov., vol. 37, no. 2, pp. 788–832, 2023, doi: 10.1007/s10618-022-00894-5.
+
+[99] A. N. Angelopoulos and S. Bates, “Conformal prediction: A gentle introduction,” Found. Trends Mach. Learn., vol. 16, no. 4, pp. 494–591, Mar. 2023, doi: 10.1561/2200000101.
+
+[100] W. van der Aalst, Process Mining, 2nd ed. Berlin, Germany: Springer, 2016, doi: 10.1007/978-3-662-49851-4.
+
+[101] W. van der Aalst et al., “Process mining manifesto,” in Business Process Management Workshops. Berlin, Germany: Springer, 2012, pp. 169–194, doi: 10.1007/978-3-642-28108-2_19.
+
+[102] W. van der Aalst, T. Weijters, and L. Maruster, “Workflow mining: Discovering process models from event logs,” IEEE Trans. Knowl. Data Eng., vol. 16, no. 9, pp. 1128–1142, Sep. 2004, doi: 10.1109/TKDE.2004.47.
+
+[103] A. J. M. M. Weijters and J. T. S. Ribeiro, “Flexible heuristics miner (FHM),” in Proc. IEEE Symp. Comput. Intell. Data Mining (CIDM), 2011, pp. 310–317, doi: 10.1109/CIDM.2011.5949453.
+
+[104] W. M. P. van der Aalst and J. Carmona, Eds., Process Mining Handbook. Cham, Switzerland: Springer, 2022, doi: 10.1007/978-3-031-08848-3.
+
+[105] J. D. C. Little, “A proof for the queuing formula: $L=\lambda W$,” Oper. Res., vol. 9, no. 3, pp. 383–387, Jun. 1961, doi: 10.1287/opre.9.3.383.
+
+[106] I. Teinemaa, M. Dumas, M. La Rosa, and F. M. Maggi, “Outcome-oriented predictive process monitoring: Review and benchmark,” ACM Trans. Knowl. Discovery Data, vol. 13, no. 2, pp. 1–57, Apr. 2019, doi: 10.1145/3301300.
+
+[107] C. E. Shannon, “Communication in the presence of noise,” Proc. IRE, vol. 37, no. 1, pp. 10–21, Jan. 1949, doi: 10.1109/JRPROC.1949.232969.
+
+[108] S. S. Stevens, J. Volkmann, and E. B. Newman, “A scale for the measurement of the psychological magnitude pitch,” J. Acoust. Soc. Amer., vol. 8, no. 3, pp. 185–190, Jan. 1937, doi: 10.1121/1.1915893.
+
+[109] S. Davis and P. Mermelstein, “Comparison of parametric representations for monosyllabic word recognition in continuously spoken sentences,” IEEE Trans. Acoust., Speech, Signal Process., vol. 28, no. 4, pp. 357–366, Aug. 1980, doi: 10.1109/TASSP.1980.1163420.
+
+[110] K. J. Piczak, “ESC: Dataset for environmental sound classification,” in Proc. 23rd ACM Int. Conf. Multimedia, 2015, pp. 1015–1018, doi: 10.1145/2733373.2806390.
+
+[111] H. Purwins, B. Li, T. Virtanen, J. Schl\"uter, S.-Y. Chang, and T. Sainath, “Deep learning for audio signal processing,” IEEE J. Sel. Topics Signal Process., vol. 13, no. 2, pp. 206–219, May 2019, doi: 10.1109/JSTSP.2019.2908700.
+
+[112] E.-S. M. El-Alfy, G. Bebis, and M. Zhou, Eds., Intelligent Image and Video Analytics: Clustering and Classification Applications. Boca Raton, FL, USA: CRC Press, 2023, doi: 10.1201/9781003053262.
+
+[113] S. Amershi et al., “Software engineering for machine learning: A case study,” in Proc. IEEE/ACM 41st Int. Conf. Softw. Eng.: Softw. Eng. Pract., 2019, pp. 291–300, doi: 10.1109/ICSE-SEIP.2019.00042.
+
+[114] M. Mitchell et al., “Model cards for model reporting,” in Proc. Conf. Fairness, Accountability, Transparency, 2019, pp. 220–229, doi: 10.1145/3287560.3287596.
+
+[115] D. M. U. Atmaja, Penambangan Data Lanjut: Konsep, Teknik Modern, dan Implementasi dengan Python. Sleman, Indonesia: Penamuda Media, dalam proses terbit.

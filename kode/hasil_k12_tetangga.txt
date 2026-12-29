@@ -1,0 +1,7 @@
+pengembang pembelajaran mesin 25.8%, sisanya pengembang web
+tautan antarbidang 0.155, bila acak 0.383
+
+label diketahui   tetangga langsung   dirambatkan 10 putaran
+        1%               0.565                 0.820
+       10%               0.658                 0.833
+       50%               0.772                 0.827

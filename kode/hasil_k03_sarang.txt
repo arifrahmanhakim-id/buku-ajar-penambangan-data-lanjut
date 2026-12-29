@@ -1,0 +1,3 @@
+label diundi, 16 calon parameter, 20 kali ulangan; akurasi yang jujur 0.50
+nilai pemenang GridSearchCV   0.579
+validasi silang bersarang     0.510

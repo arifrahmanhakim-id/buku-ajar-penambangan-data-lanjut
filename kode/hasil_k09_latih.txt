@@ -1,0 +1,19 @@
+kalimat 559,036, token 8,612,548
+kosakata 41617 
+
+tetangga terdekat menurut Word2Vec
+  dokter   bidan 0.77, perawat 0.77, spesialis 0.76, bedah 0.75, berpraktik 0.75
+  sungai   lembah 0.79, danau 0.79, mengalir 0.76, sungai-sungai 0.76, hulu 0.76
+  raja     kerajaan 0.73, piut 0.73, firaun 0.73, anggas 0.73, cicit 0.72
+  sepak    bola 0.93, basket 0.82, sepakbola 0.81, voli 0.78, rugby 0.77
+  murah    mahal 0.85, terjangkau 0.84, harganya 0.81, ekonomis 0.80, hemat 0.78
+
+analogi
+  indonesia : jakarta = jepang : osaka        harapan tokyo, peringkat 2
+  indonesia : jakarta = prancis : basel        harapan paris, peringkat 2
+  pria : raja = wanita : maharaja     harapan ratu, peringkat lebih dari 10
+  ayah : ibu = kakek : ibukota      harapan nenek, peringkat lebih dari 10
+
+kata yang tidak ada di kosakata
+  dokternyalah   ada di Word2Vec: tidak  FastText: dokternya, sanalah, dosa-dosanya, gizi
+  menyungaikan   ada di Word2Vec: tidak  FastText: menyucikan, menakjubkan, menampakkan, mencampakkan

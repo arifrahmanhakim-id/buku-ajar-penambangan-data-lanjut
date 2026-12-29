@@ -1,0 +1,12 @@
+hitungan tetangga dalam jarak dua kata
+          minum  makan   susu   ikan   budi
+kucing        1      1      1      1      0
+anjing        1      1      1      1      0
+kopi          1      0      0      0      1
+nasi          0      1      0      0      1
+
+jumlah hitungan 36; PPMI kucing-susu 1.170; PPMI kucing-minum 0.585
+kosinus      hitungan   PPMI
+kucing-anjing     1.000   1.000
+kucing-nasi       0.354   0.187
+susu-ikan       0.333   0.521

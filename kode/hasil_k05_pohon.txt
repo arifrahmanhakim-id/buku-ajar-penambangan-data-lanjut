@@ -1,0 +1,24 @@
+simpul awal (5 putus, 9 lanjut): entropi 0.940, Gini 0.459
+  dibelah menurut biaya lunas  perolehan informasi 0.102, penurunan Gini 0.066
+  dibelah menurut perantau     perolehan informasi 0.016, penurunan Gini 0.010
+
+kedalaman   F1 latih   F1 uji   daun
+        2      0.728    0.727      4
+        3      0.726    0.721      8
+        5      0.728    0.692     29
+        8      0.816    0.696    133
+       12      0.923    0.670    361
+    bebas      1.000    0.655    585
+
+pohon sedalam dua tingkat
+|--- mk_lulus <= 3.50
+|   |--- ukt_lunas <= 0.50
+|   |   |--- class: 1
+|   |--- ukt_lunas >  0.50
+|   |   |--- class: 1
+|--- mk_lulus >  3.50
+|   |--- ukt_lunas <= 0.50
+|   |   |--- class: 1
+|   |--- ukt_lunas >  0.50
+|   |   |--- class: 0
+

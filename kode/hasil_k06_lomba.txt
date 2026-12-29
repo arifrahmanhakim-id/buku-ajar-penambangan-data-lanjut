@@ -1,0 +1,15 @@
+model                    F1  simpangan  ROC-AUC
+regresi logistik      0.741      0.026    0.890
+SVM RBF               0.723      0.034    0.875
+pohon sedalam 5       0.692      0.031    0.863
+bagging 100 pohon     0.735      0.016    0.872
+random forest         0.745      0.021    0.886
+AdaBoost              0.748      0.030    0.886
+XGBoost               0.747      0.034    0.891
+voting peluang        0.747      0.027    0.893
+stacking              0.752      0.029    0.894
+
+voting dikurangi regresi logistik per lipatan
+   +0.001 +0.012 -0.007 +0.015 +0.010   rata-rata +0.006
+fitur terpenting random forest
+   mk_lulus 0.25, nilai_sem1 0.18, ukt_lunas 0.13, usia 0.09, nilai_masuk 0.07

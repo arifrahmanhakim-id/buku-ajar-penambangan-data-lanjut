@@ -1,0 +1,4 @@
+data latih                 bersih   20 dB   10 dB    0 dB
+asli                        0.810   0.675   0.375   0.123
+asli + geser dan keras      0.812   0.690   0.350   0.120
+asli + derau acak           0.775   0.762   0.733   0.593

@@ -1,0 +1,7 @@
+kolom acak   lolos |r|>0,14   r terkuat   r kolom itu di data lain
+         1             0        -0.001         -0.048
+        20             0        -0.136         -0.028
+       200            12         0.200          0.013
+      2000            98         0.232         -0.002
+
+mata kuliah lulus: r = -0.515 pada 200 mahasiswa, -0.477 pada data lain

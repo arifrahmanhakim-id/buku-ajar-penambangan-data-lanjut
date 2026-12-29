@@ -1,0 +1,13 @@
+mahasiswa 3233, putus kuliah 230 (7.1%)
+
+cara          presisi  recall   ROC-AUC   PR-AUC   Brier
+apa adanya      0.765   0.439     0.877    0.609   0.041
+bobot kelas     0.313   0.761     0.876    0.588   0.111
+SMOTE           0.320   0.748     0.870    0.588   0.109
+
+biaya melewatkan 10, biaya salah panggil 1; ambang teori 1/(1+10) = 0.091
+ambang 0.5    dipanggil  132  terlewat 129  salah panggil   31  biaya  1321
+ambang 0.3    dipanggil  189  terlewat 111  salah panggil   70  biaya  1180
+ambang 0.2    dipanggil  247  terlewat 100  salah panggil  117  biaya  1117
+ambang 0.091  dipanggil  438  terlewat  67  salah panggil  275  biaya   945
+ambang 0.05   dipanggil  749  terlewat  40  salah panggil  559  biaya   959

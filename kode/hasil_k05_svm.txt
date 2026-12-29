@@ -1,0 +1,11 @@
+w = (0.400; 0.400), b = -2.200, lebar jalur 2/|w| = 3.536
+vektor pendukung: (2; 1), (1; 2), (4; 4)
+nilai f(x): [-1.4 -1.  -1.   1.   1.4  1.4]
+
+kernel        C     F1
+linear      0.1  0.720
+linear        1  0.721
+linear       10  0.721
+rbf         0.1  0.662
+rbf           1  0.723
+rbf          10  0.725

@@ -1,0 +1,14 @@
+latih 887 kasus, uji 450 kasus
+
+cara                               MAE (jam)
+median total dikurangi berjalan       59.9
+median menurut kegiatan terakhir      48.3
+gradient boosting                     47.9
+
+sisa waktu median sesudah setiap kegiatan (jam)
+  Ajukan               123
+  Perbaiki berkas      118
+  Periksa berkas        99
+  Cek keuangan          60
+  Setuju wali           46
+  Setuju kaprodi         5

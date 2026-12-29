@@ -1,0 +1,16 @@
+orang 18, acara 14, kehadiran 89
+hadir terbanyak: Evelyn Jefferson 8, Theresa Anderson 8, Nora Fayette 8, Laura Mandeville 7
+acara teramai:   E8 14, E9 12, E7 10
+
+dua orang dihubungkan bila menghadiri sekian acara yang sama
+batas  tautan  kepadatan  gugus  terpencil
+   1     139      0.91       1        0
+   2      95      0.62       1        0
+   3      46      0.30       4        3
+   4      24      0.16       6        4
+
+batas 3 acara, sentralitas antara
+   Theresa Anderson 0.28, Sylvia Avondale 0.08, Verne Sanderson 0.08, Ruth DeSand 0.06
+kelompok 1: Brenda, Charlotte, Eleanor, Evelyn, Frances, Laura, Pearl, Ruth, Theresa
+kelompok 2: Helen, Katherina, Myra, Nora, Sylvia, Verne
+sendirian: Dorothy Murchison, Flora Price, Olivia Carleton | modularitas 0.38

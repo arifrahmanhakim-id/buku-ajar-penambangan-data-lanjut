@@ -1,0 +1,8 @@
+mahasiswa 4424, putus kuliah 1421 (32.1%)
+data latih 3318, data uji 1106
+
+cara                             akurasi  presisi  recall     F1
+selalu menjawab tidak              0.679    0.000   0.000  0.000
+aturan: biaya belum lunas          0.767    0.854   0.330  0.476
+aturan: tidak ada yang lulus       0.784    0.822   0.417  0.553
+regresi logistik                   0.850    0.849   0.648  0.735

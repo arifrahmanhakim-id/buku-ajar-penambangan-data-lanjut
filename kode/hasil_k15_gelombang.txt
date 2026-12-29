@@ -1,0 +1,13 @@
+nada asli   laju 8000   laju 16000
+   440 Hz       440         440
+  3000 Hz      3000        3000
+  5000 Hz      3000        5000
+  7000 Hz      1000        7000
+
+DFT dari [0, 1, 0, -1]: [0.+0.j 0.-2.j 0.+0.j 0.+2.j]
+campuran dua nada, puncaknya 440 Hz besar 1.00, 1200 Hz besar 0.50
+
+jendela   ketelitian nada   ketelitian waktu
+  256         62.5 Hz          16.0 ms
+  512         31.2 Hz          32.0 ms
+ 2048          7.8 Hz         128.0 ms

@@ -1,0 +1,3345 @@
+kasus,kegiatan,waktu
+C001,Ajukan,2026-02-05 11:30:00
+C001,Periksa berkas,2026-02-05 20:10:00
+C001,Setuju wali,2026-02-06 15:26:00
+C001,Cek keuangan,2026-02-06 16:49:00
+C001,Setuju kaprodi,2026-02-06 20:17:00
+C001,Terbit surat,2026-02-07 04:18:00
+C002,Ajukan,2026-02-25 05:21:00
+C002,Periksa berkas,2026-02-26 21:38:00
+C002,Setuju wali,2026-02-27 13:11:00
+C002,Cek keuangan,2026-02-27 14:11:00
+C002,Setuju kaprodi,2026-02-28 16:27:00
+C002,Terbit surat,2026-02-28 21:00:00
+C003,Ajukan,2026-02-15 14:14:00
+C003,Periksa berkas,2026-02-16 04:09:00
+C003,Cek keuangan,2026-02-16 18:25:00
+C003,Setuju wali,2026-02-16 19:40:00
+C003,Setuju kaprodi,2026-02-21 06:03:00
+C003,Terbit surat,2026-02-21 06:04:00
+C004,Ajukan,2026-03-21 08:42:00
+C004,Periksa berkas,2026-03-21 19:02:00
+C004,Cek keuangan,2026-03-22 00:12:00
+C004,Setuju wali,2026-03-23 08:39:00
+C004,Setuju kaprodi,2026-03-27 01:06:00
+C004,Terbit surat,2026-03-27 04:01:00
+C005,Ajukan,2026-02-16 02:40:00
+C005,Periksa berkas,2026-02-16 02:55:00
+C005,Perbaiki berkas,2026-02-17 01:35:00
+C005,Periksa berkas,2026-02-17 03:27:00
+C005,Setuju wali,2026-02-18 16:53:00
+C005,Cek keuangan,2026-02-19 05:03:00
+C005,Setuju kaprodi,2026-02-21 03:53:00
+C005,Terbit surat,2026-02-21 08:41:00
+C006,Ajukan,2026-03-13 16:08:00
+C006,Periksa berkas,2026-03-14 18:37:00
+C006,Cek keuangan,2026-03-14 20:08:00
+C006,Setuju wali,2026-03-15 21:00:00
+C006,Setuju kaprodi,2026-03-16 20:21:00
+C006,Terbit surat,2026-03-16 21:18:00
+C007,Ajukan,2026-02-13 15:38:00
+C007,Periksa berkas,2026-02-14 09:22:00
+C007,Setuju wali,2026-02-17 02:47:00
+C007,Cek keuangan,2026-02-17 05:14:00
+C007,Setuju kaprodi,2026-02-24 12:00:00
+C007,Terbit surat,2026-02-24 16:59:00
+C008,Ajukan,2026-02-11 06:00:00
+C008,Periksa berkas,2026-02-12 15:08:00
+C008,Setuju wali,2026-02-17 05:21:00
+C008,Cek keuangan,2026-02-17 14:53:00
+C008,Setuju kaprodi,2026-02-19 20:41:00
+C008,Terbit surat,2026-02-20 02:18:00
+C009,Ajukan,2026-02-26 20:15:00
+C009,Periksa berkas,2026-02-27 04:48:00
+C009,Cek keuangan,2026-02-28 20:24:00
+C009,Setuju wali,2026-03-01 16:43:00
+C009,Setuju kaprodi,2026-03-03 18:19:00
+C009,Terbit surat,2026-03-04 01:04:00
+C010,Ajukan,2026-03-24 09:15:00
+C010,Periksa berkas,2026-03-26 23:53:00
+C010,Cek keuangan,2026-03-27 02:57:00
+C010,Setuju wali,2026-03-28 02:52:00
+C010,Setuju kaprodi,2026-03-30 02:33:00
+C010,Terbit surat,2026-03-30 04:30:00
+C011,Ajukan,2026-02-28 09:58:00
+C011,Periksa berkas,2026-02-28 10:31:00
+C011,Cek keuangan,2026-02-28 10:33:00
+C011,Setuju wali,2026-02-28 18:40:00
+C011,Setuju kaprodi,2026-03-01 22:08:00
+C011,Terbit surat,2026-03-03 17:49:00
+C012,Ajukan,2026-03-24 10:15:00
+C012,Periksa berkas,2026-03-24 15:43:00
+C012,Cek keuangan,2026-03-25 07:59:00
+C012,Setuju wali,2026-03-25 17:25:00
+C012,Setuju kaprodi,2026-03-27 20:50:00
+C012,Terbit surat,2026-03-28 10:02:00
+C013,Ajukan,2026-02-04 14:41:00
+C013,Periksa berkas,2026-02-04 18:02:00
+C013,Setuju wali,2026-02-05 12:45:00
+C013,Cek keuangan,2026-02-05 15:08:00
+C013,Setuju kaprodi,2026-02-05 18:15:00
+C013,Terbit surat,2026-02-06 00:15:00
+C014,Ajukan,2026-02-26 15:26:00
+C014,Periksa berkas,2026-02-27 07:16:00
+C014,Setuju wali,2026-03-01 06:54:00
+C014,Cek keuangan,2026-03-01 13:21:00
+C014,Setuju kaprodi,2026-03-02 15:50:00
+C014,Terbit surat,2026-03-03 00:52:00
+C015,Ajukan,2026-03-03 19:08:00
+C015,Periksa berkas,2026-03-05 08:21:00
+C015,Setuju wali,2026-03-05 20:39:00
+C015,Cek keuangan,2026-03-06 04:57:00
+C015,Setuju kaprodi,2026-03-08 13:31:00
+C015,Terbit surat,2026-03-08 13:52:00
+C016,Ajukan,2026-03-06 19:38:00
+C016,Periksa berkas,2026-03-07 22:27:00
+C016,Perbaiki berkas,2026-03-11 22:48:00
+C016,Periksa berkas,2026-03-12 19:51:00
+C016,Cek keuangan,2026-03-13 12:55:00
+C016,Setuju wali,2026-03-14 01:29:00
+C016,Setuju kaprodi,2026-03-16 16:43:00
+C016,Terbit surat,2026-03-17 04:52:00
+C017,Ajukan,2026-03-17 21:02:00
+C017,Periksa berkas,2026-03-20 21:15:00
+C017,Perbaiki berkas,2026-03-21 23:34:00
+C017,Periksa berkas,2026-03-23 01:15:00
+C017,Setuju wali,2026-03-23 19:21:00
+C017,Cek keuangan,2026-03-23 20:05:00
+C017,Tolak,2026-03-23 20:26:00
+C018,Ajukan,2026-02-06 03:48:00
+C018,Periksa berkas,2026-02-06 13:14:00
+C018,Perbaiki berkas,2026-02-11 07:13:00
+C018,Periksa berkas,2026-02-11 20:00:00
+C018,Cek keuangan,2026-02-12 15:14:00
+C018,Setuju wali,2026-02-13 06:46:00
+C018,Setuju kaprodi,2026-02-15 12:52:00
+C018,Terbit surat,2026-02-15 15:26:00
+C019,Ajukan,2026-02-13 14:46:00
+C019,Periksa berkas,2026-02-14 22:05:00
+C019,Cek keuangan,2026-02-14 23:25:00
+C019,Setuju wali,2026-02-16 14:17:00
+C019,Setuju kaprodi,2026-02-17 09:55:00
+C019,Terbit surat,2026-02-17 10:59:00
+C020,Ajukan,2026-02-16 11:09:00
+C020,Periksa berkas,2026-02-18 02:58:00
+C020,Perbaiki berkas,2026-02-23 09:03:00
+C020,Periksa berkas,2026-02-23 12:27:00
+C020,Perbaiki berkas,2026-02-26 02:49:00
+C020,Periksa berkas,2026-02-27 08:45:00
+C020,Perbaiki berkas,2026-03-02 02:47:00
+C020,Periksa berkas,2026-03-03 07:12:00
+C020,Setuju wali,2026-03-03 10:46:00
+C020,Cek keuangan,2026-03-03 19:37:00
+C020,Tolak,2026-03-03 20:13:00
+C021,Ajukan,2026-03-29 14:29:00
+C021,Periksa berkas,2026-03-31 08:54:00
+C021,Setuju wali,2026-04-01 18:13:00
+C021,Cek keuangan,2026-04-02 11:34:00
+C021,Setuju kaprodi,2026-04-04 21:57:00
+C021,Terbit surat,2026-04-05 09:56:00
+C022,Ajukan,2026-03-27 22:11:00
+C022,Periksa berkas,2026-03-28 08:10:00
+C022,Perbaiki berkas,2026-03-29 04:00:00
+C022,Periksa berkas,2026-03-31 01:12:00
+C022,Perbaiki berkas,2026-03-31 14:54:00
+C022,Periksa berkas,2026-04-01 14:51:00
+C022,Perbaiki berkas,2026-04-03 02:46:00
+C022,Periksa berkas,2026-04-03 04:15:00
+C022,Perbaiki berkas,2026-04-03 20:12:00
+C022,Periksa berkas,2026-04-04 23:54:00
+C022,Setuju wali,2026-04-06 13:39:00
+C022,Setuju kaprodi,2026-04-07 06:02:00
+C022,Terbit surat,2026-04-07 21:06:00
+C023,Ajukan,2026-02-13 01:39:00
+C023,Periksa berkas,2026-02-13 16:12:00
+C023,Perbaiki berkas,2026-02-17 04:37:00
+C023,Periksa berkas,2026-02-17 19:50:00
+C023,Setuju wali,2026-02-17 23:01:00
+C023,Cek keuangan,2026-02-18 06:12:00
+C023,Setuju kaprodi,2026-02-20 13:41:00
+C023,Terbit surat,2026-02-20 17:43:00
+C024,Ajukan,2026-02-06 06:13:00
+C024,Periksa berkas,2026-02-06 17:34:00
+C024,Setuju wali,2026-02-09 02:11:00
+C024,Cek keuangan,2026-02-09 08:17:00
+C024,Setuju kaprodi,2026-02-11 23:08:00
+C024,Terbit surat,2026-02-12 20:51:00
+C025,Ajukan,2026-03-26 01:33:00
+C025,Periksa berkas,2026-03-27 10:05:00
+C025,Setuju wali,2026-03-28 16:50:00
+C025,Cek keuangan,2026-03-28 19:16:00
+C025,Setuju kaprodi,2026-04-05 11:37:00
+C025,Terbit surat,2026-04-05 14:28:00
+C026,Ajukan,2026-02-16 21:24:00
+C026,Periksa berkas,2026-02-17 14:35:00
+C026,Setuju wali,2026-02-20 11:49:00
+C026,Cek keuangan,2026-02-20 23:31:00
+C026,Setuju kaprodi,2026-02-28 16:09:00
+C026,Terbit surat,2026-02-28 16:20:00
+C027,Ajukan,2026-03-12 15:33:00
+C027,Periksa berkas,2026-03-12 18:38:00
+C027,Setuju wali,2026-03-13 09:39:00
+C027,Cek keuangan,2026-03-13 09:41:00
+C027,Setuju kaprodi,2026-03-14 09:57:00
+C027,Terbit surat,2026-03-14 12:22:00
+C028,Ajukan,2026-02-05 17:01:00
+C028,Periksa berkas,2026-02-05 18:45:00
+C028,Cek keuangan,2026-02-06 14:16:00
+C028,Setuju wali,2026-02-07 00:28:00
+C028,Setuju kaprodi,2026-02-07 01:12:00
+C028,Terbit surat,2026-02-07 16:03:00
+C029,Ajukan,2026-03-07 15:29:00
+C029,Periksa berkas,2026-03-08 09:54:00
+C029,Perbaiki berkas,2026-03-08 15:29:00
+C029,Periksa berkas,2026-03-09 15:51:00
+C029,Perbaiki berkas,2026-03-12 01:06:00
+C029,Periksa berkas,2026-03-12 04:15:00
+C029,Cek keuangan,2026-03-12 14:17:00
+C029,Setuju wali,2026-03-12 20:47:00
+C029,Setuju kaprodi,2026-03-13 10:36:00
+C029,Terbit surat,2026-03-14 04:30:00
+C030,Ajukan,2026-02-12 23:20:00
+C030,Periksa berkas,2026-02-13 21:21:00
+C030,Perbaiki berkas,2026-02-16 03:22:00
+C030,Periksa berkas,2026-02-16 15:47:00
+C030,Cek keuangan,2026-02-16 20:01:00
+C030,Setuju wali,2026-02-17 23:11:00
+C030,Setuju kaprodi,2026-02-24 05:26:00
+C030,Terbit surat,2026-02-24 06:37:00
+C031,Ajukan,2026-03-04 17:33:00
+C031,Periksa berkas,2026-03-05 10:05:00
+C031,Cek keuangan,2026-03-05 23:28:00
+C031,Setuju wali,2026-03-06 02:33:00
+C031,Setuju kaprodi,2026-03-08 16:12:00
+C031,Terbit surat,2026-03-09 11:42:00
+C032,Ajukan,2026-03-07 00:42:00
+C032,Periksa berkas,2026-03-07 03:53:00
+C032,Cek keuangan,2026-03-07 18:15:00
+C032,Setuju wali,2026-03-08 11:21:00
+C032,Setuju kaprodi,2026-03-09 01:33:00
+C032,Terbit surat,2026-03-09 12:51:00
+C033,Ajukan,2026-02-22 16:34:00
+C033,Periksa berkas,2026-02-22 23:33:00
+C033,Setuju wali,2026-02-24 19:44:00
+C033,Cek keuangan,2026-02-27 08:38:00
+C033,Setuju kaprodi,2026-03-01 02:02:00
+C033,Terbit surat,2026-03-01 10:33:00
+C034,Ajukan,2026-02-09 17:30:00
+C034,Periksa berkas,2026-02-10 04:11:00
+C034,Cek keuangan,2026-02-10 14:21:00
+C034,Setuju wali,2026-02-12 21:05:00
+C034,Tolak,2026-02-12 22:24:00
+C035,Ajukan,2026-03-04 14:05:00
+C035,Periksa berkas,2026-03-04 19:42:00
+C035,Perbaiki berkas,2026-03-06 11:20:00
+C035,Periksa berkas,2026-03-07 09:53:00
+C035,Cek keuangan,2026-03-07 22:22:00
+C035,Setuju wali,2026-03-08 00:18:00
+C035,Setuju kaprodi,2026-03-08 10:10:00
+C035,Terbit surat,2026-03-08 16:38:00
+C036,Ajukan,2026-03-22 07:42:00
+C036,Periksa berkas,2026-03-22 08:11:00
+C036,Cek keuangan,2026-03-22 18:06:00
+C036,Setuju wali,2026-03-23 01:24:00
+C036,Setuju kaprodi,2026-03-27 18:18:00
+C036,Terbit surat,2026-03-28 06:44:00
+C037,Ajukan,2026-02-15 14:33:00
+C037,Periksa berkas,2026-02-15 15:55:00
+C037,Cek keuangan,2026-02-16 01:56:00
+C037,Setuju wali,2026-02-16 05:03:00
+C037,Setuju kaprodi,2026-02-17 00:16:00
+C037,Terbit surat,2026-02-17 12:20:00
+C038,Ajukan,2026-03-01 01:00:00
+C038,Periksa berkas,2026-03-01 01:53:00
+C038,Cek keuangan,2026-03-01 02:11:00
+C038,Setuju wali,2026-03-03 00:14:00
+C038,Setuju kaprodi,2026-03-03 23:51:00
+C038,Terbit surat,2026-03-04 07:09:00
+C039,Ajukan,2026-03-01 00:56:00
+C039,Periksa berkas,2026-03-01 10:02:00
+C039,Setuju wali,2026-03-02 02:20:00
+C039,Setuju kaprodi,2026-03-03 10:17:00
+C039,Terbit surat,2026-03-03 12:44:00
+C040,Ajukan,2026-02-12 04:42:00
+C040,Periksa berkas,2026-02-14 04:44:00
+C040,Cek keuangan,2026-02-15 23:55:00
+C040,Setuju wali,2026-02-16 06:37:00
+C040,Tolak,2026-02-16 12:42:00
+C041,Ajukan,2026-03-16 20:47:00
+C041,Periksa berkas,2026-03-17 09:17:00
+C041,Cek keuangan,2026-03-17 11:21:00
+C041,Setuju wali,2026-03-18 13:31:00
+C041,Tolak,2026-03-18 13:37:00
+C042,Ajukan,2026-02-04 17:41:00
+C042,Periksa berkas,2026-02-05 10:48:00
+C042,Perbaiki berkas,2026-02-08 14:59:00
+C042,Periksa berkas,2026-02-08 18:38:00
+C042,Setuju wali,2026-02-09 04:43:00
+C042,Cek keuangan,2026-02-09 20:24:00
+C042,Setuju kaprodi,2026-02-09 22:18:00
+C042,Terbit surat,2026-02-09 22:33:00
+C043,Ajukan,2026-02-15 06:48:00
+C043,Periksa berkas,2026-02-15 19:06:00
+C043,Perbaiki berkas,2026-02-20 03:37:00
+C043,Periksa berkas,2026-02-20 07:09:00
+C043,Setuju wali,2026-02-22 15:20:00
+C043,Cek keuangan,2026-02-22 19:30:00
+C043,Setuju kaprodi,2026-02-23 00:02:00
+C043,Terbit surat,2026-02-23 11:41:00
+C044,Ajukan,2026-02-06 17:54:00
+C044,Periksa berkas,2026-02-07 20:09:00
+C044,Setuju wali,2026-02-08 06:10:00
+C044,Cek keuangan,2026-02-08 08:30:00
+C044,Setuju kaprodi,2026-02-10 16:36:00
+C044,Terbit surat,2026-02-10 16:48:00
+C045,Ajukan,2026-03-15 19:53:00
+C045,Periksa berkas,2026-03-17 11:35:00
+C045,Setuju wali,2026-03-18 13:32:00
+C045,Cek keuangan,2026-03-18 16:45:00
+C045,Setuju kaprodi,2026-03-19 05:11:00
+C045,Terbit surat,2026-03-19 12:14:00
+C046,Ajukan,2026-02-13 21:09:00
+C046,Periksa berkas,2026-02-14 08:54:00
+C046,Cek keuangan,2026-02-15 06:04:00
+C046,Setuju wali,2026-02-15 23:23:00
+C046,Setuju kaprodi,2026-02-24 15:17:00
+C046,Terbit surat,2026-02-24 15:38:00
+C047,Ajukan,2026-02-18 10:06:00
+C047,Periksa berkas,2026-02-19 11:08:00
+C047,Cek keuangan,2026-02-19 16:18:00
+C047,Setuju wali,2026-02-20 01:38:00
+C047,Setuju kaprodi,2026-02-22 05:29:00
+C047,Terbit surat,2026-02-22 11:26:00
+C048,Ajukan,2026-03-16 20:39:00
+C048,Periksa berkas,2026-03-18 22:34:00
+C048,Cek keuangan,2026-03-19 13:42:00
+C048,Setuju wali,2026-03-20 23:38:00
+C048,Setuju kaprodi,2026-03-21 00:07:00
+C048,Terbit surat,2026-03-21 06:19:00
+C049,Ajukan,2026-03-02 21:49:00
+C049,Periksa berkas,2026-03-03 02:27:00
+C049,Setuju wali,2026-03-03 13:43:00
+C049,Setuju kaprodi,2026-03-04 02:39:00
+C049,Terbit surat,2026-03-04 04:45:00
+C050,Ajukan,2026-02-22 02:05:00
+C050,Periksa berkas,2026-02-24 06:10:00
+C050,Setuju wali,2026-02-24 14:29:00
+C050,Cek keuangan,2026-02-24 15:12:00
+C050,Setuju kaprodi,2026-03-04 00:47:00
+C050,Terbit surat,2026-03-04 21:23:00
+C051,Ajukan,2026-03-27 00:16:00
+C051,Periksa berkas,2026-03-27 11:45:00
+C051,Perbaiki berkas,2026-03-27 13:33:00
+C051,Periksa berkas,2026-03-27 22:16:00
+C051,Cek keuangan,2026-03-28 19:12:00
+C051,Setuju wali,2026-03-28 23:32:00
+C051,Setuju kaprodi,2026-03-30 05:11:00
+C051,Terbit surat,2026-03-30 11:09:00
+C052,Ajukan,2026-03-23 19:46:00
+C052,Periksa berkas,2026-03-23 21:50:00
+C052,Setuju wali,2026-03-23 22:45:00
+C052,Cek keuangan,2026-03-24 22:34:00
+C052,Setuju kaprodi,2026-03-26 09:41:00
+C052,Terbit surat,2026-03-26 12:52:00
+C053,Ajukan,2026-03-08 13:54:00
+C053,Periksa berkas,2026-03-10 21:35:00
+C053,Cek keuangan,2026-03-10 23:35:00
+C053,Setuju wali,2026-03-14 23:13:00
+C053,Setuju kaprodi,2026-03-16 16:44:00
+C053,Terbit surat,2026-03-18 05:39:00
+C054,Ajukan,2026-03-03 09:14:00
+C054,Periksa berkas,2026-03-03 17:18:00
+C054,Cek keuangan,2026-03-03 22:09:00
+C054,Setuju wali,2026-03-04 02:07:00
+C054,Setuju kaprodi,2026-03-09 09:02:00
+C054,Terbit surat,2026-03-09 11:43:00
+C055,Ajukan,2026-03-07 02:06:00
+C055,Periksa berkas,2026-03-09 02:32:00
+C055,Setuju wali,2026-03-09 02:43:00
+C055,Cek keuangan,2026-03-09 05:02:00
+C055,Setuju kaprodi,2026-03-15 21:24:00
+C055,Terbit surat,2026-03-16 02:13:00
+C056,Ajukan,2026-02-12 16:15:00
+C056,Periksa berkas,2026-02-13 16:58:00
+C056,Perbaiki berkas,2026-02-17 09:25:00
+C056,Periksa berkas,2026-02-17 21:58:00
+C056,Cek keuangan,2026-02-19 11:10:00
+C056,Setuju wali,2026-02-21 16:08:00
+C056,Setuju kaprodi,2026-02-25 09:40:00
+C056,Terbit surat,2026-02-25 21:29:00
+C057,Ajukan,2026-03-26 07:42:00
+C057,Periksa berkas,2026-03-26 13:51:00
+C057,Setuju wali,2026-03-27 11:43:00
+C057,Cek keuangan,2026-03-27 14:38:00
+C057,Setuju kaprodi,2026-04-03 03:18:00
+C057,Terbit surat,2026-04-03 03:46:00
+C058,Ajukan,2026-02-25 14:53:00
+C058,Periksa berkas,2026-02-26 12:51:00
+C058,Cek keuangan,2026-02-26 20:07:00
+C058,Setuju wali,2026-02-28 07:05:00
+C058,Setuju kaprodi,2026-03-04 01:04:00
+C058,Terbit surat,2026-03-04 18:12:00
+C059,Ajukan,2026-02-25 23:25:00
+C059,Periksa berkas,2026-02-26 18:29:00
+C059,Cek keuangan,2026-02-27 10:18:00
+C059,Setuju wali,2026-02-27 15:31:00
+C059,Setuju kaprodi,2026-02-28 16:04:00
+C059,Terbit surat,2026-03-01 01:50:00
+C060,Ajukan,2026-03-06 09:52:00
+C060,Periksa berkas,2026-03-07 04:36:00
+C060,Cek keuangan,2026-03-07 11:27:00
+C060,Setuju wali,2026-03-08 00:52:00
+C060,Setuju kaprodi,2026-03-10 20:46:00
+C060,Terbit surat,2026-03-10 22:13:00
+C061,Ajukan,2026-02-05 14:51:00
+C061,Periksa berkas,2026-02-05 19:04:00
+C061,Cek keuangan,2026-02-07 01:29:00
+C061,Setuju wali,2026-02-08 03:46:00
+C061,Setuju kaprodi,2026-02-10 18:02:00
+C061,Terbit surat,2026-02-11 04:00:00
+C062,Ajukan,2026-02-09 15:48:00
+C062,Periksa berkas,2026-02-09 16:36:00
+C062,Perbaiki berkas,2026-02-09 17:49:00
+C062,Periksa berkas,2026-02-11 08:36:00
+C062,Cek keuangan,2026-02-12 07:36:00
+C062,Setuju wali,2026-02-12 14:30:00
+C062,Setuju kaprodi,2026-02-14 04:48:00
+C062,Terbit surat,2026-02-14 05:28:00
+C063,Ajukan,2026-02-15 03:16:00
+C063,Periksa berkas,2026-02-15 16:55:00
+C063,Setuju wali,2026-02-16 05:51:00
+C063,Cek keuangan,2026-02-16 06:59:00
+C063,Setuju kaprodi,2026-02-20 21:46:00
+C063,Terbit surat,2026-02-21 04:29:00
+C064,Ajukan,2026-03-31 10:25:00
+C064,Periksa berkas,2026-04-01 09:33:00
+C064,Cek keuangan,2026-04-01 21:57:00
+C064,Setuju wali,2026-04-03 04:53:00
+C064,Setuju kaprodi,2026-04-04 05:19:00
+C064,Terbit surat,2026-04-04 06:58:00
+C065,Ajukan,2026-03-08 12:02:00
+C065,Periksa berkas,2026-03-10 10:59:00
+C065,Setuju wali,2026-03-11 15:14:00
+C065,Setuju kaprodi,2026-03-13 20:22:00
+C065,Terbit surat,2026-03-15 00:33:00
+C066,Ajukan,2026-02-08 12:12:00
+C066,Periksa berkas,2026-02-08 12:33:00
+C066,Cek keuangan,2026-02-08 22:24:00
+C066,Setuju wali,2026-02-09 17:52:00
+C066,Setuju kaprodi,2026-02-11 02:04:00
+C066,Terbit surat,2026-02-11 15:43:00
+C067,Ajukan,2026-03-13 08:21:00
+C067,Periksa berkas,2026-03-13 09:24:00
+C067,Setuju wali,2026-03-15 12:44:00
+C067,Cek keuangan,2026-03-16 03:00:00
+C067,Setuju kaprodi,2026-03-17 09:38:00
+C067,Terbit surat,2026-03-17 17:46:00
+C068,Ajukan,2026-03-28 23:30:00
+C068,Periksa berkas,2026-03-29 22:34:00
+C068,Setuju wali,2026-03-30 06:00:00
+C068,Cek keuangan,2026-03-30 06:07:00
+C068,Setuju kaprodi,2026-03-30 21:20:00
+C068,Terbit surat,2026-03-30 21:47:00
+C069,Ajukan,2026-03-15 13:12:00
+C069,Periksa berkas,2026-03-15 13:23:00
+C069,Perbaiki berkas,2026-03-19 21:29:00
+C069,Periksa berkas,2026-03-20 04:26:00
+C069,Cek keuangan,2026-03-20 04:52:00
+C069,Setuju wali,2026-03-21 03:06:00
+C069,Setuju kaprodi,2026-03-22 19:52:00
+C069,Terbit surat,2026-03-22 21:46:00
+C070,Ajukan,2026-03-20 01:05:00
+C070,Periksa berkas,2026-03-21 02:01:00
+C070,Setuju wali,2026-03-21 18:24:00
+C070,Cek keuangan,2026-03-21 19:03:00
+C070,Setuju kaprodi,2026-03-26 07:49:00
+C070,Terbit surat,2026-03-26 08:50:00
+C071,Ajukan,2026-02-15 08:27:00
+C071,Periksa berkas,2026-02-15 09:37:00
+C071,Cek keuangan,2026-02-15 13:58:00
+C071,Setuju wali,2026-02-15 19:47:00
+C071,Setuju kaprodi,2026-02-21 14:58:00
+C071,Terbit surat,2026-02-22 14:12:00
+C072,Ajukan,2026-03-20 02:36:00
+C072,Periksa berkas,2026-03-20 06:39:00
+C072,Perbaiki berkas,2026-03-21 05:45:00
+C072,Periksa berkas,2026-03-21 21:14:00
+C072,Setuju wali,2026-03-23 22:07:00
+C072,Cek keuangan,2026-03-24 05:54:00
+C072,Setuju kaprodi,2026-03-27 21:13:00
+C072,Terbit surat,2026-03-27 22:14:00
+C073,Ajukan,2026-03-01 16:12:00
+C073,Periksa berkas,2026-03-01 21:57:00
+C073,Perbaiki berkas,2026-03-04 11:05:00
+C073,Periksa berkas,2026-03-05 18:48:00
+C073,Cek keuangan,2026-03-06 06:31:00
+C073,Setuju wali,2026-03-06 10:11:00
+C073,Tolak,2026-03-07 06:55:00
+C074,Ajukan,2026-02-14 00:36:00
+C074,Periksa berkas,2026-02-14 11:58:00
+C074,Perbaiki berkas,2026-02-18 14:00:00
+C074,Periksa berkas,2026-02-18 18:50:00
+C074,Setuju wali,2026-02-19 13:45:00
+C074,Cek keuangan,2026-02-19 15:56:00
+C074,Setuju kaprodi,2026-02-25 12:27:00
+C074,Terbit surat,2026-02-25 14:36:00
+C075,Ajukan,2026-02-13 02:26:00
+C075,Periksa berkas,2026-02-13 04:06:00
+C075,Setuju wali,2026-02-14 17:47:00
+C075,Cek keuangan,2026-02-14 17:57:00
+C075,Setuju kaprodi,2026-02-14 21:40:00
+C075,Terbit surat,2026-02-15 05:41:00
+C076,Ajukan,2026-03-04 22:37:00
+C076,Periksa berkas,2026-03-06 08:34:00
+C076,Perbaiki berkas,2026-03-08 23:11:00
+C076,Periksa berkas,2026-03-13 09:01:00
+C076,Cek keuangan,2026-03-13 09:48:00
+C076,Setuju wali,2026-03-13 14:21:00
+C076,Setuju kaprodi,2026-03-15 11:36:00
+C076,Terbit surat,2026-03-15 17:09:00
+C077,Ajukan,2026-03-17 03:52:00
+C077,Periksa berkas,2026-03-17 07:38:00
+C077,Perbaiki berkas,2026-03-19 06:51:00
+C077,Periksa berkas,2026-03-19 17:40:00
+C077,Cek keuangan,2026-03-20 18:21:00
+C077,Setuju wali,2026-03-23 02:57:00
+C077,Setuju kaprodi,2026-03-27 05:05:00
+C077,Terbit surat,2026-03-27 05:30:00
+C078,Ajukan,2026-03-05 11:22:00
+C078,Periksa berkas,2026-03-05 21:24:00
+C078,Cek keuangan,2026-03-06 10:37:00
+C078,Setuju wali,2026-03-06 18:30:00
+C078,Setuju kaprodi,2026-03-14 06:15:00
+C078,Terbit surat,2026-03-14 07:14:00
+C079,Ajukan,2026-02-23 21:55:00
+C079,Periksa berkas,2026-02-23 23:25:00
+C079,Perbaiki berkas,2026-02-28 00:08:00
+C079,Periksa berkas,2026-03-01 05:27:00
+C079,Setuju wali,2026-03-05 03:12:00
+C079,Cek keuangan,2026-03-06 22:22:00
+C079,Setuju kaprodi,2026-03-13 21:49:00
+C079,Terbit surat,2026-03-14 02:49:00
+C080,Ajukan,2026-03-11 06:17:00
+C080,Periksa berkas,2026-03-11 06:21:00
+C080,Setuju wali,2026-03-11 07:32:00
+C080,Cek keuangan,2026-03-11 10:49:00
+C080,Setuju kaprodi,2026-03-12 07:25:00
+C080,Terbit surat,2026-03-12 21:32:00
+C081,Ajukan,2026-02-13 06:04:00
+C081,Periksa berkas,2026-02-14 20:16:00
+C081,Setuju wali,2026-02-16 14:40:00
+C081,Cek keuangan,2026-02-17 22:38:00
+C081,Setuju kaprodi,2026-02-20 17:06:00
+C081,Terbit surat,2026-02-21 18:20:00
+C082,Ajukan,2026-02-08 01:25:00
+C082,Periksa berkas,2026-02-12 06:24:00
+C082,Setuju wali,2026-02-13 12:10:00
+C082,Cek keuangan,2026-02-13 16:15:00
+C082,Setuju kaprodi,2026-02-19 01:03:00
+C082,Terbit surat,2026-02-19 09:17:00
+C083,Ajukan,2026-03-21 12:26:00
+C083,Periksa berkas,2026-03-23 02:22:00
+C083,Perbaiki berkas,2026-03-23 20:12:00
+C083,Periksa berkas,2026-03-24 09:04:00
+C083,Perbaiki berkas,2026-03-25 12:21:00
+C083,Periksa berkas,2026-03-26 07:13:00
+C083,Cek keuangan,2026-03-28 02:44:00
+C083,Setuju wali,2026-03-28 21:35:00
+C083,Setuju kaprodi,2026-03-31 23:05:00
+C083,Terbit surat,2026-04-01 00:55:00
+C084,Ajukan,2026-02-22 01:57:00
+C084,Periksa berkas,2026-02-24 01:24:00
+C084,Setuju wali,2026-02-26 22:16:00
+C084,Cek keuangan,2026-02-28 11:43:00
+C084,Setuju kaprodi,2026-02-28 22:38:00
+C084,Terbit surat,2026-03-01 08:14:00
+C085,Ajukan,2026-04-01 04:06:00
+C085,Periksa berkas,2026-04-02 00:30:00
+C085,Cek keuangan,2026-04-03 01:40:00
+C085,Setuju wali,2026-04-03 11:52:00
+C085,Setuju kaprodi,2026-04-04 02:56:00
+C085,Terbit surat,2026-04-04 07:38:00
+C086,Ajukan,2026-03-07 14:44:00
+C086,Periksa berkas,2026-03-10 01:44:00
+C086,Cek keuangan,2026-03-10 22:34:00
+C086,Setuju wali,2026-03-10 23:12:00
+C086,Setuju kaprodi,2026-03-11 08:59:00
+C086,Terbit surat,2026-03-11 17:46:00
+C087,Ajukan,2026-02-02 22:49:00
+C087,Periksa berkas,2026-02-03 05:11:00
+C087,Setuju wali,2026-02-04 07:26:00
+C087,Cek keuangan,2026-02-04 08:29:00
+C087,Setuju kaprodi,2026-02-06 14:18:00
+C087,Terbit surat,2026-02-07 04:36:00
+C088,Ajukan,2026-03-31 14:21:00
+C088,Periksa berkas,2026-04-01 06:33:00
+C088,Cek keuangan,2026-04-01 16:12:00
+C088,Setuju wali,2026-04-02 11:25:00
+C088,Setuju kaprodi,2026-04-04 22:47:00
+C088,Terbit surat,2026-04-05 00:31:00
+C089,Ajukan,2026-03-16 08:47:00
+C089,Periksa berkas,2026-03-17 14:44:00
+C089,Perbaiki berkas,2026-03-21 00:19:00
+C089,Periksa berkas,2026-03-21 05:00:00
+C089,Cek keuangan,2026-03-21 11:19:00
+C089,Setuju wali,2026-03-23 04:16:00
+C089,Tolak,2026-03-23 10:18:00
+C090,Ajukan,2026-02-11 22:39:00
+C090,Periksa berkas,2026-02-12 20:57:00
+C090,Setuju wali,2026-02-13 14:02:00
+C090,Cek keuangan,2026-02-16 14:17:00
+C090,Setuju kaprodi,2026-02-17 01:43:00
+C090,Terbit surat,2026-02-17 16:00:00
+C091,Ajukan,2026-02-18 18:34:00
+C091,Periksa berkas,2026-02-18 22:37:00
+C091,Perbaiki berkas,2026-02-20 00:44:00
+C091,Periksa berkas,2026-02-21 23:53:00
+C091,Perbaiki berkas,2026-02-22 23:54:00
+C091,Periksa berkas,2026-02-23 18:11:00
+C091,Perbaiki berkas,2026-02-24 19:58:00
+C091,Periksa berkas,2026-02-25 03:59:00
+C091,Perbaiki berkas,2026-02-26 03:27:00
+C091,Periksa berkas,2026-03-01 01:28:00
+C091,Perbaiki berkas,2026-03-01 17:39:00
+C091,Periksa berkas,2026-03-04 09:45:00
+C091,Perbaiki berkas,2026-03-06 08:20:00
+C091,Periksa berkas,2026-03-07 17:44:00
+C091,Cek keuangan,2026-03-08 02:10:00
+C091,Setuju wali,2026-03-09 15:11:00
+C091,Tolak,2026-03-09 16:14:00
+C092,Ajukan,2026-03-24 06:48:00
+C092,Periksa berkas,2026-03-24 21:33:00
+C092,Perbaiki berkas,2026-03-26 17:03:00
+C092,Periksa berkas,2026-03-27 13:54:00
+C092,Cek keuangan,2026-03-27 21:35:00
+C092,Setuju wali,2026-03-30 16:59:00
+C092,Setuju kaprodi,2026-04-02 18:26:00
+C092,Terbit surat,2026-04-03 23:48:00
+C093,Ajukan,2026-03-21 00:40:00
+C093,Periksa berkas,2026-03-21 04:16:00
+C093,Perbaiki berkas,2026-03-21 13:15:00
+C093,Periksa berkas,2026-03-23 00:49:00
+C093,Perbaiki berkas,2026-03-23 03:45:00
+C093,Periksa berkas,2026-03-24 14:05:00
+C093,Perbaiki berkas,2026-03-26 01:37:00
+C093,Periksa berkas,2026-03-27 08:57:00
+C093,Setuju wali,2026-03-28 17:53:00
+C093,Cek keuangan,2026-03-28 19:23:00
+C093,Tolak,2026-03-29 00:02:00
+C094,Ajukan,2026-03-31 22:12:00
+C094,Periksa berkas,2026-04-03 23:41:00
+C094,Cek keuangan,2026-04-04 03:01:00
+C094,Setuju wali,2026-04-05 02:06:00
+C094,Setuju kaprodi,2026-04-07 04:05:00
+C094,Terbit surat,2026-04-07 04:19:00
+C095,Ajukan,2026-02-05 22:59:00
+C095,Periksa berkas,2026-02-07 00:11:00
+C095,Perbaiki berkas,2026-02-07 05:24:00
+C095,Periksa berkas,2026-02-07 06:10:00
+C095,Perbaiki berkas,2026-02-07 22:32:00
+C095,Periksa berkas,2026-02-08 00:55:00
+C095,Perbaiki berkas,2026-02-11 13:48:00
+C095,Periksa berkas,2026-02-11 20:56:00
+C095,Perbaiki berkas,2026-02-16 07:59:00
+C095,Periksa berkas,2026-02-17 06:00:00
+C095,Perbaiki berkas,2026-02-17 13:18:00
+C095,Periksa berkas,2026-02-18 16:15:00
+C095,Perbaiki berkas,2026-02-21 11:38:00
+C095,Periksa berkas,2026-02-21 14:27:00
+C095,Perbaiki berkas,2026-02-24 07:12:00
+C095,Periksa berkas,2026-02-26 23:33:00
+C095,Setuju wali,2026-03-03 02:53:00
+C095,Cek keuangan,2026-03-03 07:23:00
+C095,Setuju kaprodi,2026-03-04 09:05:00
+C095,Terbit surat,2026-03-04 16:23:00
+C096,Ajukan,2026-02-24 05:02:00
+C096,Periksa berkas,2026-02-24 22:42:00
+C096,Setuju wali,2026-02-25 12:09:00
+C096,Cek keuangan,2026-02-25 12:40:00
+C096,Setuju kaprodi,2026-02-25 13:23:00
+C096,Terbit surat,2026-02-26 12:59:00
+C097,Ajukan,2026-03-05 14:15:00
+C097,Periksa berkas,2026-03-05 23:39:00
+C097,Cek keuangan,2026-03-06 00:28:00
+C097,Setuju wali,2026-03-10 06:40:00
+C097,Setuju kaprodi,2026-03-13 20:08:00
+C097,Terbit surat,2026-03-14 06:34:00
+C098,Ajukan,2026-02-08 01:04:00
+C098,Periksa berkas,2026-02-10 00:56:00
+C098,Perbaiki berkas,2026-02-10 07:10:00
+C098,Periksa berkas,2026-02-11 02:17:00
+C098,Setuju wali,2026-02-12 09:18:00
+C098,Cek keuangan,2026-02-12 17:08:00
+C098,Setuju kaprodi,2026-02-18 03:55:00
+C098,Terbit surat,2026-02-18 05:40:00
+C099,Ajukan,2026-03-20 08:47:00
+C099,Periksa berkas,2026-03-21 00:03:00
+C099,Cek keuangan,2026-03-22 03:01:00
+C099,Setuju wali,2026-03-23 00:32:00
+C099,Setuju kaprodi,2026-03-23 05:25:00
+C099,Terbit surat,2026-03-23 19:24:00
+C100,Ajukan,2026-02-21 14:46:00
+C100,Periksa berkas,2026-02-22 14:17:00
+C100,Cek keuangan,2026-02-22 16:29:00
+C100,Setuju wali,2026-02-23 23:50:00
+C100,Setuju kaprodi,2026-02-27 02:41:00
+C100,Terbit surat,2026-02-27 18:39:00
+C101,Ajukan,2026-02-05 01:43:00
+C101,Periksa berkas,2026-02-05 03:17:00
+C101,Cek keuangan,2026-02-05 03:45:00
+C101,Setuju wali,2026-02-08 16:22:00
+C101,Setuju kaprodi,2026-02-08 16:55:00
+C101,Terbit surat,2026-02-08 21:39:00
+C102,Ajukan,2026-02-14 09:36:00
+C102,Periksa berkas,2026-02-15 22:16:00
+C102,Setuju wali,2026-02-16 03:00:00
+C102,Setuju kaprodi,2026-02-16 20:04:00
+C102,Terbit surat,2026-02-17 05:47:00
+C103,Ajukan,2026-03-27 07:56:00
+C103,Periksa berkas,2026-03-30 07:08:00
+C103,Cek keuangan,2026-03-30 18:43:00
+C103,Setuju wali,2026-04-01 10:03:00
+C103,Setuju kaprodi,2026-04-03 13:37:00
+C103,Terbit surat,2026-04-03 20:54:00
+C104,Ajukan,2026-02-22 06:17:00
+C104,Periksa berkas,2026-02-24 21:13:00
+C104,Perbaiki berkas,2026-02-25 18:11:00
+C104,Periksa berkas,2026-02-26 00:10:00
+C104,Perbaiki berkas,2026-02-26 19:27:00
+C104,Periksa berkas,2026-02-27 13:35:00
+C104,Cek keuangan,2026-02-28 23:09:00
+C104,Setuju wali,2026-03-01 01:25:00
+C104,Setuju kaprodi,2026-03-02 15:50:00
+C104,Terbit surat,2026-03-02 19:50:00
+C105,Ajukan,2026-02-23 01:08:00
+C105,Periksa berkas,2026-02-23 03:50:00
+C105,Perbaiki berkas,2026-02-23 19:39:00
+C105,Periksa berkas,2026-02-24 10:26:00
+C105,Perbaiki berkas,2026-02-25 13:00:00
+C105,Periksa berkas,2026-02-25 15:06:00
+C105,Perbaiki berkas,2026-02-26 03:59:00
+C105,Periksa berkas,2026-02-26 16:53:00
+C105,Setuju wali,2026-02-26 17:46:00
+C105,Cek keuangan,2026-02-26 23:25:00
+C105,Tolak,2026-02-27 02:44:00
+C106,Ajukan,2026-03-21 06:09:00
+C106,Periksa berkas,2026-03-24 21:38:00
+C106,Cek keuangan,2026-03-25 01:00:00
+C106,Setuju wali,2026-03-28 11:39:00
+C106,Setuju kaprodi,2026-03-29 20:36:00
+C106,Terbit surat,2026-03-29 23:59:00
+C107,Ajukan,2026-02-08 20:17:00
+C107,Periksa berkas,2026-02-10 00:10:00
+C107,Cek keuangan,2026-02-10 13:12:00
+C107,Setuju wali,2026-02-11 15:52:00
+C107,Setuju kaprodi,2026-02-12 16:06:00
+C107,Terbit surat,2026-02-12 18:46:00
+C108,Ajukan,2026-03-18 10:35:00
+C108,Periksa berkas,2026-03-18 13:05:00
+C108,Setuju wali,2026-03-19 16:03:00
+C108,Cek keuangan,2026-03-20 00:38:00
+C108,Setuju kaprodi,2026-03-23 14:47:00
+C108,Terbit surat,2026-03-23 23:21:00
+C109,Ajukan,2026-02-05 00:55:00
+C109,Periksa berkas,2026-02-05 08:45:00
+C109,Setuju wali,2026-02-07 08:45:00
+C109,Cek keuangan,2026-02-07 14:19:00
+C109,Setuju kaprodi,2026-02-08 02:41:00
+C109,Terbit surat,2026-02-08 12:42:00
+C110,Ajukan,2026-03-02 02:26:00
+C110,Periksa berkas,2026-03-02 04:41:00
+C110,Setuju wali,2026-03-02 18:55:00
+C110,Cek keuangan,2026-03-03 16:09:00
+C110,Setuju kaprodi,2026-03-04 06:15:00
+C110,Terbit surat,2026-03-04 08:39:00
+C111,Ajukan,2026-02-09 20:15:00
+C111,Periksa berkas,2026-02-09 22:29:00
+C111,Cek keuangan,2026-02-10 22:31:00
+C111,Setuju wali,2026-02-12 01:44:00
+C111,Setuju kaprodi,2026-02-14 08:44:00
+C111,Terbit surat,2026-02-14 10:43:00
+C112,Ajukan,2026-02-25 12:32:00
+C112,Periksa berkas,2026-02-26 08:57:00
+C112,Perbaiki berkas,2026-03-02 17:04:00
+C112,Periksa berkas,2026-03-02 19:58:00
+C112,Setuju wali,2026-03-03 04:55:00
+C112,Cek keuangan,2026-03-03 07:02:00
+C112,Tolak,2026-03-04 18:12:00
+C113,Ajukan,2026-03-12 06:52:00
+C113,Periksa berkas,2026-03-13 01:55:00
+C113,Perbaiki berkas,2026-03-15 16:38:00
+C113,Periksa berkas,2026-03-16 00:43:00
+C113,Cek keuangan,2026-03-16 10:31:00
+C113,Setuju wali,2026-03-16 19:04:00
+C113,Tolak,2026-03-17 03:50:00
+C114,Ajukan,2026-03-10 21:16:00
+C114,Periksa berkas,2026-03-11 17:40:00
+C114,Cek keuangan,2026-03-11 21:02:00
+C114,Setuju wali,2026-03-13 16:18:00
+C114,Setuju kaprodi,2026-03-15 07:26:00
+C114,Terbit surat,2026-03-15 09:45:00
+C115,Ajukan,2026-03-04 21:09:00
+C115,Periksa berkas,2026-03-05 20:55:00
+C115,Setuju wali,2026-03-07 19:53:00
+C115,Cek keuangan,2026-03-09 06:50:00
+C115,Setuju kaprodi,2026-03-10 02:08:00
+C115,Terbit surat,2026-03-10 09:52:00
+C116,Ajukan,2026-02-23 05:19:00
+C116,Periksa berkas,2026-02-24 11:15:00
+C116,Perbaiki berkas,2026-02-25 20:38:00
+C116,Periksa berkas,2026-02-25 23:06:00
+C116,Setuju wali,2026-02-26 07:25:00
+C116,Cek keuangan,2026-02-26 11:31:00
+C116,Setuju kaprodi,2026-02-28 04:48:00
+C116,Terbit surat,2026-02-28 20:38:00
+C117,Ajukan,2026-03-19 11:13:00
+C117,Periksa berkas,2026-03-19 15:18:00
+C117,Setuju wali,2026-03-19 23:50:00
+C117,Cek keuangan,2026-03-20 14:43:00
+C117,Setuju kaprodi,2026-03-21 01:53:00
+C117,Terbit surat,2026-03-21 07:06:00
+C118,Ajukan,2026-02-25 13:34:00
+C118,Periksa berkas,2026-02-26 02:34:00
+C118,Perbaiki berkas,2026-02-27 00:17:00
+C118,Periksa berkas,2026-02-27 08:39:00
+C118,Perbaiki berkas,2026-03-02 12:41:00
+C118,Periksa berkas,2026-03-04 17:25:00
+C118,Setuju wali,2026-03-05 17:18:00
+C118,Cek keuangan,2026-03-07 03:17:00
+C118,Setuju kaprodi,2026-03-07 22:19:00
+C118,Terbit surat,2026-03-08 12:42:00
+C119,Ajukan,2026-03-03 06:41:00
+C119,Periksa berkas,2026-03-03 16:45:00
+C119,Perbaiki berkas,2026-03-03 19:19:00
+C119,Periksa berkas,2026-03-04 19:56:00
+C119,Cek keuangan,2026-03-05 03:22:00
+C119,Setuju wali,2026-03-05 10:39:00
+C119,Setuju kaprodi,2026-03-07 16:13:00
+C119,Terbit surat,2026-03-07 18:25:00
+C120,Ajukan,2026-03-15 21:16:00
+C120,Periksa berkas,2026-03-16 10:30:00
+C120,Setuju wali,2026-03-16 20:55:00
+C120,Cek keuangan,2026-03-19 05:27:00
+C120,Setuju kaprodi,2026-03-19 07:24:00
+C120,Terbit surat,2026-03-19 17:09:00
+C121,Ajukan,2026-03-12 04:14:00
+C121,Periksa berkas,2026-03-12 18:40:00
+C121,Setuju wali,2026-03-14 17:05:00
+C121,Cek keuangan,2026-03-15 20:27:00
+C121,Setuju kaprodi,2026-03-16 19:26:00
+C121,Terbit surat,2026-03-17 13:25:00
+C122,Ajukan,2026-03-20 12:32:00
+C122,Periksa berkas,2026-03-20 19:54:00
+C122,Cek keuangan,2026-03-21 08:16:00
+C122,Setuju wali,2026-03-21 13:30:00
+C122,Setuju kaprodi,2026-03-24 12:59:00
+C122,Terbit surat,2026-03-24 13:27:00
+C123,Ajukan,2026-03-29 23:54:00
+C123,Periksa berkas,2026-03-30 07:16:00
+C123,Setuju wali,2026-03-30 21:24:00
+C123,Cek keuangan,2026-03-31 01:24:00
+C123,Tolak,2026-03-31 04:45:00
+C124,Ajukan,2026-02-25 23:17:00
+C124,Periksa berkas,2026-02-27 12:30:00
+C124,Setuju wali,2026-02-27 15:04:00
+C124,Cek keuangan,2026-02-27 19:49:00
+C124,Setuju kaprodi,2026-02-28 18:37:00
+C124,Terbit surat,2026-03-01 07:38:00
+C125,Ajukan,2026-03-28 13:58:00
+C125,Periksa berkas,2026-03-28 21:22:00
+C125,Cek keuangan,2026-03-29 11:18:00
+C125,Setuju wali,2026-03-29 15:32:00
+C125,Tolak,2026-03-29 21:26:00
+C126,Ajukan,2026-03-18 23:09:00
+C126,Periksa berkas,2026-03-20 15:14:00
+C126,Setuju wali,2026-03-20 20:27:00
+C126,Cek keuangan,2026-03-23 08:53:00
+C126,Setuju kaprodi,2026-03-25 15:26:00
+C126,Terbit surat,2026-03-26 13:58:00
+C127,Ajukan,2026-03-13 07:47:00
+C127,Periksa berkas,2026-03-13 20:42:00
+C127,Cek keuangan,2026-03-15 01:50:00
+C127,Setuju wali,2026-03-16 04:44:00
+C127,Setuju kaprodi,2026-03-23 01:11:00
+C127,Terbit surat,2026-03-23 12:53:00
+C128,Ajukan,2026-02-10 13:04:00
+C128,Periksa berkas,2026-02-11 03:48:00
+C128,Setuju wali,2026-02-14 13:48:00
+C128,Cek keuangan,2026-02-14 14:20:00
+C128,Setuju kaprodi,2026-02-15 01:44:00
+C128,Terbit surat,2026-02-15 03:21:00
+C129,Ajukan,2026-03-09 06:48:00
+C129,Periksa berkas,2026-03-10 19:28:00
+C129,Perbaiki berkas,2026-03-14 11:22:00
+C129,Periksa berkas,2026-03-15 02:18:00
+C129,Cek keuangan,2026-03-15 18:02:00
+C129,Setuju wali,2026-03-17 03:30:00
+C129,Setuju kaprodi,2026-03-19 06:30:00
+C129,Terbit surat,2026-03-19 21:17:00
+C130,Ajukan,2026-02-07 12:28:00
+C130,Periksa berkas,2026-02-07 14:38:00
+C130,Cek keuangan,2026-02-07 23:24:00
+C130,Setuju wali,2026-02-12 03:39:00
+C130,Setuju kaprodi,2026-02-12 20:14:00
+C130,Terbit surat,2026-02-13 11:25:00
+C131,Ajukan,2026-02-25 21:19:00
+C131,Periksa berkas,2026-02-28 18:46:00
+C131,Setuju wali,2026-03-02 06:41:00
+C131,Cek keuangan,2026-03-02 15:05:00
+C131,Setuju kaprodi,2026-03-05 07:44:00
+C131,Terbit surat,2026-03-06 10:24:00
+C132,Ajukan,2026-03-07 09:51:00
+C132,Periksa berkas,2026-03-07 21:40:00
+C132,Cek keuangan,2026-03-08 04:25:00
+C132,Setuju wali,2026-03-08 07:03:00
+C132,Setuju kaprodi,2026-03-09 22:42:00
+C132,Terbit surat,2026-03-10 00:24:00
+C133,Ajukan,2026-02-04 16:23:00
+C133,Periksa berkas,2026-02-06 02:33:00
+C133,Setuju wali,2026-02-08 12:51:00
+C133,Cek keuangan,2026-02-08 17:29:00
+C133,Setuju kaprodi,2026-02-09 09:05:00
+C133,Terbit surat,2026-02-09 10:58:00
+C134,Ajukan,2026-04-01 15:08:00
+C134,Periksa berkas,2026-04-01 16:32:00
+C134,Setuju wali,2026-04-02 12:04:00
+C134,Setuju kaprodi,2026-04-10 13:50:00
+C134,Terbit surat,2026-04-12 06:04:00
+C135,Ajukan,2026-02-24 17:02:00
+C135,Periksa berkas,2026-02-25 23:44:00
+C135,Cek keuangan,2026-02-26 18:26:00
+C135,Setuju wali,2026-02-26 19:10:00
+C135,Setuju kaprodi,2026-03-04 04:34:00
+C135,Terbit surat,2026-03-04 12:22:00
+C136,Ajukan,2026-02-19 18:35:00
+C136,Periksa berkas,2026-02-20 06:10:00
+C136,Cek keuangan,2026-02-20 06:30:00
+C136,Setuju wali,2026-02-21 00:41:00
+C136,Setuju kaprodi,2026-02-22 18:10:00
+C136,Terbit surat,2026-02-23 00:21:00
+C137,Ajukan,2026-02-02 22:00:00
+C137,Periksa berkas,2026-02-03 03:55:00
+C137,Setuju wali,2026-02-04 15:39:00
+C137,Tolak,2026-02-04 17:35:00
+C138,Ajukan,2026-03-23 08:49:00
+C138,Periksa berkas,2026-03-25 06:45:00
+C138,Setuju wali,2026-03-25 09:48:00
+C138,Cek keuangan,2026-03-25 12:15:00
+C138,Setuju kaprodi,2026-03-25 22:31:00
+C138,Terbit surat,2026-03-25 23:54:00
+C139,Ajukan,2026-03-27 01:23:00
+C139,Periksa berkas,2026-03-28 22:13:00
+C139,Perbaiki berkas,2026-04-05 20:57:00
+C139,Periksa berkas,2026-04-06 09:36:00
+C139,Perbaiki berkas,2026-04-06 23:48:00
+C139,Periksa berkas,2026-04-07 16:17:00
+C139,Cek keuangan,2026-04-07 21:12:00
+C139,Setuju wali,2026-04-08 15:58:00
+C139,Setuju kaprodi,2026-04-13 11:26:00
+C139,Terbit surat,2026-04-13 22:30:00
+C140,Ajukan,2026-02-20 02:07:00
+C140,Periksa berkas,2026-02-20 10:28:00
+C140,Setuju wali,2026-02-21 17:09:00
+C140,Cek keuangan,2026-02-23 12:49:00
+C140,Setuju kaprodi,2026-02-27 14:54:00
+C140,Terbit surat,2026-02-27 17:54:00
+C141,Ajukan,2026-03-09 02:58:00
+C141,Periksa berkas,2026-03-09 11:58:00
+C141,Perbaiki berkas,2026-03-10 17:20:00
+C141,Periksa berkas,2026-03-10 22:43:00
+C141,Setuju wali,2026-03-11 06:50:00
+C141,Cek keuangan,2026-03-14 16:46:00
+C141,Setuju kaprodi,2026-03-17 13:35:00
+C141,Terbit surat,2026-03-17 17:15:00
+C142,Ajukan,2026-02-15 08:09:00
+C142,Periksa berkas,2026-02-15 18:38:00
+C142,Cek keuangan,2026-02-15 19:41:00
+C142,Setuju wali,2026-02-22 19:43:00
+C142,Tolak,2026-02-23 12:24:00
+C143,Ajukan,2026-02-20 21:32:00
+C143,Periksa berkas,2026-02-21 15:06:00
+C143,Perbaiki berkas,2026-02-22 21:39:00
+C143,Periksa berkas,2026-02-23 07:58:00
+C143,Cek keuangan,2026-02-23 09:43:00
+C143,Setuju wali,2026-02-23 10:02:00
+C143,Setuju kaprodi,2026-03-02 08:19:00
+C143,Terbit surat,2026-03-03 02:23:00
+C144,Ajukan,2026-02-21 11:03:00
+C144,Periksa berkas,2026-02-21 13:53:00
+C144,Cek keuangan,2026-02-22 16:32:00
+C144,Setuju wali,2026-02-23 14:10:00
+C144,Setuju kaprodi,2026-02-27 03:22:00
+C144,Terbit surat,2026-02-27 10:59:00
+C145,Ajukan,2026-02-04 17:11:00
+C145,Periksa berkas,2026-02-06 22:24:00
+C145,Cek keuangan,2026-02-07 10:16:00
+C145,Setuju wali,2026-02-07 12:54:00
+C145,Setuju kaprodi,2026-02-07 17:00:00
+C145,Terbit surat,2026-02-07 22:19:00
+C146,Ajukan,2026-03-10 07:01:00
+C146,Periksa berkas,2026-03-11 21:42:00
+C146,Setuju wali,2026-03-13 05:36:00
+C146,Cek keuangan,2026-03-13 16:23:00
+C146,Setuju kaprodi,2026-03-19 21:33:00
+C146,Terbit surat,2026-03-20 05:43:00
+C147,Ajukan,2026-02-14 21:22:00
+C147,Periksa berkas,2026-02-15 07:20:00
+C147,Setuju wali,2026-02-16 12:16:00
+C147,Cek keuangan,2026-02-16 16:18:00
+C147,Setuju kaprodi,2026-02-18 17:24:00
+C147,Terbit surat,2026-02-18 19:07:00
+C148,Ajukan,2026-02-23 08:27:00
+C148,Periksa berkas,2026-02-24 06:16:00
+C148,Setuju wali,2026-02-24 06:58:00
+C148,Cek keuangan,2026-02-24 07:51:00
+C148,Setuju kaprodi,2026-02-24 21:54:00
+C148,Terbit surat,2026-02-25 02:35:00
+C149,Ajukan,2026-02-27 19:42:00
+C149,Periksa berkas,2026-03-01 11:04:00
+C149,Perbaiki berkas,2026-03-02 12:50:00
+C149,Periksa berkas,2026-03-03 15:14:00
+C149,Perbaiki berkas,2026-03-04 14:04:00
+C149,Periksa berkas,2026-03-04 23:37:00
+C149,Cek keuangan,2026-03-05 01:44:00
+C149,Setuju wali,2026-03-05 10:20:00
+C149,Setuju kaprodi,2026-03-07 04:02:00
+C149,Terbit surat,2026-03-07 08:50:00
+C150,Ajukan,2026-03-10 16:50:00
+C150,Periksa berkas,2026-03-10 23:13:00
+C150,Cek keuangan,2026-03-11 12:59:00
+C150,Setuju wali,2026-03-11 17:15:00
+C150,Setuju kaprodi,2026-03-13 18:57:00
+C150,Terbit surat,2026-03-14 01:39:00
+C151,Ajukan,2026-03-15 17:52:00
+C151,Periksa berkas,2026-03-16 07:06:00
+C151,Perbaiki berkas,2026-03-16 18:28:00
+C151,Periksa berkas,2026-03-17 02:17:00
+C151,Cek keuangan,2026-03-17 21:18:00
+C151,Setuju wali,2026-03-18 04:40:00
+C151,Tolak,2026-03-18 09:35:00
+C152,Ajukan,2026-02-08 16:51:00
+C152,Periksa berkas,2026-02-10 09:08:00
+C152,Setuju wali,2026-02-12 01:49:00
+C152,Cek keuangan,2026-02-12 03:24:00
+C152,Setuju kaprodi,2026-02-12 21:24:00
+C152,Terbit surat,2026-02-13 02:42:00
+C153,Ajukan,2026-03-26 08:56:00
+C153,Periksa berkas,2026-03-27 03:22:00
+C153,Cek keuangan,2026-03-28 15:25:00
+C153,Setuju wali,2026-03-29 13:49:00
+C153,Setuju kaprodi,2026-03-30 10:33:00
+C153,Terbit surat,2026-03-30 11:59:00
+C154,Ajukan,2026-02-03 03:49:00
+C154,Periksa berkas,2026-02-05 11:18:00
+C154,Setuju wali,2026-02-05 12:36:00
+C154,Cek keuangan,2026-02-06 08:00:00
+C154,Setuju kaprodi,2026-02-07 20:22:00
+C154,Terbit surat,2026-02-07 22:14:00
+C155,Ajukan,2026-03-01 19:46:00
+C155,Periksa berkas,2026-03-03 18:20:00
+C155,Perbaiki berkas,2026-03-04 14:59:00
+C155,Periksa berkas,2026-03-04 15:22:00
+C155,Setuju wali,2026-03-07 23:48:00
+C155,Cek keuangan,2026-03-08 05:39:00
+C155,Setuju kaprodi,2026-03-08 08:47:00
+C155,Terbit surat,2026-03-08 14:49:00
+C156,Ajukan,2026-02-27 11:59:00
+C156,Periksa berkas,2026-02-27 14:41:00
+C156,Perbaiki berkas,2026-03-01 05:58:00
+C156,Periksa berkas,2026-03-01 07:08:00
+C156,Perbaiki berkas,2026-03-05 17:48:00
+C156,Periksa berkas,2026-03-06 01:49:00
+C156,Perbaiki berkas,2026-03-11 21:07:00
+C156,Periksa berkas,2026-03-12 00:21:00
+C156,Cek keuangan,2026-03-12 09:23:00
+C156,Setuju wali,2026-03-13 03:15:00
+C156,Setuju kaprodi,2026-03-14 04:15:00
+C156,Terbit surat,2026-03-14 06:38:00
+C157,Ajukan,2026-02-16 00:47:00
+C157,Periksa berkas,2026-02-16 12:46:00
+C157,Perbaiki berkas,2026-02-16 13:05:00
+C157,Periksa berkas,2026-02-17 15:53:00
+C157,Perbaiki berkas,2026-02-21 06:49:00
+C157,Periksa berkas,2026-02-21 08:25:00
+C157,Perbaiki berkas,2026-02-24 05:29:00
+C157,Periksa berkas,2026-02-26 15:14:00
+C157,Perbaiki berkas,2026-02-26 19:27:00
+C157,Periksa berkas,2026-02-28 22:22:00
+C157,Perbaiki berkas,2026-03-03 21:54:00
+C157,Periksa berkas,2026-03-04 09:55:00
+C157,Perbaiki berkas,2026-03-04 10:19:00
+C157,Periksa berkas,2026-03-04 14:12:00
+C157,Setuju wali,2026-03-05 02:02:00
+C157,Cek keuangan,2026-03-05 10:13:00
+C157,Setuju kaprodi,2026-03-07 15:05:00
+C157,Terbit surat,2026-03-08 12:33:00
+C158,Ajukan,2026-02-18 17:38:00
+C158,Periksa berkas,2026-02-18 20:21:00
+C158,Setuju wali,2026-02-20 11:06:00
+C158,Cek keuangan,2026-02-20 16:57:00
+C158,Setuju kaprodi,2026-02-21 15:55:00
+C158,Terbit surat,2026-02-21 23:48:00
+C159,Ajukan,2026-03-08 11:12:00
+C159,Periksa berkas,2026-03-08 15:51:00
+C159,Perbaiki berkas,2026-03-09 22:24:00
+C159,Periksa berkas,2026-03-10 13:41:00
+C159,Cek keuangan,2026-03-11 06:45:00
+C159,Setuju wali,2026-03-11 11:07:00
+C159,Setuju kaprodi,2026-03-14 05:39:00
+C159,Terbit surat,2026-03-14 16:21:00
+C160,Ajukan,2026-02-20 23:55:00
+C160,Periksa berkas,2026-02-21 19:08:00
+C160,Setuju wali,2026-02-23 19:08:00
+C160,Cek keuangan,2026-02-23 20:31:00
+C160,Setuju kaprodi,2026-02-26 11:45:00
+C160,Terbit surat,2026-02-28 10:41:00
+C161,Ajukan,2026-02-24 16:11:00
+C161,Periksa berkas,2026-02-24 16:26:00
+C161,Perbaiki berkas,2026-02-25 18:10:00
+C161,Periksa berkas,2026-02-26 15:52:00
+C161,Perbaiki berkas,2026-02-28 03:07:00
+C161,Periksa berkas,2026-02-28 09:19:00
+C161,Cek keuangan,2026-02-28 13:33:00
+C161,Setuju wali,2026-03-01 12:08:00
+C161,Setuju kaprodi,2026-03-05 03:55:00
+C161,Terbit surat,2026-03-05 18:17:00
+C162,Ajukan,2026-03-17 05:15:00
+C162,Periksa berkas,2026-03-18 08:38:00
+C162,Setuju wali,2026-03-19 04:33:00
+C162,Cek keuangan,2026-03-19 07:02:00
+C162,Setuju kaprodi,2026-03-19 13:26:00
+C162,Terbit surat,2026-03-19 14:49:00
+C163,Ajukan,2026-03-13 10:00:00
+C163,Periksa berkas,2026-03-13 10:40:00
+C163,Setuju wali,2026-03-13 11:57:00
+C163,Cek keuangan,2026-03-13 11:59:00
+C163,Setuju kaprodi,2026-03-13 13:15:00
+C163,Terbit surat,2026-03-14 09:55:00
+C164,Ajukan,2026-02-21 00:26:00
+C164,Periksa berkas,2026-02-21 16:59:00
+C164,Perbaiki berkas,2026-02-24 12:16:00
+C164,Periksa berkas,2026-02-24 23:27:00
+C164,Cek keuangan,2026-02-24 23:28:00
+C164,Setuju wali,2026-02-27 03:41:00
+C164,Setuju kaprodi,2026-03-02 18:51:00
+C164,Terbit surat,2026-03-03 08:22:00
+C165,Ajukan,2026-02-09 12:50:00
+C165,Periksa berkas,2026-02-11 03:14:00
+C165,Cek keuangan,2026-02-11 09:15:00
+C165,Setuju wali,2026-02-13 20:04:00
+C165,Tolak,2026-02-14 12:49:00
+C166,Ajukan,2026-02-21 18:08:00
+C166,Periksa berkas,2026-02-22 03:08:00
+C166,Perbaiki berkas,2026-02-22 16:36:00
+C166,Periksa berkas,2026-02-24 09:23:00
+C166,Setuju wali,2026-02-27 10:31:00
+C166,Cek keuangan,2026-02-27 23:43:00
+C166,Setuju kaprodi,2026-02-28 12:20:00
+C166,Terbit surat,2026-02-28 19:08:00
+C167,Ajukan,2026-03-16 23:43:00
+C167,Periksa berkas,2026-03-17 01:44:00
+C167,Setuju wali,2026-03-18 23:40:00
+C167,Cek keuangan,2026-03-19 05:35:00
+C167,Setuju kaprodi,2026-03-23 12:50:00
+C167,Terbit surat,2026-03-23 14:51:00
+C168,Ajukan,2026-03-07 13:07:00
+C168,Periksa berkas,2026-03-08 05:55:00
+C168,Cek keuangan,2026-03-08 13:40:00
+C168,Setuju wali,2026-03-09 04:49:00
+C168,Setuju kaprodi,2026-03-09 16:51:00
+C168,Terbit surat,2026-03-09 19:52:00
+C169,Ajukan,2026-02-07 15:20:00
+C169,Periksa berkas,2026-02-08 01:37:00
+C169,Perbaiki berkas,2026-02-08 02:12:00
+C169,Periksa berkas,2026-02-08 05:12:00
+C169,Cek keuangan,2026-02-08 08:12:00
+C169,Setuju wali,2026-02-08 14:01:00
+C169,Setuju kaprodi,2026-02-09 01:53:00
+C169,Terbit surat,2026-02-09 11:03:00
+C170,Ajukan,2026-03-23 00:50:00
+C170,Periksa berkas,2026-03-23 01:00:00
+C170,Cek keuangan,2026-03-23 09:06:00
+C170,Setuju wali,2026-03-25 19:37:00
+C170,Setuju kaprodi,2026-03-26 00:04:00
+C170,Terbit surat,2026-03-26 09:29:00
+C171,Ajukan,2026-02-24 11:07:00
+C171,Periksa berkas,2026-02-25 11:09:00
+C171,Cek keuangan,2026-02-26 20:35:00
+C171,Setuju wali,2026-02-28 05:14:00
+C171,Setuju kaprodi,2026-02-28 15:37:00
+C171,Terbit surat,2026-02-28 22:43:00
+C172,Ajukan,2026-03-02 05:16:00
+C172,Periksa berkas,2026-03-02 05:26:00
+C172,Perbaiki berkas,2026-03-04 02:19:00
+C172,Periksa berkas,2026-03-04 18:03:00
+C172,Setuju wali,2026-03-04 18:27:00
+C172,Cek keuangan,2026-03-05 02:57:00
+C172,Setuju kaprodi,2026-03-05 11:39:00
+C172,Terbit surat,2026-03-05 19:37:00
+C173,Ajukan,2026-03-07 19:28:00
+C173,Periksa berkas,2026-03-08 13:27:00
+C173,Cek keuangan,2026-03-08 14:54:00
+C173,Setuju wali,2026-03-09 01:29:00
+C173,Setuju kaprodi,2026-03-09 14:02:00
+C173,Terbit surat,2026-03-09 14:11:00
+C174,Ajukan,2026-03-05 00:17:00
+C174,Periksa berkas,2026-03-05 12:07:00
+C174,Perbaiki berkas,2026-03-06 08:43:00
+C174,Periksa berkas,2026-03-07 07:41:00
+C174,Cek keuangan,2026-03-07 13:24:00
+C174,Setuju wali,2026-03-07 19:15:00
+C174,Setuju kaprodi,2026-03-10 02:33:00
+C174,Terbit surat,2026-03-10 03:57:00
+C175,Ajukan,2026-02-09 18:13:00
+C175,Periksa berkas,2026-02-09 21:38:00
+C175,Perbaiki berkas,2026-02-10 06:31:00
+C175,Periksa berkas,2026-02-10 22:29:00
+C175,Perbaiki berkas,2026-02-12 19:58:00
+C175,Periksa berkas,2026-02-14 02:06:00
+C175,Cek keuangan,2026-02-15 03:54:00
+C175,Setuju wali,2026-02-16 01:45:00
+C175,Setuju kaprodi,2026-02-16 23:33:00
+C175,Terbit surat,2026-02-17 09:26:00
+C176,Ajukan,2026-03-08 09:35:00
+C176,Periksa berkas,2026-03-08 12:31:00
+C176,Setuju wali,2026-03-10 08:14:00
+C176,Cek keuangan,2026-03-10 11:41:00
+C176,Setuju kaprodi,2026-03-11 01:28:00
+C176,Terbit surat,2026-03-11 08:53:00
+C177,Ajukan,2026-02-27 03:51:00
+C177,Periksa berkas,2026-02-28 05:39:00
+C177,Cek keuangan,2026-02-28 10:24:00
+C177,Setuju wali,2026-02-28 19:47:00
+C177,Setuju kaprodi,2026-02-28 21:17:00
+C177,Terbit surat,2026-03-01 05:06:00
+C178,Ajukan,2026-03-24 05:34:00
+C178,Periksa berkas,2026-03-24 11:36:00
+C178,Setuju wali,2026-03-24 16:15:00
+C178,Cek keuangan,2026-03-25 19:04:00
+C178,Setuju kaprodi,2026-03-28 06:25:00
+C178,Terbit surat,2026-03-28 14:09:00
+C179,Ajukan,2026-02-05 20:24:00
+C179,Periksa berkas,2026-02-06 01:40:00
+C179,Cek keuangan,2026-02-06 05:45:00
+C179,Setuju wali,2026-02-06 06:39:00
+C179,Setuju kaprodi,2026-02-06 10:10:00
+C179,Terbit surat,2026-02-06 11:58:00
+C180,Ajukan,2026-03-27 20:24:00
+C180,Periksa berkas,2026-03-29 10:21:00
+C180,Setuju wali,2026-03-30 10:45:00
+C180,Cek keuangan,2026-03-31 00:18:00
+C180,Setuju kaprodi,2026-04-02 11:13:00
+C180,Terbit surat,2026-04-02 16:12:00
+C181,Ajukan,2026-02-26 10:40:00
+C181,Periksa berkas,2026-02-26 21:42:00
+C181,Setuju wali,2026-03-03 19:49:00
+C181,Cek keuangan,2026-03-04 03:52:00
+C181,Setuju kaprodi,2026-03-04 18:13:00
+C181,Terbit surat,2026-03-06 08:51:00
+C182,Ajukan,2026-03-01 03:51:00
+C182,Periksa berkas,2026-03-04 11:34:00
+C182,Setuju wali,2026-03-04 16:10:00
+C182,Cek keuangan,2026-03-04 19:14:00
+C182,Setuju kaprodi,2026-03-06 18:08:00
+C182,Terbit surat,2026-03-07 14:49:00
+C183,Ajukan,2026-02-07 06:41:00
+C183,Periksa berkas,2026-02-09 02:09:00
+C183,Perbaiki berkas,2026-02-09 13:12:00
+C183,Periksa berkas,2026-02-10 05:45:00
+C183,Setuju wali,2026-02-10 07:14:00
+C183,Cek keuangan,2026-02-10 11:27:00
+C183,Setuju kaprodi,2026-02-10 22:12:00
+C183,Terbit surat,2026-02-11 09:13:00
+C184,Ajukan,2026-03-01 13:32:00
+C184,Periksa berkas,2026-03-04 00:03:00
+C184,Setuju wali,2026-03-06 13:42:00
+C184,Cek keuangan,2026-03-06 18:09:00
+C184,Setuju kaprodi,2026-03-06 18:53:00
+C184,Terbit surat,2026-03-07 10:10:00
+C185,Ajukan,2026-02-19 23:33:00
+C185,Periksa berkas,2026-02-23 17:15:00
+C185,Perbaiki berkas,2026-02-27 11:34:00
+C185,Periksa berkas,2026-02-28 14:23:00
+C185,Cek keuangan,2026-02-28 15:29:00
+C185,Setuju wali,2026-03-02 20:13:00
+C185,Setuju kaprodi,2026-03-14 00:21:00
+C185,Terbit surat,2026-03-14 04:24:00
+C186,Ajukan,2026-02-22 10:11:00
+C186,Periksa berkas,2026-02-22 14:31:00
+C186,Setuju wali,2026-02-23 09:23:00
+C186,Cek keuangan,2026-02-24 06:00:00
+C186,Setuju kaprodi,2026-03-08 06:56:00
+C186,Terbit surat,2026-03-08 15:30:00
+C187,Ajukan,2026-02-22 18:41:00
+C187,Periksa berkas,2026-02-23 10:40:00
+C187,Setuju wali,2026-02-23 13:14:00
+C187,Cek keuangan,2026-02-23 15:46:00
+C187,Setuju kaprodi,2026-02-28 17:09:00
+C187,Terbit surat,2026-02-28 22:14:00
+C188,Ajukan,2026-03-11 10:55:00
+C188,Periksa berkas,2026-03-11 17:47:00
+C188,Cek keuangan,2026-03-12 22:49:00
+C188,Setuju wali,2026-03-16 01:44:00
+C188,Setuju kaprodi,2026-03-16 04:57:00
+C188,Terbit surat,2026-03-16 07:45:00
+C189,Ajukan,2026-03-10 03:53:00
+C189,Periksa berkas,2026-03-11 01:04:00
+C189,Perbaiki berkas,2026-03-11 01:09:00
+C189,Periksa berkas,2026-03-11 19:02:00
+C189,Cek keuangan,2026-03-13 02:09:00
+C189,Setuju wali,2026-03-14 03:49:00
+C189,Setuju kaprodi,2026-03-15 15:32:00
+C189,Terbit surat,2026-03-15 16:14:00
+C190,Ajukan,2026-03-22 23:47:00
+C190,Periksa berkas,2026-03-23 14:46:00
+C190,Cek keuangan,2026-03-24 07:44:00
+C190,Setuju wali,2026-03-24 13:34:00
+C190,Tolak,2026-03-24 14:45:00
+C191,Ajukan,2026-02-15 03:18:00
+C191,Periksa berkas,2026-02-15 16:17:00
+C191,Setuju wali,2026-02-16 15:18:00
+C191,Tolak,2026-02-16 17:33:00
+C192,Ajukan,2026-02-28 23:35:00
+C192,Periksa berkas,2026-03-01 22:50:00
+C192,Perbaiki berkas,2026-03-02 05:58:00
+C192,Periksa berkas,2026-03-02 17:29:00
+C192,Cek keuangan,2026-03-02 21:22:00
+C192,Setuju wali,2026-03-03 07:14:00
+C192,Setuju kaprodi,2026-03-05 05:33:00
+C192,Terbit surat,2026-03-05 16:07:00
+C193,Ajukan,2026-03-11 22:52:00
+C193,Periksa berkas,2026-03-12 23:27:00
+C193,Perbaiki berkas,2026-03-14 05:23:00
+C193,Periksa berkas,2026-03-14 06:58:00
+C193,Cek keuangan,2026-03-14 15:54:00
+C193,Setuju wali,2026-03-15 00:08:00
+C193,Setuju kaprodi,2026-03-16 05:28:00
+C193,Terbit surat,2026-03-16 07:54:00
+C194,Ajukan,2026-03-07 00:20:00
+C194,Periksa berkas,2026-03-07 12:56:00
+C194,Setuju wali,2026-03-07 16:25:00
+C194,Cek keuangan,2026-03-07 18:14:00
+C194,Setuju kaprodi,2026-03-11 11:31:00
+C194,Terbit surat,2026-03-11 16:12:00
+C195,Ajukan,2026-03-13 12:52:00
+C195,Periksa berkas,2026-03-15 00:49:00
+C195,Perbaiki berkas,2026-03-15 20:58:00
+C195,Periksa berkas,2026-03-16 14:52:00
+C195,Cek keuangan,2026-03-16 16:39:00
+C195,Setuju wali,2026-03-16 23:20:00
+C195,Setuju kaprodi,2026-03-20 11:49:00
+C195,Terbit surat,2026-03-20 13:58:00
+C196,Ajukan,2026-02-22 01:51:00
+C196,Periksa berkas,2026-02-22 19:26:00
+C196,Setuju wali,2026-02-24 00:04:00
+C196,Cek keuangan,2026-02-24 07:12:00
+C196,Tolak,2026-02-26 04:28:00
+C197,Ajukan,2026-03-03 19:14:00
+C197,Periksa berkas,2026-03-04 13:21:00
+C197,Cek keuangan,2026-03-04 15:51:00
+C197,Setuju wali,2026-03-04 17:58:00
+C197,Setuju kaprodi,2026-03-07 08:14:00
+C197,Terbit surat,2026-03-07 13:03:00
+C198,Ajukan,2026-02-16 04:01:00
+C198,Periksa berkas,2026-02-17 16:51:00
+C198,Setuju wali,2026-02-20 06:57:00
+C198,Cek keuangan,2026-02-20 09:32:00
+C198,Setuju kaprodi,2026-02-21 13:26:00
+C198,Terbit surat,2026-02-22 03:03:00
+C199,Ajukan,2026-03-29 04:23:00
+C199,Periksa berkas,2026-03-29 05:31:00
+C199,Cek keuangan,2026-03-29 10:30:00
+C199,Setuju wali,2026-03-30 15:15:00
+C199,Setuju kaprodi,2026-03-31 19:45:00
+C199,Terbit surat,2026-04-01 13:22:00
+C200,Ajukan,2026-03-10 09:42:00
+C200,Periksa berkas,2026-03-10 12:49:00
+C200,Cek keuangan,2026-03-10 20:36:00
+C200,Setuju wali,2026-03-12 10:15:00
+C200,Setuju kaprodi,2026-03-13 06:23:00
+C200,Terbit surat,2026-03-13 06:54:00
+C201,Ajukan,2026-03-05 05:45:00
+C201,Periksa berkas,2026-03-07 16:48:00
+C201,Perbaiki berkas,2026-03-09 21:23:00
+C201,Periksa berkas,2026-03-13 06:32:00
+C201,Cek keuangan,2026-03-14 16:36:00
+C201,Setuju wali,2026-03-15 12:57:00
+C201,Setuju kaprodi,2026-03-16 00:14:00
+C201,Terbit surat,2026-03-16 04:50:00
+C202,Ajukan,2026-03-20 16:11:00
+C202,Periksa berkas,2026-03-21 13:42:00
+C202,Cek keuangan,2026-03-22 15:53:00
+C202,Setuju wali,2026-03-22 17:19:00
+C202,Setuju kaprodi,2026-03-27 14:33:00
+C202,Terbit surat,2026-03-27 15:17:00
+C203,Ajukan,2026-03-23 22:43:00
+C203,Periksa berkas,2026-03-24 10:50:00
+C203,Cek keuangan,2026-03-24 19:55:00
+C203,Setuju wali,2026-03-26 05:19:00
+C203,Setuju kaprodi,2026-03-26 23:21:00
+C203,Terbit surat,2026-03-27 04:12:00
+C204,Ajukan,2026-03-17 00:35:00
+C204,Periksa berkas,2026-03-17 09:24:00
+C204,Cek keuangan,2026-03-17 23:48:00
+C204,Setuju wali,2026-03-18 09:46:00
+C204,Setuju kaprodi,2026-03-19 01:33:00
+C204,Terbit surat,2026-03-19 09:44:00
+C205,Ajukan,2026-03-28 05:30:00
+C205,Periksa berkas,2026-03-29 08:34:00
+C205,Cek keuangan,2026-03-29 14:16:00
+C205,Setuju wali,2026-03-31 11:16:00
+C205,Tolak,2026-04-01 05:27:00
+C206,Ajukan,2026-03-29 12:03:00
+C206,Periksa berkas,2026-03-31 12:16:00
+C206,Setuju wali,2026-04-01 13:41:00
+C206,Cek keuangan,2026-04-02 22:58:00
+C206,Setuju kaprodi,2026-04-03 02:44:00
+C206,Terbit surat,2026-04-03 02:54:00
+C207,Ajukan,2026-02-05 08:10:00
+C207,Periksa berkas,2026-02-05 16:00:00
+C207,Cek keuangan,2026-02-06 00:26:00
+C207,Setuju wali,2026-02-06 10:33:00
+C207,Setuju kaprodi,2026-02-08 01:13:00
+C207,Terbit surat,2026-02-08 06:02:00
+C208,Ajukan,2026-03-11 02:26:00
+C208,Periksa berkas,2026-03-12 05:44:00
+C208,Cek keuangan,2026-03-12 23:25:00
+C208,Setuju wali,2026-03-17 00:04:00
+C208,Setuju kaprodi,2026-03-21 08:07:00
+C208,Terbit surat,2026-03-21 11:37:00
+C209,Ajukan,2026-04-01 12:05:00
+C209,Periksa berkas,2026-04-01 13:22:00
+C209,Setuju wali,2026-04-03 09:20:00
+C209,Cek keuangan,2026-04-03 20:08:00
+C209,Setuju kaprodi,2026-04-06 23:57:00
+C209,Terbit surat,2026-04-07 17:24:00
+C210,Ajukan,2026-02-18 17:03:00
+C210,Periksa berkas,2026-02-20 01:46:00
+C210,Perbaiki berkas,2026-02-21 06:08:00
+C210,Periksa berkas,2026-02-21 08:11:00
+C210,Perbaiki berkas,2026-02-23 03:37:00
+C210,Periksa berkas,2026-02-26 19:33:00
+C210,Setuju wali,2026-02-28 07:39:00
+C210,Cek keuangan,2026-02-28 21:38:00
+C210,Setuju kaprodi,2026-03-01 13:50:00
+C210,Terbit surat,2026-03-01 14:44:00
+C211,Ajukan,2026-03-27 13:09:00
+C211,Periksa berkas,2026-03-27 17:35:00
+C211,Perbaiki berkas,2026-03-27 18:30:00
+C211,Periksa berkas,2026-03-27 20:38:00
+C211,Cek keuangan,2026-03-28 11:21:00
+C211,Setuju wali,2026-03-29 21:32:00
+C211,Setuju kaprodi,2026-03-30 16:16:00
+C211,Terbit surat,2026-03-31 07:02:00
+C212,Ajukan,2026-03-25 12:47:00
+C212,Periksa berkas,2026-03-26 06:07:00
+C212,Cek keuangan,2026-03-26 07:18:00
+C212,Setuju wali,2026-03-28 05:19:00
+C212,Setuju kaprodi,2026-03-30 06:06:00
+C212,Terbit surat,2026-03-30 06:29:00
+C213,Ajukan,2026-02-22 02:30:00
+C213,Periksa berkas,2026-02-22 09:45:00
+C213,Cek keuangan,2026-02-22 12:26:00
+C213,Setuju wali,2026-02-22 23:41:00
+C213,Setuju kaprodi,2026-02-26 16:37:00
+C213,Terbit surat,2026-02-26 20:33:00
+C214,Ajukan,2026-03-20 23:58:00
+C214,Periksa berkas,2026-03-21 04:38:00
+C214,Setuju wali,2026-03-21 09:43:00
+C214,Setuju kaprodi,2026-03-22 14:43:00
+C214,Terbit surat,2026-03-22 19:05:00
+C215,Ajukan,2026-03-02 19:04:00
+C215,Periksa berkas,2026-03-05 04:29:00
+C215,Cek keuangan,2026-03-05 11:55:00
+C215,Setuju wali,2026-03-08 21:15:00
+C215,Setuju kaprodi,2026-03-09 02:21:00
+C215,Terbit surat,2026-03-09 05:31:00
+C216,Ajukan,2026-02-10 00:27:00
+C216,Periksa berkas,2026-02-11 05:47:00
+C216,Cek keuangan,2026-02-11 05:58:00
+C216,Setuju wali,2026-02-11 21:40:00
+C216,Tolak,2026-02-12 00:46:00
+C217,Ajukan,2026-03-10 11:50:00
+C217,Periksa berkas,2026-03-10 13:47:00
+C217,Perbaiki berkas,2026-03-14 09:32:00
+C217,Periksa berkas,2026-03-14 10:08:00
+C217,Perbaiki berkas,2026-03-15 18:47:00
+C217,Periksa berkas,2026-03-16 00:07:00
+C217,Cek keuangan,2026-03-16 08:18:00
+C217,Setuju wali,2026-03-17 05:46:00
+C217,Setuju kaprodi,2026-03-18 19:01:00
+C217,Terbit surat,2026-03-18 21:54:00
+C218,Ajukan,2026-02-05 13:48:00
+C218,Periksa berkas,2026-02-06 19:10:00
+C218,Setuju wali,2026-02-06 22:50:00
+C218,Setuju kaprodi,2026-02-12 10:36:00
+C218,Terbit surat,2026-02-12 14:14:00
+C219,Ajukan,2026-02-25 10:04:00
+C219,Periksa berkas,2026-02-25 10:09:00
+C219,Setuju wali,2026-02-25 11:59:00
+C219,Cek keuangan,2026-02-26 08:39:00
+C219,Setuju kaprodi,2026-03-11 08:21:00
+C219,Terbit surat,2026-03-11 10:33:00
+C220,Ajukan,2026-03-08 21:04:00
+C220,Periksa berkas,2026-03-08 23:02:00
+C220,Cek keuangan,2026-03-09 14:32:00
+C220,Setuju wali,2026-03-09 16:06:00
+C220,Setuju kaprodi,2026-03-16 03:14:00
+C220,Terbit surat,2026-03-16 07:40:00
+C221,Ajukan,2026-03-29 05:17:00
+C221,Periksa berkas,2026-04-02 00:15:00
+C221,Cek keuangan,2026-04-02 08:40:00
+C221,Setuju wali,2026-04-04 21:07:00
+C221,Setuju kaprodi,2026-04-05 20:02:00
+C221,Terbit surat,2026-04-05 20:54:00
+C222,Ajukan,2026-02-15 22:19:00
+C222,Periksa berkas,2026-02-15 23:51:00
+C222,Cek keuangan,2026-02-16 13:31:00
+C222,Setuju wali,2026-02-18 20:54:00
+C222,Setuju kaprodi,2026-02-19 22:02:00
+C222,Terbit surat,2026-02-20 02:53:00
+C223,Ajukan,2026-02-13 16:48:00
+C223,Periksa berkas,2026-02-13 19:44:00
+C223,Cek keuangan,2026-02-14 17:48:00
+C223,Setuju wali,2026-02-15 03:42:00
+C223,Setuju kaprodi,2026-02-17 01:19:00
+C223,Terbit surat,2026-02-17 01:37:00
+C224,Ajukan,2026-03-20 05:04:00
+C224,Periksa berkas,2026-03-21 23:02:00
+C224,Setuju wali,2026-03-23 21:13:00
+C224,Cek keuangan,2026-03-24 06:16:00
+C224,Setuju kaprodi,2026-03-25 02:06:00
+C224,Terbit surat,2026-03-25 03:48:00
+C225,Ajukan,2026-02-08 20:05:00
+C225,Periksa berkas,2026-02-08 21:16:00
+C225,Cek keuangan,2026-02-09 00:56:00
+C225,Setuju wali,2026-02-10 16:38:00
+C225,Setuju kaprodi,2026-02-11 07:21:00
+C225,Terbit surat,2026-02-11 08:07:00
+C226,Ajukan,2026-02-14 09:23:00
+C226,Periksa berkas,2026-02-16 21:07:00
+C226,Setuju wali,2026-02-17 03:52:00
+C226,Setuju kaprodi,2026-02-17 18:30:00
+C226,Terbit surat,2026-02-17 19:29:00
+C227,Ajukan,2026-03-15 02:20:00
+C227,Periksa berkas,2026-03-16 14:06:00
+C227,Setuju wali,2026-03-17 08:38:00
+C227,Cek keuangan,2026-03-17 11:39:00
+C227,Setuju kaprodi,2026-03-17 17:52:00
+C227,Terbit surat,2026-03-18 09:18:00
+C228,Ajukan,2026-02-21 03:41:00
+C228,Periksa berkas,2026-02-21 15:38:00
+C228,Perbaiki berkas,2026-02-23 05:09:00
+C228,Periksa berkas,2026-02-25 21:39:00
+C228,Cek keuangan,2026-02-25 22:36:00
+C228,Setuju wali,2026-02-26 06:30:00
+C228,Setuju kaprodi,2026-03-02 08:18:00
+C228,Terbit surat,2026-03-02 20:07:00
+C229,Ajukan,2026-02-21 08:38:00
+C229,Periksa berkas,2026-02-22 04:55:00
+C229,Perbaiki berkas,2026-02-22 16:51:00
+C229,Periksa berkas,2026-02-23 09:26:00
+C229,Cek keuangan,2026-02-23 15:50:00
+C229,Setuju wali,2026-02-25 01:13:00
+C229,Setuju kaprodi,2026-02-27 01:13:00
+C229,Terbit surat,2026-02-27 04:25:00
+C230,Ajukan,2026-02-12 14:28:00
+C230,Periksa berkas,2026-02-13 11:49:00
+C230,Perbaiki berkas,2026-02-18 18:18:00
+C230,Periksa berkas,2026-02-19 19:39:00
+C230,Cek keuangan,2026-02-21 21:52:00
+C230,Setuju wali,2026-02-23 06:14:00
+C230,Setuju kaprodi,2026-02-24 15:26:00
+C230,Terbit surat,2026-02-25 07:50:00
+C231,Ajukan,2026-02-08 06:51:00
+C231,Periksa berkas,2026-02-08 09:29:00
+C231,Perbaiki berkas,2026-02-13 13:47:00
+C231,Periksa berkas,2026-02-13 15:44:00
+C231,Setuju wali,2026-02-13 18:05:00
+C231,Cek keuangan,2026-02-14 06:07:00
+C231,Setuju kaprodi,2026-02-27 04:44:00
+C231,Terbit surat,2026-02-27 05:41:00
+C232,Ajukan,2026-02-28 19:36:00
+C232,Periksa berkas,2026-03-01 10:54:00
+C232,Perbaiki berkas,2026-03-02 05:42:00
+C232,Periksa berkas,2026-03-02 19:30:00
+C232,Setuju wali,2026-03-04 01:01:00
+C232,Cek keuangan,2026-03-04 17:49:00
+C232,Setuju kaprodi,2026-03-06 05:08:00
+C232,Terbit surat,2026-03-06 12:26:00
+C233,Ajukan,2026-02-18 21:37:00
+C233,Periksa berkas,2026-02-22 14:33:00
+C233,Setuju wali,2026-02-25 14:50:00
+C233,Cek keuangan,2026-02-26 02:08:00
+C233,Setuju kaprodi,2026-02-28 18:57:00
+C233,Terbit surat,2026-02-28 21:42:00
+C234,Ajukan,2026-03-26 03:22:00
+C234,Periksa berkas,2026-03-27 18:57:00
+C234,Setuju wali,2026-03-31 14:05:00
+C234,Cek keuangan,2026-03-31 19:22:00
+C234,Setuju kaprodi,2026-04-07 04:53:00
+C234,Terbit surat,2026-04-07 11:14:00
+C235,Ajukan,2026-03-06 11:38:00
+C235,Periksa berkas,2026-03-06 17:42:00
+C235,Perbaiki berkas,2026-03-06 18:55:00
+C235,Periksa berkas,2026-03-07 02:57:00
+C235,Cek keuangan,2026-03-07 17:38:00
+C235,Setuju wali,2026-03-07 19:08:00
+C235,Setuju kaprodi,2026-03-10 06:20:00
+C235,Terbit surat,2026-03-10 10:02:00
+C236,Ajukan,2026-03-31 08:02:00
+C236,Periksa berkas,2026-03-31 15:17:00
+C236,Perbaiki berkas,2026-04-02 12:02:00
+C236,Periksa berkas,2026-04-03 00:04:00
+C236,Setuju wali,2026-04-05 22:45:00
+C236,Cek keuangan,2026-04-06 06:55:00
+C236,Setuju kaprodi,2026-04-10 15:48:00
+C236,Terbit surat,2026-04-10 19:01:00
+C237,Ajukan,2026-02-08 01:29:00
+C237,Periksa berkas,2026-02-08 11:48:00
+C237,Cek keuangan,2026-02-08 12:56:00
+C237,Setuju wali,2026-02-10 07:47:00
+C237,Setuju kaprodi,2026-02-21 05:58:00
+C237,Terbit surat,2026-02-21 06:18:00
+C238,Ajukan,2026-03-22 14:41:00
+C238,Periksa berkas,2026-03-23 06:52:00
+C238,Setuju wali,2026-03-23 12:01:00
+C238,Cek keuangan,2026-03-24 06:44:00
+C238,Setuju kaprodi,2026-03-27 10:52:00
+C238,Terbit surat,2026-03-28 00:31:00
+C239,Ajukan,2026-03-15 11:08:00
+C239,Periksa berkas,2026-03-16 09:52:00
+C239,Cek keuangan,2026-03-16 23:02:00
+C239,Setuju wali,2026-03-17 16:49:00
+C239,Setuju kaprodi,2026-03-17 20:43:00
+C239,Terbit surat,2026-03-17 21:14:00
+C240,Ajukan,2026-03-07 03:57:00
+C240,Periksa berkas,2026-03-07 09:50:00
+C240,Perbaiki berkas,2026-03-09 03:21:00
+C240,Periksa berkas,2026-03-09 03:39:00
+C240,Perbaiki berkas,2026-03-10 23:45:00
+C240,Periksa berkas,2026-03-11 09:09:00
+C240,Perbaiki berkas,2026-03-14 16:36:00
+C240,Periksa berkas,2026-03-15 12:44:00
+C240,Cek keuangan,2026-03-16 01:56:00
+C240,Setuju wali,2026-03-16 15:18:00
+C240,Setuju kaprodi,2026-03-17 13:25:00
+C240,Terbit surat,2026-03-17 14:20:00
+C241,Ajukan,2026-03-20 07:41:00
+C241,Periksa berkas,2026-03-20 16:32:00
+C241,Setuju wali,2026-03-20 20:10:00
+C241,Cek keuangan,2026-03-21 05:32:00
+C241,Setuju kaprodi,2026-03-21 17:52:00
+C241,Terbit surat,2026-03-22 04:08:00
+C242,Ajukan,2026-03-19 04:12:00
+C242,Periksa berkas,2026-03-20 14:29:00
+C242,Setuju wali,2026-03-21 03:06:00
+C242,Cek keuangan,2026-03-21 09:02:00
+C242,Setuju kaprodi,2026-03-30 06:02:00
+C242,Terbit surat,2026-03-30 06:21:00
+C243,Ajukan,2026-04-01 12:48:00
+C243,Periksa berkas,2026-04-02 21:53:00
+C243,Setuju wali,2026-04-03 07:21:00
+C243,Cek keuangan,2026-04-03 17:43:00
+C243,Setuju kaprodi,2026-04-08 01:57:00
+C243,Terbit surat,2026-04-08 10:39:00
+C244,Ajukan,2026-02-05 15:33:00
+C244,Periksa berkas,2026-02-07 15:34:00
+C244,Cek keuangan,2026-02-08 09:24:00
+C244,Setuju wali,2026-02-11 02:39:00
+C244,Tolak,2026-02-11 12:19:00
+C245,Ajukan,2026-03-24 23:22:00
+C245,Periksa berkas,2026-03-27 08:30:00
+C245,Setuju wali,2026-03-27 15:03:00
+C245,Cek keuangan,2026-03-28 06:39:00
+C245,Tolak,2026-03-28 13:49:00
+C246,Ajukan,2026-02-10 10:47:00
+C246,Periksa berkas,2026-02-12 02:26:00
+C246,Cek keuangan,2026-02-12 03:19:00
+C246,Setuju wali,2026-02-12 17:56:00
+C246,Setuju kaprodi,2026-02-16 10:16:00
+C246,Terbit surat,2026-02-16 19:38:00
+C247,Ajukan,2026-02-11 13:42:00
+C247,Periksa berkas,2026-02-12 16:10:00
+C247,Perbaiki berkas,2026-02-13 06:23:00
+C247,Periksa berkas,2026-02-15 12:31:00
+C247,Setuju wali,2026-02-17 00:11:00
+C247,Cek keuangan,2026-02-17 02:15:00
+C247,Setuju kaprodi,2026-02-22 01:34:00
+C247,Terbit surat,2026-02-22 19:01:00
+C248,Ajukan,2026-02-05 08:05:00
+C248,Periksa berkas,2026-02-06 05:43:00
+C248,Perbaiki berkas,2026-02-10 22:28:00
+C248,Periksa berkas,2026-02-11 04:17:00
+C248,Cek keuangan,2026-02-11 16:41:00
+C248,Setuju wali,2026-02-13 07:14:00
+C248,Setuju kaprodi,2026-02-14 03:03:00
+C248,Terbit surat,2026-02-14 23:37:00
+C249,Ajukan,2026-02-22 14:33:00
+C249,Periksa berkas,2026-02-22 17:50:00
+C249,Cek keuangan,2026-02-22 23:24:00
+C249,Setuju wali,2026-02-23 08:27:00
+C249,Setuju kaprodi,2026-02-25 11:20:00
+C249,Terbit surat,2026-02-26 08:01:00
+C250,Ajukan,2026-02-03 16:47:00
+C250,Periksa berkas,2026-02-03 19:56:00
+C250,Setuju wali,2026-02-06 12:53:00
+C250,Cek keuangan,2026-02-06 20:51:00
+C250,Setuju kaprodi,2026-02-10 12:36:00
+C250,Terbit surat,2026-02-11 08:15:00
+C251,Ajukan,2026-02-12 15:58:00
+C251,Periksa berkas,2026-02-12 22:52:00
+C251,Perbaiki berkas,2026-02-14 08:34:00
+C251,Periksa berkas,2026-02-15 22:33:00
+C251,Perbaiki berkas,2026-02-16 20:03:00
+C251,Periksa berkas,2026-02-18 05:18:00
+C251,Perbaiki berkas,2026-02-23 14:51:00
+C251,Periksa berkas,2026-02-25 04:14:00
+C251,Perbaiki berkas,2026-02-25 06:11:00
+C251,Periksa berkas,2026-02-25 07:28:00
+C251,Perbaiki berkas,2026-02-25 11:57:00
+C251,Periksa berkas,2026-02-26 02:01:00
+C251,Setuju wali,2026-02-28 16:58:00
+C251,Cek keuangan,2026-03-01 15:22:00
+C251,Setuju kaprodi,2026-03-07 04:32:00
+C251,Terbit surat,2026-03-07 10:40:00
+C252,Ajukan,2026-03-17 05:14:00
+C252,Periksa berkas,2026-03-17 19:49:00
+C252,Cek keuangan,2026-03-18 03:48:00
+C252,Setuju wali,2026-03-18 18:56:00
+C252,Setuju kaprodi,2026-03-19 06:26:00
+C252,Terbit surat,2026-03-19 19:24:00
+C253,Ajukan,2026-02-14 07:57:00
+C253,Periksa berkas,2026-02-14 16:26:00
+C253,Setuju wali,2026-02-18 04:26:00
+C253,Cek keuangan,2026-02-18 07:29:00
+C253,Setuju kaprodi,2026-02-20 01:33:00
+C253,Terbit surat,2026-02-20 12:54:00
+C254,Ajukan,2026-03-30 07:58:00
+C254,Periksa berkas,2026-03-30 11:27:00
+C254,Cek keuangan,2026-03-31 01:40:00
+C254,Setuju wali,2026-03-31 17:50:00
+C254,Setuju kaprodi,2026-04-01 20:37:00
+C254,Terbit surat,2026-04-01 20:44:00
+C255,Ajukan,2026-03-09 18:01:00
+C255,Periksa berkas,2026-03-10 08:42:00
+C255,Setuju wali,2026-03-11 11:28:00
+C255,Cek keuangan,2026-03-11 13:01:00
+C255,Setuju kaprodi,2026-03-11 15:00:00
+C255,Terbit surat,2026-03-11 20:12:00
+C256,Ajukan,2026-03-31 19:19:00
+C256,Periksa berkas,2026-04-02 04:59:00
+C256,Perbaiki berkas,2026-04-03 16:34:00
+C256,Periksa berkas,2026-04-04 18:21:00
+C256,Cek keuangan,2026-04-04 20:49:00
+C256,Setuju wali,2026-04-07 08:18:00
+C256,Setuju kaprodi,2026-04-09 01:37:00
+C256,Terbit surat,2026-04-09 14:01:00
+C257,Ajukan,2026-03-06 00:40:00
+C257,Periksa berkas,2026-03-08 06:44:00
+C257,Cek keuangan,2026-03-08 07:18:00
+C257,Setuju wali,2026-03-09 15:41:00
+C257,Setuju kaprodi,2026-03-10 01:43:00
+C257,Terbit surat,2026-03-10 12:17:00
+C258,Ajukan,2026-03-05 04:49:00
+C258,Periksa berkas,2026-03-05 05:31:00
+C258,Cek keuangan,2026-03-05 18:24:00
+C258,Setuju wali,2026-03-06 05:42:00
+C258,Setuju kaprodi,2026-03-07 18:55:00
+C258,Terbit surat,2026-03-08 10:57:00
+C259,Ajukan,2026-03-07 10:08:00
+C259,Periksa berkas,2026-03-08 04:59:00
+C259,Setuju wali,2026-03-09 03:04:00
+C259,Cek keuangan,2026-03-10 12:48:00
+C259,Tolak,2026-03-11 03:11:00
+C260,Ajukan,2026-03-12 04:06:00
+C260,Periksa berkas,2026-03-12 08:42:00
+C260,Cek keuangan,2026-03-12 14:47:00
+C260,Setuju wali,2026-03-12 17:32:00
+C260,Setuju kaprodi,2026-03-17 20:54:00
+C260,Terbit surat,2026-03-17 22:15:00
+C261,Ajukan,2026-02-10 07:54:00
+C261,Periksa berkas,2026-02-10 09:06:00
+C261,Perbaiki berkas,2026-02-10 21:28:00
+C261,Periksa berkas,2026-02-11 08:28:00
+C261,Cek keuangan,2026-02-11 15:06:00
+C261,Setuju wali,2026-02-14 04:22:00
+C261,Setuju kaprodi,2026-02-15 00:02:00
+C261,Terbit surat,2026-02-15 01:47:00
+C262,Ajukan,2026-03-31 14:38:00
+C262,Periksa berkas,2026-04-01 01:43:00
+C262,Cek keuangan,2026-04-01 18:40:00
+C262,Setuju wali,2026-04-01 20:34:00
+C262,Setuju kaprodi,2026-04-09 22:37:00
+C262,Terbit surat,2026-04-11 09:53:00
+C263,Ajukan,2026-02-17 07:03:00
+C263,Periksa berkas,2026-02-17 11:28:00
+C263,Cek keuangan,2026-02-18 07:35:00
+C263,Setuju wali,2026-02-19 04:02:00
+C263,Setuju kaprodi,2026-02-20 00:30:00
+C263,Terbit surat,2026-02-20 04:33:00
+C264,Ajukan,2026-02-18 23:03:00
+C264,Periksa berkas,2026-02-19 05:59:00
+C264,Perbaiki berkas,2026-02-20 05:44:00
+C264,Periksa berkas,2026-02-20 06:04:00
+C264,Setuju wali,2026-02-21 08:58:00
+C264,Cek keuangan,2026-02-21 17:08:00
+C264,Setuju kaprodi,2026-02-23 23:18:00
+C264,Terbit surat,2026-02-24 02:22:00
+C265,Ajukan,2026-02-10 17:33:00
+C265,Periksa berkas,2026-02-11 02:10:00
+C265,Cek keuangan,2026-02-11 15:50:00
+C265,Setuju wali,2026-02-12 02:27:00
+C265,Setuju kaprodi,2026-02-12 04:19:00
+C265,Terbit surat,2026-02-12 07:18:00
+C266,Ajukan,2026-04-01 00:56:00
+C266,Periksa berkas,2026-04-01 23:40:00
+C266,Cek keuangan,2026-04-02 09:15:00
+C266,Setuju wali,2026-04-02 13:59:00
+C266,Setuju kaprodi,2026-04-05 22:35:00
+C266,Terbit surat,2026-04-06 02:41:00
+C267,Ajukan,2026-03-04 06:10:00
+C267,Periksa berkas,2026-03-05 22:14:00
+C267,Perbaiki berkas,2026-03-06 14:25:00
+C267,Periksa berkas,2026-03-06 14:38:00
+C267,Cek keuangan,2026-03-06 17:38:00
+C267,Setuju wali,2026-03-11 12:31:00
+C267,Setuju kaprodi,2026-03-12 11:34:00
+C267,Terbit surat,2026-03-12 12:52:00
+C268,Ajukan,2026-02-16 09:16:00
+C268,Periksa berkas,2026-02-16 09:41:00
+C268,Setuju wali,2026-02-16 21:36:00
+C268,Cek keuangan,2026-02-16 23:38:00
+C268,Setuju kaprodi,2026-02-19 22:20:00
+C268,Terbit surat,2026-02-20 02:26:00
+C269,Ajukan,2026-02-14 19:53:00
+C269,Periksa berkas,2026-02-15 03:45:00
+C269,Cek keuangan,2026-02-15 09:46:00
+C269,Setuju wali,2026-02-19 14:33:00
+C269,Setuju kaprodi,2026-02-25 18:49:00
+C269,Terbit surat,2026-02-26 21:15:00
+C270,Ajukan,2026-02-14 04:56:00
+C270,Periksa berkas,2026-02-14 17:54:00
+C270,Setuju wali,2026-02-14 18:15:00
+C270,Cek keuangan,2026-02-15 03:28:00
+C270,Setuju kaprodi,2026-02-17 03:40:00
+C270,Terbit surat,2026-02-17 14:42:00
+C271,Ajukan,2026-02-28 09:43:00
+C271,Periksa berkas,2026-03-01 01:57:00
+C271,Perbaiki berkas,2026-03-01 13:37:00
+C271,Periksa berkas,2026-03-04 03:00:00
+C271,Setuju wali,2026-03-05 03:44:00
+C271,Cek keuangan,2026-03-06 08:50:00
+C271,Setuju kaprodi,2026-03-07 08:19:00
+C271,Terbit surat,2026-03-07 13:26:00
+C272,Ajukan,2026-03-14 21:34:00
+C272,Periksa berkas,2026-03-14 22:51:00
+C272,Perbaiki berkas,2026-03-15 08:21:00
+C272,Periksa berkas,2026-03-15 12:40:00
+C272,Cek keuangan,2026-03-15 23:53:00
+C272,Setuju wali,2026-03-17 15:31:00
+C272,Setuju kaprodi,2026-03-19 18:27:00
+C272,Terbit surat,2026-03-19 20:49:00
+C273,Ajukan,2026-03-10 13:00:00
+C273,Periksa berkas,2026-03-10 15:40:00
+C273,Cek keuangan,2026-03-10 18:13:00
+C273,Setuju wali,2026-03-11 13:13:00
+C273,Setuju kaprodi,2026-03-11 17:42:00
+C273,Terbit surat,2026-03-12 08:23:00
+C274,Ajukan,2026-03-27 18:32:00
+C274,Periksa berkas,2026-03-27 19:56:00
+C274,Perbaiki berkas,2026-03-28 05:02:00
+C274,Periksa berkas,2026-03-28 06:09:00
+C274,Perbaiki berkas,2026-03-30 09:40:00
+C274,Periksa berkas,2026-03-31 13:07:00
+C274,Cek keuangan,2026-03-31 22:53:00
+C274,Setuju wali,2026-04-02 09:13:00
+C274,Setuju kaprodi,2026-04-02 12:51:00
+C274,Terbit surat,2026-04-02 22:36:00
+C275,Ajukan,2026-03-05 11:27:00
+C275,Periksa berkas,2026-03-06 08:45:00
+C275,Cek keuangan,2026-03-06 09:12:00
+C275,Setuju wali,2026-03-06 09:38:00
+C275,Setuju kaprodi,2026-03-10 16:00:00
+C275,Terbit surat,2026-03-10 20:36:00
+C276,Ajukan,2026-02-22 05:38:00
+C276,Periksa berkas,2026-02-22 07:01:00
+C276,Perbaiki berkas,2026-02-23 08:36:00
+C276,Periksa berkas,2026-02-23 08:37:00
+C276,Cek keuangan,2026-02-23 08:40:00
+C276,Setuju wali,2026-02-25 08:47:00
+C276,Tolak,2026-02-25 09:46:00
+C277,Ajukan,2026-02-09 11:23:00
+C277,Periksa berkas,2026-02-11 13:24:00
+C277,Cek keuangan,2026-02-11 13:37:00
+C277,Setuju wali,2026-02-11 15:42:00
+C277,Setuju kaprodi,2026-02-11 21:46:00
+C277,Terbit surat,2026-02-11 23:38:00
+C278,Ajukan,2026-02-02 10:10:00
+C278,Periksa berkas,2026-02-03 00:09:00
+C278,Setuju wali,2026-02-03 11:23:00
+C278,Cek keuangan,2026-02-03 15:12:00
+C278,Setuju kaprodi,2026-02-11 15:50:00
+C278,Terbit surat,2026-02-11 15:53:00
+C279,Ajukan,2026-03-19 16:28:00
+C279,Periksa berkas,2026-03-19 19:41:00
+C279,Cek keuangan,2026-03-20 11:53:00
+C279,Setuju wali,2026-03-20 13:48:00
+C279,Setuju kaprodi,2026-03-22 08:31:00
+C279,Terbit surat,2026-03-22 10:37:00
+C280,Ajukan,2026-03-06 19:52:00
+C280,Periksa berkas,2026-03-06 21:40:00
+C280,Cek keuangan,2026-03-07 04:03:00
+C280,Setuju wali,2026-03-07 10:29:00
+C280,Setuju kaprodi,2026-03-10 10:11:00
+C280,Terbit surat,2026-03-10 17:55:00
+C281,Ajukan,2026-03-14 10:14:00
+C281,Periksa berkas,2026-03-14 23:32:00
+C281,Perbaiki berkas,2026-03-15 10:37:00
+C281,Periksa berkas,2026-03-15 16:15:00
+C281,Perbaiki berkas,2026-03-16 01:24:00
+C281,Periksa berkas,2026-03-17 02:53:00
+C281,Perbaiki berkas,2026-03-19 04:33:00
+C281,Periksa berkas,2026-03-20 11:39:00
+C281,Setuju wali,2026-03-21 07:24:00
+C281,Cek keuangan,2026-03-22 02:34:00
+C281,Setuju kaprodi,2026-03-22 19:23:00
+C281,Terbit surat,2026-03-22 23:59:00
+C282,Ajukan,2026-03-03 01:33:00
+C282,Periksa berkas,2026-03-04 08:41:00
+C282,Perbaiki berkas,2026-03-04 20:18:00
+C282,Periksa berkas,2026-03-06 17:08:00
+C282,Cek keuangan,2026-03-06 17:43:00
+C282,Setuju wali,2026-03-07 07:57:00
+C282,Setuju kaprodi,2026-03-10 16:35:00
+C282,Terbit surat,2026-03-10 21:52:00
+C283,Ajukan,2026-02-27 05:23:00
+C283,Periksa berkas,2026-02-28 10:07:00
+C283,Perbaiki berkas,2026-03-01 01:45:00
+C283,Periksa berkas,2026-03-01 17:43:00
+C283,Setuju wali,2026-03-01 19:38:00
+C283,Cek keuangan,2026-03-01 19:58:00
+C283,Setuju kaprodi,2026-03-03 03:38:00
+C283,Terbit surat,2026-03-03 05:41:00
+C284,Ajukan,2026-02-23 09:59:00
+C284,Periksa berkas,2026-02-24 10:08:00
+C284,Cek keuangan,2026-02-24 23:09:00
+C284,Setuju wali,2026-02-26 20:57:00
+C284,Setuju kaprodi,2026-02-28 13:00:00
+C284,Terbit surat,2026-03-01 11:03:00
+C285,Ajukan,2026-02-23 14:44:00
+C285,Periksa berkas,2026-02-24 02:20:00
+C285,Cek keuangan,2026-02-25 01:02:00
+C285,Setuju wali,2026-02-25 23:45:00
+C285,Setuju kaprodi,2026-02-26 14:57:00
+C285,Terbit surat,2026-02-27 12:54:00
+C286,Ajukan,2026-02-06 06:45:00
+C286,Periksa berkas,2026-02-07 14:26:00
+C286,Perbaiki berkas,2026-02-08 09:00:00
+C286,Periksa berkas,2026-02-09 21:00:00
+C286,Setuju wali,2026-02-10 20:26:00
+C286,Cek keuangan,2026-02-10 23:44:00
+C286,Setuju kaprodi,2026-02-11 21:25:00
+C286,Terbit surat,2026-02-12 06:39:00
+C287,Ajukan,2026-03-24 21:47:00
+C287,Periksa berkas,2026-03-26 16:55:00
+C287,Setuju wali,2026-04-02 07:58:00
+C287,Cek keuangan,2026-04-02 11:00:00
+C287,Setuju kaprodi,2026-04-11 07:56:00
+C287,Terbit surat,2026-04-11 22:44:00
+C288,Ajukan,2026-02-18 23:14:00
+C288,Periksa berkas,2026-02-19 10:31:00
+C288,Setuju wali,2026-02-20 20:08:00
+C288,Cek keuangan,2026-02-20 22:58:00
+C288,Setuju kaprodi,2026-03-02 23:15:00
+C288,Terbit surat,2026-03-03 06:29:00
+C289,Ajukan,2026-03-19 13:46:00
+C289,Periksa berkas,2026-03-19 22:36:00
+C289,Cek keuangan,2026-03-20 00:48:00
+C289,Setuju wali,2026-03-20 05:18:00
+C289,Setuju kaprodi,2026-03-21 20:10:00
+C289,Terbit surat,2026-03-21 20:37:00
+C290,Ajukan,2026-02-09 12:48:00
+C290,Periksa berkas,2026-02-10 00:26:00
+C290,Perbaiki berkas,2026-02-10 01:54:00
+C290,Periksa berkas,2026-02-10 10:16:00
+C290,Setuju wali,2026-02-10 19:48:00
+C290,Cek keuangan,2026-02-11 02:56:00
+C290,Setuju kaprodi,2026-02-11 15:27:00
+C290,Terbit surat,2026-02-11 16:25:00
+C291,Ajukan,2026-03-20 00:29:00
+C291,Periksa berkas,2026-03-20 04:52:00
+C291,Perbaiki berkas,2026-03-22 16:08:00
+C291,Periksa berkas,2026-03-25 02:37:00
+C291,Perbaiki berkas,2026-03-29 07:21:00
+C291,Periksa berkas,2026-03-29 13:53:00
+C291,Setuju wali,2026-03-29 20:02:00
+C291,Cek keuangan,2026-03-29 20:55:00
+C291,Setuju kaprodi,2026-03-30 10:04:00
+C291,Terbit surat,2026-03-30 14:15:00
+C292,Ajukan,2026-02-02 18:48:00
+C292,Periksa berkas,2026-02-03 05:39:00
+C292,Cek keuangan,2026-02-03 11:03:00
+C292,Setuju wali,2026-02-04 10:38:00
+C292,Setuju kaprodi,2026-02-06 08:27:00
+C292,Terbit surat,2026-02-06 10:21:00
+C293,Ajukan,2026-02-02 18:01:00
+C293,Periksa berkas,2026-02-03 00:08:00
+C293,Setuju wali,2026-02-04 19:19:00
+C293,Setuju kaprodi,2026-02-05 22:47:00
+C293,Terbit surat,2026-02-06 00:12:00
+C294,Ajukan,2026-03-25 14:50:00
+C294,Periksa berkas,2026-03-25 18:21:00
+C294,Setuju wali,2026-03-27 21:25:00
+C294,Cek keuangan,2026-03-28 12:54:00
+C294,Setuju kaprodi,2026-04-05 09:21:00
+C294,Terbit surat,2026-04-05 19:48:00
+C295,Ajukan,2026-02-08 01:12:00
+C295,Periksa berkas,2026-02-08 23:30:00
+C295,Cek keuangan,2026-02-09 00:55:00
+C295,Setuju wali,2026-02-09 20:49:00
+C295,Setuju kaprodi,2026-02-14 02:07:00
+C295,Terbit surat,2026-02-14 08:30:00
+C296,Ajukan,2026-03-25 20:58:00
+C296,Periksa berkas,2026-03-26 07:46:00
+C296,Perbaiki berkas,2026-03-26 11:17:00
+C296,Periksa berkas,2026-03-26 11:39:00
+C296,Perbaiki berkas,2026-03-26 14:55:00
+C296,Periksa berkas,2026-03-26 20:54:00
+C296,Cek keuangan,2026-03-27 23:50:00
+C296,Setuju wali,2026-03-28 17:39:00
+C296,Setuju kaprodi,2026-03-31 21:07:00
+C296,Terbit surat,2026-04-01 03:09:00
+C297,Ajukan,2026-03-13 00:03:00
+C297,Periksa berkas,2026-03-13 14:47:00
+C297,Perbaiki berkas,2026-03-15 17:19:00
+C297,Periksa berkas,2026-03-17 15:36:00
+C297,Cek keuangan,2026-03-18 13:05:00
+C297,Setuju wali,2026-03-19 12:28:00
+C297,Tolak,2026-03-20 20:41:00
+C298,Ajukan,2026-03-27 19:24:00
+C298,Periksa berkas,2026-03-27 22:24:00
+C298,Cek keuangan,2026-03-28 02:11:00
+C298,Setuju wali,2026-03-28 12:54:00
+C298,Setuju kaprodi,2026-03-30 10:58:00
+C298,Terbit surat,2026-03-30 12:12:00
+C299,Ajukan,2026-02-25 04:51:00
+C299,Periksa berkas,2026-02-26 21:37:00
+C299,Cek keuangan,2026-02-27 03:39:00
+C299,Setuju wali,2026-02-28 22:14:00
+C299,Setuju kaprodi,2026-03-02 18:28:00
+C299,Terbit surat,2026-03-02 20:34:00
+C300,Ajukan,2026-03-07 12:39:00
+C300,Periksa berkas,2026-03-08 06:32:00
+C300,Setuju wali,2026-03-10 00:46:00
+C300,Cek keuangan,2026-03-10 10:50:00
+C300,Setuju kaprodi,2026-03-16 15:02:00
+C300,Terbit surat,2026-03-17 08:55:00
+C301,Ajukan,2026-02-14 22:36:00
+C301,Periksa berkas,2026-02-15 00:27:00
+C301,Perbaiki berkas,2026-02-17 08:22:00
+C301,Periksa berkas,2026-02-17 13:04:00
+C301,Cek keuangan,2026-02-18 17:58:00
+C301,Setuju wali,2026-02-18 20:40:00
+C301,Tolak,2026-02-18 23:01:00
+C302,Ajukan,2026-03-19 14:51:00
+C302,Periksa berkas,2026-03-19 17:51:00
+C302,Cek keuangan,2026-03-19 19:33:00
+C302,Setuju wali,2026-03-20 06:39:00
+C302,Setuju kaprodi,2026-03-23 01:43:00
+C302,Terbit surat,2026-03-23 05:51:00
+C303,Ajukan,2026-02-06 11:49:00
+C303,Periksa berkas,2026-02-08 05:49:00
+C303,Cek keuangan,2026-02-09 18:47:00
+C303,Setuju wali,2026-02-14 21:41:00
+C303,Setuju kaprodi,2026-02-16 13:08:00
+C303,Terbit surat,2026-02-16 18:56:00
+C304,Ajukan,2026-03-15 06:52:00
+C304,Periksa berkas,2026-03-15 09:03:00
+C304,Perbaiki berkas,2026-03-17 09:09:00
+C304,Periksa berkas,2026-03-21 07:54:00
+C304,Setuju wali,2026-03-21 20:42:00
+C304,Cek keuangan,2026-03-22 01:05:00
+C304,Setuju kaprodi,2026-03-23 22:28:00
+C304,Terbit surat,2026-03-24 07:47:00
+C305,Ajukan,2026-02-21 02:20:00
+C305,Periksa berkas,2026-02-21 16:24:00
+C305,Setuju wali,2026-02-21 20:52:00
+C305,Cek keuangan,2026-02-22 02:26:00
+C305,Setuju kaprodi,2026-02-25 02:29:00
+C305,Terbit surat,2026-02-25 04:10:00
+C306,Ajukan,2026-02-19 21:18:00
+C306,Periksa berkas,2026-02-20 06:25:00
+C306,Cek keuangan,2026-02-20 06:48:00
+C306,Setuju wali,2026-02-22 02:10:00
+C306,Setuju kaprodi,2026-02-22 20:44:00
+C306,Terbit surat,2026-02-23 08:57:00
+C307,Ajukan,2026-03-18 18:13:00
+C307,Periksa berkas,2026-03-19 10:02:00
+C307,Perbaiki berkas,2026-03-20 23:03:00
+C307,Periksa berkas,2026-03-21 08:14:00
+C307,Cek keuangan,2026-03-21 12:22:00
+C307,Setuju wali,2026-03-22 20:15:00
+C307,Tolak,2026-03-24 17:03:00
+C308,Ajukan,2026-03-19 08:39:00
+C308,Periksa berkas,2026-03-21 18:17:00
+C308,Perbaiki berkas,2026-03-23 09:01:00
+C308,Periksa berkas,2026-03-23 14:40:00
+C308,Perbaiki berkas,2026-03-26 12:41:00
+C308,Periksa berkas,2026-03-26 18:23:00
+C308,Perbaiki berkas,2026-03-29 05:09:00
+C308,Periksa berkas,2026-03-29 12:14:00
+C308,Cek keuangan,2026-03-29 15:28:00
+C308,Setuju wali,2026-04-01 07:06:00
+C308,Setuju kaprodi,2026-04-05 00:35:00
+C308,Terbit surat,2026-04-05 01:08:00
+C309,Ajukan,2026-02-28 05:26:00
+C309,Periksa berkas,2026-02-28 06:23:00
+C309,Cek keuangan,2026-02-28 06:49:00
+C309,Setuju wali,2026-03-01 16:30:00
+C309,Setuju kaprodi,2026-03-02 12:41:00
+C309,Terbit surat,2026-03-02 17:04:00
+C310,Ajukan,2026-02-13 03:28:00
+C310,Periksa berkas,2026-02-13 05:44:00
+C310,Setuju wali,2026-02-14 07:24:00
+C310,Cek keuangan,2026-02-14 22:44:00
+C310,Tolak,2026-02-15 01:33:00
+C311,Ajukan,2026-02-04 09:29:00
+C311,Periksa berkas,2026-02-04 21:29:00
+C311,Cek keuangan,2026-02-05 06:09:00
+C311,Setuju wali,2026-02-07 19:04:00
+C311,Setuju kaprodi,2026-02-07 19:06:00
+C311,Terbit surat,2026-02-07 19:37:00
+C312,Ajukan,2026-03-17 18:00:00
+C312,Periksa berkas,2026-03-19 16:39:00
+C312,Cek keuangan,2026-03-20 01:56:00
+C312,Setuju wali,2026-03-20 19:07:00
+C312,Setuju kaprodi,2026-03-23 05:03:00
+C312,Terbit surat,2026-03-23 06:47:00
+C313,Ajukan,2026-02-19 00:37:00
+C313,Periksa berkas,2026-02-19 08:58:00
+C313,Cek keuangan,2026-02-20 11:26:00
+C313,Setuju wali,2026-02-21 04:00:00
+C313,Setuju kaprodi,2026-02-21 14:45:00
+C313,Terbit surat,2026-02-21 23:02:00
+C314,Ajukan,2026-03-08 15:32:00
+C314,Periksa berkas,2026-03-08 17:11:00
+C314,Cek keuangan,2026-03-09 10:41:00
+C314,Setuju wali,2026-03-09 14:58:00
+C314,Setuju kaprodi,2026-03-10 23:43:00
+C314,Terbit surat,2026-03-11 04:34:00
+C315,Ajukan,2026-02-15 18:33:00
+C315,Periksa berkas,2026-02-16 00:41:00
+C315,Cek keuangan,2026-02-16 03:44:00
+C315,Setuju wali,2026-02-16 19:33:00
+C315,Setuju kaprodi,2026-02-17 16:25:00
+C315,Terbit surat,2026-02-17 19:23:00
+C316,Ajukan,2026-03-04 08:14:00
+C316,Periksa berkas,2026-03-08 04:34:00
+C316,Cek keuangan,2026-03-08 16:15:00
+C316,Setuju wali,2026-03-10 08:07:00
+C316,Setuju kaprodi,2026-03-13 03:29:00
+C316,Terbit surat,2026-03-13 11:13:00
+C317,Ajukan,2026-03-26 13:49:00
+C317,Periksa berkas,2026-03-27 06:24:00
+C317,Cek keuangan,2026-03-28 02:27:00
+C317,Setuju wali,2026-03-29 04:45:00
+C317,Setuju kaprodi,2026-04-01 06:48:00
+C317,Terbit surat,2026-04-01 07:51:00
+C318,Ajukan,2026-03-31 21:05:00
+C318,Periksa berkas,2026-03-31 21:56:00
+C318,Perbaiki berkas,2026-04-04 22:23:00
+C318,Periksa berkas,2026-04-04 23:46:00
+C318,Cek keuangan,2026-04-05 01:28:00
+C318,Setuju wali,2026-04-05 10:07:00
+C318,Tolak,2026-04-05 22:15:00
+C319,Ajukan,2026-03-03 17:22:00
+C319,Periksa berkas,2026-03-03 18:39:00
+C319,Perbaiki berkas,2026-03-04 06:43:00
+C319,Periksa berkas,2026-03-05 03:47:00
+C319,Setuju wali,2026-03-07 07:40:00
+C319,Cek keuangan,2026-03-07 14:58:00
+C319,Tolak,2026-03-07 19:41:00
+C320,Ajukan,2026-03-01 14:19:00
+C320,Periksa berkas,2026-03-02 21:40:00
+C320,Setuju wali,2026-03-02 22:14:00
+C320,Cek keuangan,2026-03-03 08:50:00
+C320,Setuju kaprodi,2026-03-03 19:45:00
+C320,Terbit surat,2026-03-04 02:23:00
+C321,Ajukan,2026-02-08 01:26:00
+C321,Periksa berkas,2026-02-10 15:10:00
+C321,Perbaiki berkas,2026-02-13 19:36:00
+C321,Periksa berkas,2026-02-14 01:57:00
+C321,Cek keuangan,2026-02-14 15:40:00
+C321,Setuju wali,2026-02-16 01:40:00
+C321,Setuju kaprodi,2026-02-18 03:17:00
+C321,Terbit surat,2026-02-19 00:50:00
+C322,Ajukan,2026-03-06 06:01:00
+C322,Periksa berkas,2026-03-09 02:02:00
+C322,Perbaiki berkas,2026-03-10 14:46:00
+C322,Periksa berkas,2026-03-14 22:28:00
+C322,Setuju wali,2026-03-17 12:48:00
+C322,Cek keuangan,2026-03-17 20:58:00
+C322,Setuju kaprodi,2026-03-18 04:26:00
+C322,Terbit surat,2026-03-19 01:09:00
+C323,Ajukan,2026-03-17 07:36:00
+C323,Periksa berkas,2026-03-17 22:11:00
+C323,Perbaiki berkas,2026-03-19 15:21:00
+C323,Periksa berkas,2026-03-20 02:28:00
+C323,Setuju wali,2026-03-21 02:59:00
+C323,Cek keuangan,2026-03-21 07:23:00
+C323,Setuju kaprodi,2026-03-21 16:13:00
+C323,Terbit surat,2026-03-22 01:57:00
+C324,Ajukan,2026-02-14 03:16:00
+C324,Periksa berkas,2026-02-14 10:40:00
+C324,Cek keuangan,2026-02-14 16:56:00
+C324,Setuju wali,2026-02-14 22:51:00
+C324,Setuju kaprodi,2026-02-15 10:31:00
+C324,Terbit surat,2026-02-15 16:21:00
+C325,Ajukan,2026-03-12 19:33:00
+C325,Periksa berkas,2026-03-12 22:05:00
+C325,Cek keuangan,2026-03-14 12:49:00
+C325,Setuju wali,2026-03-15 19:08:00
+C325,Setuju kaprodi,2026-03-20 14:59:00
+C325,Terbit surat,2026-03-20 20:53:00
+C326,Ajukan,2026-02-08 00:41:00
+C326,Periksa berkas,2026-02-08 02:58:00
+C326,Perbaiki berkas,2026-02-08 18:20:00
+C326,Periksa berkas,2026-02-09 10:57:00
+C326,Perbaiki berkas,2026-02-11 16:05:00
+C326,Periksa berkas,2026-02-12 14:26:00
+C326,Perbaiki berkas,2026-02-13 15:27:00
+C326,Periksa berkas,2026-02-14 11:37:00
+C326,Perbaiki berkas,2026-02-18 22:01:00
+C326,Periksa berkas,2026-02-20 06:43:00
+C326,Setuju wali,2026-02-20 11:04:00
+C326,Cek keuangan,2026-02-21 14:17:00
+C326,Setuju kaprodi,2026-02-22 07:05:00
+C326,Terbit surat,2026-02-23 13:23:00
+C327,Ajukan,2026-03-03 16:49:00
+C327,Periksa berkas,2026-03-03 21:13:00
+C327,Cek keuangan,2026-03-05 07:01:00
+C327,Setuju wali,2026-03-05 07:51:00
+C327,Setuju kaprodi,2026-03-07 23:05:00
+C327,Terbit surat,2026-03-08 01:45:00
+C328,Ajukan,2026-03-14 23:45:00
+C328,Periksa berkas,2026-03-15 03:54:00
+C328,Perbaiki berkas,2026-03-15 05:53:00
+C328,Periksa berkas,2026-03-16 05:42:00
+C328,Cek keuangan,2026-03-17 18:14:00
+C328,Setuju wali,2026-03-17 21:40:00
+C328,Setuju kaprodi,2026-03-19 22:30:00
+C328,Terbit surat,2026-03-20 04:24:00
+C329,Ajukan,2026-02-09 21:49:00
+C329,Periksa berkas,2026-02-10 12:16:00
+C329,Cek keuangan,2026-02-10 15:07:00
+C329,Setuju wali,2026-02-14 00:19:00
+C329,Setuju kaprodi,2026-02-17 13:36:00
+C329,Terbit surat,2026-02-17 15:19:00
+C330,Ajukan,2026-03-25 10:13:00
+C330,Periksa berkas,2026-03-25 12:18:00
+C330,Cek keuangan,2026-03-26 05:48:00
+C330,Setuju wali,2026-03-27 02:06:00
+C330,Setuju kaprodi,2026-03-28 01:51:00
+C330,Terbit surat,2026-03-28 08:57:00
+C331,Ajukan,2026-02-11 23:31:00
+C331,Periksa berkas,2026-02-12 03:57:00
+C331,Cek keuangan,2026-02-12 04:50:00
+C331,Setuju wali,2026-02-14 00:29:00
+C331,Setuju kaprodi,2026-02-14 09:15:00
+C331,Terbit surat,2026-02-14 11:30:00
+C332,Ajukan,2026-03-14 04:40:00
+C332,Periksa berkas,2026-03-14 10:46:00
+C332,Perbaiki berkas,2026-03-14 17:10:00
+C332,Periksa berkas,2026-03-15 05:20:00
+C332,Setuju wali,2026-03-15 15:37:00
+C332,Cek keuangan,2026-03-16 02:35:00
+C332,Setuju kaprodi,2026-03-17 03:45:00
+C332,Terbit surat,2026-03-17 04:08:00
+C333,Ajukan,2026-03-26 18:05:00
+C333,Periksa berkas,2026-03-27 03:27:00
+C333,Setuju wali,2026-03-27 14:34:00
+C333,Cek keuangan,2026-03-27 20:52:00
+C333,Setuju kaprodi,2026-03-28 14:12:00
+C333,Terbit surat,2026-03-29 02:14:00
+C334,Ajukan,2026-03-31 02:48:00
+C334,Periksa berkas,2026-03-31 11:56:00
+C334,Cek keuangan,2026-03-31 16:17:00
+C334,Setuju wali,2026-04-01 08:15:00
+C334,Setuju kaprodi,2026-04-02 11:49:00
+C334,Terbit surat,2026-04-02 14:11:00
+C335,Ajukan,2026-02-13 04:18:00
+C335,Periksa berkas,2026-02-13 13:26:00
+C335,Setuju wali,2026-02-13 16:43:00
+C335,Setuju kaprodi,2026-02-13 22:21:00
+C335,Terbit surat,2026-02-13 23:54:00
+C336,Ajukan,2026-03-28 11:46:00
+C336,Periksa berkas,2026-03-30 07:48:00
+C336,Cek keuangan,2026-03-30 09:22:00
+C336,Setuju wali,2026-03-31 08:06:00
+C336,Setuju kaprodi,2026-04-06 14:44:00
+C336,Terbit surat,2026-04-07 14:22:00
+C337,Ajukan,2026-03-30 05:20:00
+C337,Periksa berkas,2026-03-30 22:37:00
+C337,Perbaiki berkas,2026-04-01 20:57:00
+C337,Periksa berkas,2026-04-02 05:46:00
+C337,Setuju wali,2026-04-04 07:30:00
+C337,Cek keuangan,2026-04-05 12:36:00
+C337,Tolak,2026-04-06 06:17:00
+C338,Ajukan,2026-02-17 09:15:00
+C338,Periksa berkas,2026-02-17 23:11:00
+C338,Setuju wali,2026-02-18 04:41:00
+C338,Cek keuangan,2026-02-18 09:27:00
+C338,Setuju kaprodi,2026-02-24 18:24:00
+C338,Terbit surat,2026-02-24 23:26:00
+C339,Ajukan,2026-03-01 00:02:00
+C339,Periksa berkas,2026-03-02 07:50:00
+C339,Setuju wali,2026-03-02 15:32:00
+C339,Cek keuangan,2026-03-02 15:51:00
+C339,Setuju kaprodi,2026-03-11 09:30:00
+C339,Terbit surat,2026-03-11 11:05:00
+C340,Ajukan,2026-02-15 16:10:00
+C340,Periksa berkas,2026-02-17 10:01:00
+C340,Setuju wali,2026-02-21 13:14:00
+C340,Cek keuangan,2026-02-21 14:32:00
+C340,Setuju kaprodi,2026-02-22 14:06:00
+C340,Terbit surat,2026-02-22 16:08:00
+C341,Ajukan,2026-03-14 20:59:00
+C341,Periksa berkas,2026-03-15 02:37:00
+C341,Cek keuangan,2026-03-15 11:12:00
+C341,Setuju wali,2026-03-15 22:47:00
+C341,Tolak,2026-03-16 13:47:00
+C342,Ajukan,2026-02-07 20:35:00
+C342,Periksa berkas,2026-02-08 00:47:00
+C342,Setuju wali,2026-02-08 10:13:00
+C342,Cek keuangan,2026-02-08 12:07:00
+C342,Setuju kaprodi,2026-02-10 05:50:00
+C342,Terbit surat,2026-02-10 06:04:00
+C343,Ajukan,2026-03-21 23:15:00
+C343,Periksa berkas,2026-03-24 14:08:00
+C343,Cek keuangan,2026-03-25 01:46:00
+C343,Setuju wali,2026-03-25 12:22:00
+C343,Setuju kaprodi,2026-04-02 15:24:00
+C343,Terbit surat,2026-04-02 16:09:00
+C344,Ajukan,2026-02-16 04:11:00
+C344,Periksa berkas,2026-02-16 08:08:00
+C344,Perbaiki berkas,2026-02-16 19:36:00
+C344,Periksa berkas,2026-02-16 22:38:00
+C344,Perbaiki berkas,2026-02-19 06:22:00
+C344,Periksa berkas,2026-02-19 15:32:00
+C344,Cek keuangan,2026-02-20 12:19:00
+C344,Setuju wali,2026-02-21 01:40:00
+C344,Setuju kaprodi,2026-02-26 22:20:00
+C344,Terbit surat,2026-02-27 19:58:00
+C345,Ajukan,2026-02-06 21:42:00
+C345,Periksa berkas,2026-02-07 17:38:00
+C345,Perbaiki berkas,2026-02-08 00:25:00
+C345,Periksa berkas,2026-02-09 05:52:00
+C345,Perbaiki berkas,2026-02-11 16:33:00
+C345,Periksa berkas,2026-02-13 03:30:00
+C345,Perbaiki berkas,2026-02-21 05:30:00
+C345,Periksa berkas,2026-02-21 15:50:00
+C345,Perbaiki berkas,2026-02-21 15:53:00
+C345,Periksa berkas,2026-02-24 01:17:00
+C345,Cek keuangan,2026-02-24 05:21:00
+C345,Setuju wali,2026-02-24 07:24:00
+C345,Tolak,2026-02-24 11:20:00
+C346,Ajukan,2026-02-18 22:21:00
+C346,Periksa berkas,2026-02-20 11:31:00
+C346,Cek keuangan,2026-02-20 11:53:00
+C346,Setuju wali,2026-02-22 08:08:00
+C346,Setuju kaprodi,2026-02-22 13:47:00
+C346,Terbit surat,2026-02-23 05:06:00
+C347,Ajukan,2026-03-11 19:55:00
+C347,Periksa berkas,2026-03-13 01:45:00
+C347,Setuju wali,2026-03-13 20:13:00
+C347,Cek keuangan,2026-03-14 01:49:00
+C347,Setuju kaprodi,2026-03-14 04:12:00
+C347,Terbit surat,2026-03-14 10:59:00
+C348,Ajukan,2026-03-22 17:16:00
+C348,Periksa berkas,2026-03-23 19:13:00
+C348,Perbaiki berkas,2026-03-24 04:05:00
+C348,Periksa berkas,2026-03-27 05:24:00
+C348,Setuju wali,2026-03-28 23:21:00
+C348,Cek keuangan,2026-03-30 04:51:00
+C348,Setuju kaprodi,2026-03-31 11:13:00
+C348,Terbit surat,2026-03-31 19:43:00
+C349,Ajukan,2026-03-26 20:09:00
+C349,Periksa berkas,2026-03-27 21:54:00
+C349,Cek keuangan,2026-03-28 04:21:00
+C349,Setuju wali,2026-03-28 18:11:00
+C349,Setuju kaprodi,2026-03-29 12:20:00
+C349,Terbit surat,2026-03-29 12:37:00
+C350,Ajukan,2026-02-21 14:04:00
+C350,Periksa berkas,2026-02-22 17:37:00
+C350,Perbaiki berkas,2026-02-23 21:14:00
+C350,Periksa berkas,2026-02-24 23:32:00
+C350,Setuju wali,2026-02-28 13:38:00
+C350,Cek keuangan,2026-02-28 22:45:00
+C350,Setuju kaprodi,2026-03-03 06:42:00
+C350,Terbit surat,2026-03-03 07:47:00
+C351,Ajukan,2026-02-18 04:26:00
+C351,Periksa berkas,2026-02-18 21:48:00
+C351,Setuju wali,2026-02-19 14:46:00
+C351,Cek keuangan,2026-02-20 00:18:00
+C351,Setuju kaprodi,2026-02-22 09:32:00
+C351,Terbit surat,2026-02-22 20:47:00
+C352,Ajukan,2026-02-09 19:39:00
+C352,Periksa berkas,2026-02-11 23:32:00
+C352,Setuju wali,2026-02-12 23:55:00
+C352,Cek keuangan,2026-02-13 00:40:00
+C352,Setuju kaprodi,2026-02-15 13:54:00
+C352,Terbit surat,2026-02-15 19:05:00
+C353,Ajukan,2026-03-08 16:18:00
+C353,Periksa berkas,2026-03-10 12:38:00
+C353,Perbaiki berkas,2026-03-11 19:06:00
+C353,Periksa berkas,2026-03-12 03:40:00
+C353,Cek keuangan,2026-03-12 15:59:00
+C353,Setuju wali,2026-03-17 08:02:00
+C353,Setuju kaprodi,2026-03-17 10:39:00
+C353,Terbit surat,2026-03-17 19:29:00
+C354,Ajukan,2026-03-02 02:09:00
+C354,Periksa berkas,2026-03-02 07:54:00
+C354,Perbaiki berkas,2026-03-05 03:30:00
+C354,Periksa berkas,2026-03-05 06:52:00
+C354,Setuju wali,2026-03-06 07:18:00
+C354,Cek keuangan,2026-03-06 12:08:00
+C354,Setuju kaprodi,2026-03-09 00:20:00
+C354,Terbit surat,2026-03-09 04:28:00
+C355,Ajukan,2026-03-03 01:18:00
+C355,Periksa berkas,2026-03-03 16:33:00
+C355,Cek keuangan,2026-03-04 00:04:00
+C355,Setuju wali,2026-03-04 04:44:00
+C355,Setuju kaprodi,2026-03-18 05:29:00
+C355,Terbit surat,2026-03-18 06:31:00
+C356,Ajukan,2026-02-17 00:46:00
+C356,Periksa berkas,2026-02-17 10:00:00
+C356,Cek keuangan,2026-02-17 11:11:00
+C356,Setuju wali,2026-02-18 19:37:00
+C356,Setuju kaprodi,2026-02-19 16:48:00
+C356,Terbit surat,2026-02-20 04:43:00
+C357,Ajukan,2026-03-08 12:55:00
+C357,Periksa berkas,2026-03-08 14:02:00
+C357,Setuju wali,2026-03-10 17:26:00
+C357,Cek keuangan,2026-03-10 21:16:00
+C357,Setuju kaprodi,2026-03-13 07:13:00
+C357,Terbit surat,2026-03-13 11:12:00
+C358,Ajukan,2026-02-20 08:08:00
+C358,Periksa berkas,2026-02-20 16:21:00
+C358,Perbaiki berkas,2026-02-21 07:00:00
+C358,Periksa berkas,2026-02-21 16:35:00
+C358,Cek keuangan,2026-02-22 03:50:00
+C358,Setuju wali,2026-02-23 11:30:00
+C358,Setuju kaprodi,2026-02-25 00:20:00
+C358,Terbit surat,2026-02-25 00:33:00
+C359,Ajukan,2026-03-10 22:51:00
+C359,Periksa berkas,2026-03-11 11:21:00
+C359,Setuju wali,2026-03-12 19:45:00
+C359,Cek keuangan,2026-03-13 11:49:00
+C359,Setuju kaprodi,2026-03-15 09:02:00
+C359,Terbit surat,2026-03-15 17:24:00
+C360,Ajukan,2026-02-18 03:40:00
+C360,Periksa berkas,2026-02-20 06:42:00
+C360,Perbaiki berkas,2026-02-21 11:12:00
+C360,Periksa berkas,2026-02-22 05:40:00
+C360,Setuju wali,2026-02-23 19:20:00
+C360,Setuju kaprodi,2026-02-24 15:35:00
+C360,Terbit surat,2026-02-24 21:52:00
+C361,Ajukan,2026-02-19 02:28:00
+C361,Periksa berkas,2026-02-19 08:07:00
+C361,Setuju wali,2026-02-19 09:15:00
+C361,Cek keuangan,2026-02-19 10:01:00
+C361,Setuju kaprodi,2026-02-20 00:41:00
+C361,Terbit surat,2026-02-20 06:45:00
+C362,Ajukan,2026-03-29 21:09:00
+C362,Periksa berkas,2026-03-31 00:19:00
+C362,Perbaiki berkas,2026-03-31 04:07:00
+C362,Periksa berkas,2026-03-31 07:30:00
+C362,Setuju wali,2026-04-01 12:55:00
+C362,Cek keuangan,2026-04-02 05:44:00
+C362,Setuju kaprodi,2026-04-02 13:12:00
+C362,Terbit surat,2026-04-02 19:03:00
+C363,Ajukan,2026-02-22 06:21:00
+C363,Periksa berkas,2026-02-22 10:22:00
+C363,Setuju wali,2026-02-22 10:51:00
+C363,Cek keuangan,2026-02-24 15:26:00
+C363,Setuju kaprodi,2026-02-25 18:39:00
+C363,Terbit surat,2026-02-25 22:51:00
+C364,Ajukan,2026-03-02 06:40:00
+C364,Periksa berkas,2026-03-03 00:56:00
+C364,Cek keuangan,2026-03-03 01:25:00
+C364,Setuju wali,2026-03-03 09:29:00
+C364,Setuju kaprodi,2026-03-05 18:45:00
+C364,Terbit surat,2026-03-05 19:07:00
+C365,Ajukan,2026-03-18 15:29:00
+C365,Periksa berkas,2026-03-18 15:58:00
+C365,Setuju wali,2026-03-19 03:12:00
+C365,Cek keuangan,2026-03-19 04:45:00
+C365,Setuju kaprodi,2026-03-20 09:51:00
+C365,Terbit surat,2026-03-20 16:06:00
+C366,Ajukan,2026-03-21 17:11:00
+C366,Periksa berkas,2026-03-21 20:33:00
+C366,Perbaiki berkas,2026-03-22 08:00:00
+C366,Periksa berkas,2026-03-24 08:38:00
+C366,Cek keuangan,2026-03-24 14:27:00
+C366,Setuju wali,2026-03-25 06:58:00
+C366,Setuju kaprodi,2026-03-25 08:20:00
+C366,Terbit surat,2026-03-25 13:15:00
+C367,Ajukan,2026-02-27 01:52:00
+C367,Periksa berkas,2026-02-28 22:19:00
+C367,Cek keuangan,2026-02-28 23:38:00
+C367,Setuju wali,2026-03-01 09:33:00
+C367,Setuju kaprodi,2026-03-03 15:28:00
+C367,Terbit surat,2026-03-04 04:07:00
+C368,Ajukan,2026-03-21 19:34:00
+C368,Periksa berkas,2026-03-23 00:04:00
+C368,Cek keuangan,2026-03-23 19:00:00
+C368,Setuju wali,2026-03-24 06:32:00
+C368,Setuju kaprodi,2026-03-25 13:55:00
+C368,Terbit surat,2026-03-26 04:53:00
+C369,Ajukan,2026-02-10 00:26:00
+C369,Periksa berkas,2026-02-10 18:00:00
+C369,Cek keuangan,2026-02-11 06:58:00
+C369,Setuju wali,2026-02-11 09:42:00
+C369,Setuju kaprodi,2026-02-11 18:36:00
+C369,Terbit surat,2026-02-11 22:47:00
+C370,Ajukan,2026-02-21 06:39:00
+C370,Periksa berkas,2026-02-21 14:35:00
+C370,Setuju wali,2026-02-22 01:46:00
+C370,Cek keuangan,2026-02-23 14:36:00
+C370,Setuju kaprodi,2026-02-24 05:48:00
+C370,Terbit surat,2026-02-24 07:50:00
+C371,Ajukan,2026-02-04 11:19:00
+C371,Periksa berkas,2026-02-04 19:21:00
+C371,Perbaiki berkas,2026-02-04 22:40:00
+C371,Periksa berkas,2026-02-07 09:00:00
+C371,Perbaiki berkas,2026-02-07 16:26:00
+C371,Periksa berkas,2026-02-08 12:27:00
+C371,Setuju wali,2026-02-08 19:05:00
+C371,Cek keuangan,2026-02-08 23:12:00
+C371,Setuju kaprodi,2026-02-09 18:50:00
+C371,Terbit surat,2026-02-10 03:43:00
+C372,Ajukan,2026-02-09 04:11:00
+C372,Periksa berkas,2026-02-11 19:56:00
+C372,Cek keuangan,2026-02-12 08:29:00
+C372,Setuju wali,2026-02-12 13:40:00
+C372,Setuju kaprodi,2026-02-13 21:43:00
+C372,Terbit surat,2026-02-14 07:34:00
+C373,Ajukan,2026-03-18 07:51:00
+C373,Periksa berkas,2026-03-19 00:42:00
+C373,Setuju wali,2026-03-19 09:27:00
+C373,Cek keuangan,2026-03-20 12:37:00
+C373,Tolak,2026-03-20 18:18:00
+C374,Ajukan,2026-02-23 20:05:00
+C374,Periksa berkas,2026-02-25 01:37:00
+C374,Setuju wali,2026-02-27 05:34:00
+C374,Cek keuangan,2026-02-27 06:12:00
+C374,Setuju kaprodi,2026-03-06 02:21:00
+C374,Terbit surat,2026-03-06 04:29:00
+C375,Ajukan,2026-02-11 22:52:00
+C375,Periksa berkas,2026-02-12 06:14:00
+C375,Cek keuangan,2026-02-12 23:14:00
+C375,Setuju wali,2026-02-13 17:53:00
+C375,Setuju kaprodi,2026-02-15 14:31:00
+C375,Terbit surat,2026-02-16 02:59:00
+C376,Ajukan,2026-02-27 00:11:00
+C376,Periksa berkas,2026-02-27 08:32:00
+C376,Cek keuangan,2026-02-28 20:49:00
+C376,Setuju wali,2026-03-03 02:20:00
+C376,Setuju kaprodi,2026-03-09 12:06:00
+C376,Terbit surat,2026-03-09 17:34:00
+C377,Ajukan,2026-02-22 23:13:00
+C377,Periksa berkas,2026-02-23 19:04:00
+C377,Perbaiki berkas,2026-02-25 22:59:00
+C377,Periksa berkas,2026-02-26 06:05:00
+C377,Cek keuangan,2026-02-26 07:15:00
+C377,Setuju wali,2026-02-26 13:34:00
+C377,Setuju kaprodi,2026-02-27 22:00:00
+C377,Terbit surat,2026-02-28 00:52:00
+C378,Ajukan,2026-03-09 00:18:00
+C378,Periksa berkas,2026-03-09 19:41:00
+C378,Cek keuangan,2026-03-09 21:35:00
+C378,Setuju wali,2026-03-11 02:28:00
+C378,Setuju kaprodi,2026-03-17 01:36:00
+C378,Terbit surat,2026-03-17 02:21:00
+C379,Ajukan,2026-02-03 15:20:00
+C379,Periksa berkas,2026-02-05 02:39:00
+C379,Cek keuangan,2026-02-05 05:44:00
+C379,Setuju wali,2026-02-05 21:20:00
+C379,Setuju kaprodi,2026-02-07 07:04:00
+C379,Terbit surat,2026-02-07 11:48:00
+C380,Ajukan,2026-02-08 03:44:00
+C380,Periksa berkas,2026-02-08 23:22:00
+C380,Cek keuangan,2026-02-09 19:16:00
+C380,Setuju wali,2026-02-10 21:02:00
+C380,Setuju kaprodi,2026-02-16 12:26:00
+C380,Terbit surat,2026-02-16 17:31:00
+C381,Ajukan,2026-03-30 19:29:00
+C381,Periksa berkas,2026-04-02 22:23:00
+C381,Setuju wali,2026-04-03 01:55:00
+C381,Cek keuangan,2026-04-03 15:42:00
+C381,Setuju kaprodi,2026-04-09 12:15:00
+C381,Terbit surat,2026-04-10 01:52:00
+C382,Ajukan,2026-03-28 23:25:00
+C382,Periksa berkas,2026-03-29 08:15:00
+C382,Cek keuangan,2026-03-29 10:20:00
+C382,Setuju wali,2026-03-29 12:43:00
+C382,Setuju kaprodi,2026-03-29 22:34:00
+C382,Terbit surat,2026-03-30 00:29:00
+C383,Ajukan,2026-03-30 08:40:00
+C383,Periksa berkas,2026-03-30 10:43:00
+C383,Cek keuangan,2026-03-31 01:25:00
+C383,Setuju wali,2026-03-31 14:42:00
+C383,Tolak,2026-03-31 16:26:00
+C384,Ajukan,2026-02-03 09:48:00
+C384,Periksa berkas,2026-02-03 23:44:00
+C384,Perbaiki berkas,2026-02-10 03:31:00
+C384,Periksa berkas,2026-02-11 12:13:00
+C384,Cek keuangan,2026-02-12 00:44:00
+C384,Setuju wali,2026-02-14 17:22:00
+C384,Setuju kaprodi,2026-02-16 16:56:00
+C384,Terbit surat,2026-02-17 12:39:00
+C385,Ajukan,2026-02-24 20:15:00
+C385,Periksa berkas,2026-02-25 00:23:00
+C385,Cek keuangan,2026-02-25 00:52:00
+C385,Setuju wali,2026-02-25 17:45:00
+C385,Setuju kaprodi,2026-02-27 17:38:00
+C385,Terbit surat,2026-02-28 00:41:00
+C386,Ajukan,2026-02-26 00:50:00
+C386,Periksa berkas,2026-02-26 23:13:00
+C386,Setuju wali,2026-02-27 22:31:00
+C386,Setuju kaprodi,2026-02-27 23:01:00
+C386,Terbit surat,2026-02-28 00:01:00
+C387,Ajukan,2026-03-01 03:06:00
+C387,Periksa berkas,2026-03-02 05:16:00
+C387,Cek keuangan,2026-03-02 10:41:00
+C387,Setuju wali,2026-03-04 12:03:00
+C387,Setuju kaprodi,2026-03-05 21:39:00
+C387,Terbit surat,2026-03-06 00:51:00
+C388,Ajukan,2026-02-17 03:58:00
+C388,Periksa berkas,2026-02-18 22:54:00
+C388,Setuju wali,2026-02-19 08:28:00
+C388,Cek keuangan,2026-02-19 10:56:00
+C388,Setuju kaprodi,2026-02-22 02:47:00
+C388,Terbit surat,2026-02-22 09:15:00
+C389,Ajukan,2026-02-04 06:59:00
+C389,Periksa berkas,2026-02-04 08:37:00
+C389,Cek keuangan,2026-02-04 18:29:00
+C389,Setuju wali,2026-02-05 15:31:00
+C389,Setuju kaprodi,2026-02-08 23:30:00
+C389,Terbit surat,2026-02-09 03:17:00
+C390,Ajukan,2026-02-12 10:59:00
+C390,Periksa berkas,2026-02-12 20:21:00
+C390,Perbaiki berkas,2026-02-13 05:25:00
+C390,Periksa berkas,2026-02-14 00:47:00
+C390,Cek keuangan,2026-02-14 17:29:00
+C390,Setuju wali,2026-02-16 14:18:00
+C390,Setuju kaprodi,2026-02-21 03:11:00
+C390,Terbit surat,2026-02-21 16:38:00
+C391,Ajukan,2026-02-22 06:01:00
+C391,Periksa berkas,2026-02-22 08:00:00
+C391,Cek keuangan,2026-02-22 11:57:00
+C391,Setuju wali,2026-02-22 15:49:00
+C391,Setuju kaprodi,2026-02-27 19:21:00
+C391,Terbit surat,2026-02-27 23:05:00
+C392,Ajukan,2026-03-23 18:35:00
+C392,Periksa berkas,2026-03-24 09:28:00
+C392,Cek keuangan,2026-03-25 13:33:00
+C392,Setuju wali,2026-03-26 03:12:00
+C392,Setuju kaprodi,2026-03-26 06:37:00
+C392,Terbit surat,2026-03-26 08:33:00
+C393,Ajukan,2026-03-15 20:52:00
+C393,Periksa berkas,2026-03-16 09:08:00
+C393,Perbaiki berkas,2026-03-18 11:19:00
+C393,Periksa berkas,2026-03-21 19:03:00
+C393,Cek keuangan,2026-03-22 07:29:00
+C393,Setuju wali,2026-03-25 22:33:00
+C393,Setuju kaprodi,2026-03-26 14:30:00
+C393,Terbit surat,2026-03-26 17:33:00
+C394,Ajukan,2026-03-05 16:49:00
+C394,Periksa berkas,2026-03-05 19:46:00
+C394,Cek keuangan,2026-03-06 06:13:00
+C394,Setuju wali,2026-03-06 18:11:00
+C394,Setuju kaprodi,2026-03-07 09:09:00
+C394,Terbit surat,2026-03-07 09:35:00
+C395,Ajukan,2026-03-24 19:29:00
+C395,Periksa berkas,2026-03-28 11:45:00
+C395,Cek keuangan,2026-03-31 05:26:00
+C395,Setuju wali,2026-04-02 06:14:00
+C395,Tolak,2026-04-03 11:49:00
+C396,Ajukan,2026-03-04 09:45:00
+C396,Periksa berkas,2026-03-05 23:27:00
+C396,Cek keuangan,2026-03-06 01:27:00
+C396,Setuju wali,2026-03-07 12:09:00
+C396,Setuju kaprodi,2026-03-07 15:19:00
+C396,Terbit surat,2026-03-09 00:45:00
+C397,Ajukan,2026-02-27 21:37:00
+C397,Periksa berkas,2026-03-02 20:09:00
+C397,Cek keuangan,2026-03-03 13:19:00
+C397,Setuju wali,2026-03-04 09:06:00
+C397,Setuju kaprodi,2026-03-09 01:45:00
+C397,Terbit surat,2026-03-09 01:49:00
+C398,Ajukan,2026-02-05 12:58:00
+C398,Periksa berkas,2026-02-05 15:12:00
+C398,Setuju wali,2026-02-06 02:50:00
+C398,Setuju kaprodi,2026-02-09 05:32:00
+C398,Terbit surat,2026-02-09 13:15:00
+C399,Ajukan,2026-03-26 20:43:00
+C399,Periksa berkas,2026-03-27 12:12:00
+C399,Cek keuangan,2026-03-28 13:12:00
+C399,Setuju wali,2026-03-28 16:37:00
+C399,Setuju kaprodi,2026-03-29 02:12:00
+C399,Terbit surat,2026-03-30 00:27:00
+C400,Ajukan,2026-03-31 19:50:00
+C400,Periksa berkas,2026-04-04 20:47:00
+C400,Perbaiki berkas,2026-04-06 03:55:00
+C400,Periksa berkas,2026-04-06 06:36:00
+C400,Setuju wali,2026-04-07 10:47:00
+C400,Cek keuangan,2026-04-08 08:27:00
+C400,Setuju kaprodi,2026-04-11 08:32:00
+C400,Terbit surat,2026-04-11 09:09:00
+C401,Ajukan,2026-02-19 03:58:00
+C401,Periksa berkas,2026-02-20 01:04:00
+C401,Cek keuangan,2026-02-20 15:00:00
+C401,Setuju wali,2026-02-21 09:11:00
+C401,Setuju kaprodi,2026-02-22 00:59:00
+C401,Terbit surat,2026-02-22 02:39:00
+C402,Ajukan,2026-02-09 22:25:00
+C402,Periksa berkas,2026-02-10 15:51:00
+C402,Cek keuangan,2026-02-10 17:21:00
+C402,Setuju wali,2026-02-11 06:45:00
+C402,Setuju kaprodi,2026-02-16 15:41:00
+C402,Terbit surat,2026-02-17 07:03:00
+C403,Ajukan,2026-02-26 11:53:00
+C403,Periksa berkas,2026-02-26 18:26:00
+C403,Perbaiki berkas,2026-02-27 10:36:00
+C403,Periksa berkas,2026-02-27 23:51:00
+C403,Cek keuangan,2026-02-28 04:16:00
+C403,Setuju wali,2026-03-01 04:06:00
+C403,Setuju kaprodi,2026-03-03 20:10:00
+C403,Terbit surat,2026-03-04 00:26:00
+C404,Ajukan,2026-02-19 11:08:00
+C404,Periksa berkas,2026-02-21 19:06:00
+C404,Setuju wali,2026-02-22 08:31:00
+C404,Cek keuangan,2026-02-22 20:52:00
+C404,Setuju kaprodi,2026-02-25 16:40:00
+C404,Terbit surat,2026-02-25 20:16:00
+C405,Ajukan,2026-03-05 21:36:00
+C405,Periksa berkas,2026-03-06 06:19:00
+C405,Cek keuangan,2026-03-06 08:05:00
+C405,Setuju wali,2026-03-07 18:50:00
+C405,Setuju kaprodi,2026-03-08 17:18:00
+C405,Terbit surat,2026-03-08 20:31:00
+C406,Ajukan,2026-02-12 07:56:00
+C406,Periksa berkas,2026-02-13 18:33:00
+C406,Setuju wali,2026-02-14 05:29:00
+C406,Cek keuangan,2026-02-14 14:34:00
+C406,Setuju kaprodi,2026-02-15 14:02:00
+C406,Terbit surat,2026-02-15 23:50:00
+C407,Ajukan,2026-02-28 11:49:00
+C407,Periksa berkas,2026-03-03 09:52:00
+C407,Cek keuangan,2026-03-03 18:55:00
+C407,Setuju wali,2026-03-04 00:51:00
+C407,Tolak,2026-03-04 09:52:00
+C408,Ajukan,2026-03-29 02:34:00
+C408,Periksa berkas,2026-03-29 14:03:00
+C408,Setuju wali,2026-03-29 15:13:00
+C408,Cek keuangan,2026-03-30 22:05:00
+C408,Setuju kaprodi,2026-04-02 01:02:00
+C408,Terbit surat,2026-04-02 07:59:00
+C409,Ajukan,2026-03-22 04:10:00
+C409,Periksa berkas,2026-03-22 10:52:00
+C409,Setuju wali,2026-03-22 17:18:00
+C409,Cek keuangan,2026-03-22 19:45:00
+C409,Setuju kaprodi,2026-03-23 17:13:00
+C409,Terbit surat,2026-03-23 19:47:00
+C410,Ajukan,2026-02-19 20:22:00
+C410,Periksa berkas,2026-02-21 12:41:00
+C410,Cek keuangan,2026-02-21 23:12:00
+C410,Setuju wali,2026-02-24 03:16:00
+C410,Tolak,2026-02-24 17:17:00
+C411,Ajukan,2026-03-26 20:12:00
+C411,Periksa berkas,2026-03-27 04:23:00
+C411,Perbaiki berkas,2026-03-28 13:34:00
+C411,Periksa berkas,2026-03-28 15:11:00
+C411,Cek keuangan,2026-03-29 04:58:00
+C411,Setuju wali,2026-03-30 16:01:00
+C411,Setuju kaprodi,2026-03-31 06:50:00
+C411,Terbit surat,2026-03-31 09:41:00
+C412,Ajukan,2026-03-25 00:41:00
+C412,Periksa berkas,2026-03-26 15:33:00
+C412,Perbaiki berkas,2026-03-28 10:42:00
+C412,Periksa berkas,2026-03-28 12:54:00
+C412,Perbaiki berkas,2026-03-28 16:15:00
+C412,Periksa berkas,2026-03-29 00:06:00
+C412,Setuju wali,2026-03-30 10:22:00
+C412,Cek keuangan,2026-03-31 05:47:00
+C412,Setuju kaprodi,2026-04-06 00:05:00
+C412,Terbit surat,2026-04-06 04:48:00
+C413,Ajukan,2026-02-28 17:39:00
+C413,Periksa berkas,2026-03-01 01:42:00
+C413,Cek keuangan,2026-03-01 17:52:00
+C413,Setuju wali,2026-03-01 20:26:00
+C413,Tolak,2026-03-01 20:34:00
+C414,Ajukan,2026-02-22 00:11:00
+C414,Periksa berkas,2026-02-22 04:36:00
+C414,Cek keuangan,2026-02-22 22:56:00
+C414,Setuju wali,2026-02-24 04:50:00
+C414,Setuju kaprodi,2026-02-26 18:34:00
+C414,Terbit surat,2026-02-27 01:25:00
+C415,Ajukan,2026-03-26 18:14:00
+C415,Periksa berkas,2026-03-27 13:38:00
+C415,Setuju wali,2026-03-29 05:12:00
+C415,Cek keuangan,2026-03-30 00:21:00
+C415,Tolak,2026-03-30 07:49:00
+C416,Ajukan,2026-03-01 11:27:00
+C416,Periksa berkas,2026-03-03 14:12:00
+C416,Perbaiki berkas,2026-03-03 20:47:00
+C416,Periksa berkas,2026-03-03 23:25:00
+C416,Cek keuangan,2026-03-04 09:02:00
+C416,Setuju wali,2026-03-06 02:33:00
+C416,Setuju kaprodi,2026-03-07 10:17:00
+C416,Terbit surat,2026-03-07 17:25:00
+C417,Ajukan,2026-03-28 02:41:00
+C417,Periksa berkas,2026-03-28 22:22:00
+C417,Perbaiki berkas,2026-03-31 05:30:00
+C417,Periksa berkas,2026-03-31 18:50:00
+C417,Cek keuangan,2026-03-31 20:12:00
+C417,Setuju wali,2026-04-01 09:58:00
+C417,Tolak,2026-04-02 13:57:00
+C418,Ajukan,2026-03-07 12:25:00
+C418,Periksa berkas,2026-03-08 23:10:00
+C418,Setuju wali,2026-03-11 08:16:00
+C418,Cek keuangan,2026-03-11 19:21:00
+C418,Setuju kaprodi,2026-03-15 21:40:00
+C418,Terbit surat,2026-03-16 03:48:00
+C419,Ajukan,2026-02-16 12:54:00
+C419,Periksa berkas,2026-02-18 04:28:00
+C419,Cek keuangan,2026-02-18 06:36:00
+C419,Setuju wali,2026-02-20 08:43:00
+C419,Setuju kaprodi,2026-02-20 13:56:00
+C419,Terbit surat,2026-02-20 22:31:00
+C420,Ajukan,2026-03-04 15:38:00
+C420,Periksa berkas,2026-03-05 04:34:00
+C420,Cek keuangan,2026-03-05 04:39:00
+C420,Setuju wali,2026-03-06 16:02:00
+C420,Setuju kaprodi,2026-03-09 00:38:00
+C420,Terbit surat,2026-03-09 14:12:00
+C421,Ajukan,2026-02-06 13:53:00
+C421,Periksa berkas,2026-02-07 09:50:00
+C421,Cek keuangan,2026-02-07 10:18:00
+C421,Setuju wali,2026-02-07 13:28:00
+C421,Setuju kaprodi,2026-02-07 19:27:00
+C421,Terbit surat,2026-02-08 11:05:00
+C422,Ajukan,2026-03-23 02:24:00
+C422,Periksa berkas,2026-03-23 14:33:00
+C422,Setuju wali,2026-03-24 06:24:00
+C422,Setuju kaprodi,2026-03-26 10:12:00
+C422,Terbit surat,2026-03-27 12:07:00
+C423,Ajukan,2026-03-26 06:11:00
+C423,Periksa berkas,2026-03-26 10:54:00
+C423,Cek keuangan,2026-03-26 15:39:00
+C423,Setuju wali,2026-03-28 07:57:00
+C423,Setuju kaprodi,2026-03-29 21:20:00
+C423,Terbit surat,2026-03-30 03:40:00
+C424,Ajukan,2026-03-09 03:09:00
+C424,Periksa berkas,2026-03-09 03:39:00
+C424,Cek keuangan,2026-03-09 05:09:00
+C424,Setuju wali,2026-03-10 10:24:00
+C424,Setuju kaprodi,2026-03-13 00:13:00
+C424,Terbit surat,2026-03-13 00:59:00
+C425,Ajukan,2026-02-13 10:48:00
+C425,Periksa berkas,2026-02-13 16:44:00
+C425,Perbaiki berkas,2026-02-15 15:35:00
+C425,Periksa berkas,2026-02-18 14:25:00
+C425,Cek keuangan,2026-02-21 14:11:00
+C425,Setuju wali,2026-02-22 16:08:00
+C425,Setuju kaprodi,2026-02-24 01:20:00
+C425,Terbit surat,2026-02-24 08:15:00
+C426,Ajukan,2026-03-28 00:34:00
+C426,Periksa berkas,2026-03-28 07:49:00
+C426,Cek keuangan,2026-03-28 07:54:00
+C426,Setuju wali,2026-03-30 15:13:00
+C426,Setuju kaprodi,2026-04-03 10:20:00
+C426,Terbit surat,2026-04-04 00:09:00
+C427,Ajukan,2026-03-06 07:07:00
+C427,Periksa berkas,2026-03-08 16:08:00
+C427,Cek keuangan,2026-03-09 05:24:00
+C427,Setuju wali,2026-03-10 01:56:00
+C427,Setuju kaprodi,2026-03-18 00:37:00
+C427,Terbit surat,2026-03-18 11:39:00
+C428,Ajukan,2026-03-22 18:59:00
+C428,Periksa berkas,2026-03-23 17:35:00
+C428,Cek keuangan,2026-03-23 22:19:00
+C428,Setuju wali,2026-03-24 12:29:00
+C428,Setuju kaprodi,2026-03-24 13:00:00
+C428,Terbit surat,2026-03-25 04:40:00
+C429,Ajukan,2026-02-03 23:32:00
+C429,Periksa berkas,2026-02-06 22:03:00
+C429,Perbaiki berkas,2026-02-09 18:10:00
+C429,Periksa berkas,2026-02-10 04:18:00
+C429,Perbaiki berkas,2026-02-10 09:06:00
+C429,Periksa berkas,2026-02-10 14:06:00
+C429,Cek keuangan,2026-02-10 14:14:00
+C429,Setuju wali,2026-02-11 03:19:00
+C429,Setuju kaprodi,2026-02-11 20:58:00
+C429,Terbit surat,2026-02-12 21:08:00
+C430,Ajukan,2026-03-14 07:15:00
+C430,Periksa berkas,2026-03-16 13:30:00
+C430,Cek keuangan,2026-03-17 11:10:00
+C430,Setuju wali,2026-03-19 08:12:00
+C430,Tolak,2026-03-20 05:38:00
+C431,Ajukan,2026-03-01 20:36:00
+C431,Periksa berkas,2026-03-02 05:57:00
+C431,Setuju wali,2026-03-02 20:43:00
+C431,Cek keuangan,2026-03-03 10:55:00
+C431,Setuju kaprodi,2026-03-03 13:14:00
+C431,Terbit surat,2026-03-03 16:27:00
+C432,Ajukan,2026-03-04 16:15:00
+C432,Periksa berkas,2026-03-06 00:04:00
+C432,Setuju wali,2026-03-06 08:24:00
+C432,Cek keuangan,2026-03-07 03:10:00
+C432,Setuju kaprodi,2026-03-12 00:57:00
+C432,Terbit surat,2026-03-12 09:35:00
+C433,Ajukan,2026-03-02 01:40:00
+C433,Periksa berkas,2026-03-04 04:02:00
+C433,Setuju wali,2026-03-04 17:34:00
+C433,Cek keuangan,2026-03-08 17:35:00
+C433,Setuju kaprodi,2026-03-12 18:24:00
+C433,Terbit surat,2026-03-12 21:28:00
+C434,Ajukan,2026-03-02 15:03:00
+C434,Periksa berkas,2026-03-05 06:08:00
+C434,Cek keuangan,2026-03-05 09:34:00
+C434,Setuju wali,2026-03-05 13:08:00
+C434,Setuju kaprodi,2026-03-06 14:30:00
+C434,Terbit surat,2026-03-07 18:02:00
+C435,Ajukan,2026-02-18 15:58:00
+C435,Periksa berkas,2026-02-19 00:01:00
+C435,Perbaiki berkas,2026-02-19 16:53:00
+C435,Periksa berkas,2026-02-19 19:52:00
+C435,Setuju wali,2026-02-20 17:16:00
+C435,Cek keuangan,2026-02-20 23:49:00
+C435,Setuju kaprodi,2026-02-21 09:16:00
+C435,Terbit surat,2026-02-21 20:15:00
+C436,Ajukan,2026-03-04 15:49:00
+C436,Periksa berkas,2026-03-04 22:38:00
+C436,Setuju wali,2026-03-08 19:59:00
+C436,Cek keuangan,2026-03-09 00:23:00
+C436,Setuju kaprodi,2026-03-10 23:15:00
+C436,Terbit surat,2026-03-11 10:05:00
+C437,Ajukan,2026-03-01 01:43:00
+C437,Periksa berkas,2026-03-02 10:55:00
+C437,Cek keuangan,2026-03-02 12:55:00
+C437,Setuju wali,2026-03-03 06:11:00
+C437,Tolak,2026-03-04 03:52:00
+C438,Ajukan,2026-03-08 05:21:00
+C438,Periksa berkas,2026-03-08 23:23:00
+C438,Setuju wali,2026-03-10 05:38:00
+C438,Setuju kaprodi,2026-03-10 14:03:00
+C438,Terbit surat,2026-03-10 16:48:00
+C439,Ajukan,2026-02-23 20:00:00
+C439,Periksa berkas,2026-02-28 17:24:00
+C439,Setuju wali,2026-03-02 03:50:00
+C439,Cek keuangan,2026-03-02 11:59:00
+C439,Tolak,2026-03-02 13:15:00
+C440,Ajukan,2026-02-04 16:52:00
+C440,Periksa berkas,2026-02-05 03:42:00
+C440,Cek keuangan,2026-02-05 06:28:00
+C440,Setuju wali,2026-02-05 22:05:00
+C440,Setuju kaprodi,2026-02-07 17:13:00
+C440,Terbit surat,2026-02-07 21:24:00
+C441,Ajukan,2026-03-24 04:26:00
+C441,Periksa berkas,2026-03-25 15:15:00
+C441,Cek keuangan,2026-03-26 01:56:00
+C441,Setuju wali,2026-03-26 13:29:00
+C441,Setuju kaprodi,2026-03-28 04:22:00
+C441,Terbit surat,2026-03-28 06:41:00
+C442,Ajukan,2026-03-23 03:53:00
+C442,Periksa berkas,2026-03-25 08:12:00
+C442,Cek keuangan,2026-03-25 10:29:00
+C442,Setuju wali,2026-03-29 10:49:00
+C442,Setuju kaprodi,2026-04-02 05:00:00
+C442,Terbit surat,2026-04-02 08:45:00
+C443,Ajukan,2026-03-20 12:08:00
+C443,Periksa berkas,2026-03-20 15:42:00
+C443,Cek keuangan,2026-03-20 16:36:00
+C443,Setuju wali,2026-03-23 15:58:00
+C443,Setuju kaprodi,2026-04-09 05:03:00
+C443,Terbit surat,2026-04-09 21:01:00
+C444,Ajukan,2026-03-18 10:38:00
+C444,Periksa berkas,2026-03-18 22:01:00
+C444,Setuju wali,2026-03-20 22:31:00
+C444,Cek keuangan,2026-03-21 03:20:00
+C444,Tolak,2026-03-21 07:55:00
+C445,Ajukan,2026-02-26 23:28:00
+C445,Periksa berkas,2026-02-27 18:31:00
+C445,Perbaiki berkas,2026-03-03 10:26:00
+C445,Periksa berkas,2026-03-05 18:53:00
+C445,Setuju wali,2026-03-06 10:29:00
+C445,Setuju kaprodi,2026-03-08 14:42:00
+C445,Terbit surat,2026-03-09 02:43:00
+C446,Ajukan,2026-03-16 12:43:00
+C446,Periksa berkas,2026-03-16 13:58:00
+C446,Cek keuangan,2026-03-16 18:13:00
+C446,Setuju wali,2026-03-19 01:03:00
+C446,Tolak,2026-03-19 11:14:00
+C447,Ajukan,2026-02-07 06:01:00
+C447,Periksa berkas,2026-02-07 21:25:00
+C447,Perbaiki berkas,2026-02-11 22:46:00
+C447,Periksa berkas,2026-02-13 00:57:00
+C447,Cek keuangan,2026-02-13 02:40:00
+C447,Setuju wali,2026-02-14 04:37:00
+C447,Setuju kaprodi,2026-02-19 11:12:00
+C447,Terbit surat,2026-02-19 13:30:00
+C448,Ajukan,2026-03-26 00:39:00
+C448,Periksa berkas,2026-03-27 10:05:00
+C448,Perbaiki berkas,2026-03-28 02:33:00
+C448,Periksa berkas,2026-03-28 14:45:00
+C448,Perbaiki berkas,2026-03-29 16:12:00
+C448,Periksa berkas,2026-03-29 17:45:00
+C448,Setuju wali,2026-04-01 16:59:00
+C448,Cek keuangan,2026-04-01 18:39:00
+C448,Setuju kaprodi,2026-04-17 00:56:00
+C448,Terbit surat,2026-04-17 21:40:00
+C449,Ajukan,2026-02-16 13:46:00
+C449,Periksa berkas,2026-02-17 10:49:00
+C449,Setuju wali,2026-02-18 10:12:00
+C449,Setuju kaprodi,2026-02-18 21:08:00
+C449,Terbit surat,2026-02-19 04:31:00
+C450,Ajukan,2026-03-14 16:57:00
+C450,Periksa berkas,2026-03-15 10:43:00
+C450,Cek keuangan,2026-03-15 18:32:00
+C450,Setuju wali,2026-03-16 16:34:00
+C450,Tolak,2026-03-18 11:52:00
+C451,Ajukan,2026-03-17 19:13:00
+C451,Periksa berkas,2026-03-18 04:59:00
+C451,Setuju wali,2026-03-18 13:25:00
+C451,Cek keuangan,2026-03-20 23:06:00
+C451,Setuju kaprodi,2026-03-20 23:14:00
+C451,Terbit surat,2026-03-21 11:46:00
+C452,Ajukan,2026-02-26 11:14:00
+C452,Periksa berkas,2026-02-26 11:35:00
+C452,Setuju wali,2026-02-27 07:56:00
+C452,Cek keuangan,2026-02-27 12:37:00
+C452,Setuju kaprodi,2026-02-27 17:29:00
+C452,Terbit surat,2026-03-01 15:52:00
+C453,Ajukan,2026-03-15 01:18:00
+C453,Periksa berkas,2026-03-16 22:33:00
+C453,Perbaiki berkas,2026-03-18 17:48:00
+C453,Periksa berkas,2026-03-18 23:22:00
+C453,Cek keuangan,2026-03-18 23:51:00
+C453,Setuju wali,2026-03-20 03:10:00
+C453,Setuju kaprodi,2026-03-23 16:21:00
+C453,Terbit surat,2026-03-23 17:27:00
+C454,Ajukan,2026-03-30 08:06:00
+C454,Periksa berkas,2026-03-31 06:59:00
+C454,Cek keuangan,2026-03-31 10:14:00
+C454,Setuju wali,2026-03-31 16:48:00
+C454,Setuju kaprodi,2026-04-03 23:44:00
+C454,Terbit surat,2026-04-04 07:13:00
+C455,Ajukan,2026-03-19 08:23:00
+C455,Periksa berkas,2026-03-20 04:23:00
+C455,Perbaiki berkas,2026-03-23 03:01:00
+C455,Periksa berkas,2026-03-23 03:33:00
+C455,Setuju wali,2026-03-23 17:05:00
+C455,Cek keuangan,2026-03-24 01:42:00
+C455,Setuju kaprodi,2026-03-24 17:16:00
+C455,Terbit surat,2026-03-25 13:47:00
+C456,Ajukan,2026-03-16 08:42:00
+C456,Periksa berkas,2026-03-16 12:53:00
+C456,Perbaiki berkas,2026-03-25 00:48:00
+C456,Periksa berkas,2026-03-25 21:28:00
+C456,Perbaiki berkas,2026-03-29 14:50:00
+C456,Periksa berkas,2026-03-29 19:57:00
+C456,Cek keuangan,2026-03-29 21:24:00
+C456,Setuju wali,2026-03-31 08:01:00
+C456,Setuju kaprodi,2026-04-05 04:01:00
+C456,Terbit surat,2026-04-05 06:06:00
+C457,Ajukan,2026-03-22 08:51:00
+C457,Periksa berkas,2026-03-22 16:25:00
+C457,Setuju wali,2026-03-22 20:58:00
+C457,Cek keuangan,2026-03-23 05:34:00
+C457,Setuju kaprodi,2026-03-23 12:38:00
+C457,Terbit surat,2026-03-23 13:59:00
+C458,Ajukan,2026-02-16 14:04:00
+C458,Periksa berkas,2026-02-17 08:55:00
+C458,Cek keuangan,2026-02-17 13:35:00
+C458,Setuju wali,2026-02-17 19:01:00
+C458,Setuju kaprodi,2026-02-17 20:48:00
+C458,Terbit surat,2026-02-17 22:48:00
+C459,Ajukan,2026-03-13 16:20:00
+C459,Periksa berkas,2026-03-16 04:25:00
+C459,Cek keuangan,2026-03-16 08:45:00
+C459,Setuju wali,2026-03-16 17:03:00
+C459,Setuju kaprodi,2026-03-17 10:39:00
+C459,Terbit surat,2026-03-17 11:33:00
+C460,Ajukan,2026-02-18 09:32:00
+C460,Periksa berkas,2026-02-19 03:41:00
+C460,Cek keuangan,2026-02-19 07:36:00
+C460,Setuju wali,2026-02-20 17:01:00
+C460,Setuju kaprodi,2026-02-21 01:36:00
+C460,Terbit surat,2026-02-21 02:34:00
+C461,Ajukan,2026-03-16 13:16:00
+C461,Periksa berkas,2026-03-17 04:18:00
+C461,Cek keuangan,2026-03-18 04:56:00
+C461,Setuju wali,2026-03-23 09:38:00
+C461,Setuju kaprodi,2026-03-27 03:55:00
+C461,Terbit surat,2026-03-27 17:48:00
+C462,Ajukan,2026-03-12 18:39:00
+C462,Periksa berkas,2026-03-12 20:31:00
+C462,Cek keuangan,2026-03-13 09:23:00
+C462,Setuju wali,2026-03-13 15:14:00
+C462,Setuju kaprodi,2026-03-15 20:08:00
+C462,Terbit surat,2026-03-16 06:04:00
+C463,Ajukan,2026-02-22 03:59:00
+C463,Periksa berkas,2026-02-22 04:15:00
+C463,Setuju wali,2026-02-24 09:21:00
+C463,Setuju kaprodi,2026-02-24 13:58:00
+C463,Terbit surat,2026-02-24 19:51:00
+C464,Ajukan,2026-03-23 14:03:00
+C464,Periksa berkas,2026-03-26 00:30:00
+C464,Cek keuangan,2026-03-26 01:57:00
+C464,Setuju wali,2026-03-26 19:12:00
+C464,Setuju kaprodi,2026-03-26 23:42:00
+C464,Terbit surat,2026-03-27 03:03:00
+C465,Ajukan,2026-03-23 02:49:00
+C465,Periksa berkas,2026-03-24 06:08:00
+C465,Cek keuangan,2026-03-24 07:09:00
+C465,Setuju wali,2026-03-24 09:29:00
+C465,Setuju kaprodi,2026-03-29 17:06:00
+C465,Terbit surat,2026-03-29 17:38:00
+C466,Ajukan,2026-02-21 12:18:00
+C466,Periksa berkas,2026-02-21 12:55:00
+C466,Perbaiki berkas,2026-02-21 13:09:00
+C466,Periksa berkas,2026-02-22 02:27:00
+C466,Cek keuangan,2026-02-22 09:14:00
+C466,Setuju wali,2026-02-23 06:41:00
+C466,Setuju kaprodi,2026-02-26 20:29:00
+C466,Terbit surat,2026-02-27 10:26:00
+C467,Ajukan,2026-03-29 18:21:00
+C467,Periksa berkas,2026-03-30 09:42:00
+C467,Perbaiki berkas,2026-03-30 18:57:00
+C467,Periksa berkas,2026-04-01 15:30:00
+C467,Perbaiki berkas,2026-04-03 01:30:00
+C467,Periksa berkas,2026-04-03 03:03:00
+C467,Cek keuangan,2026-04-03 06:56:00
+C467,Setuju wali,2026-04-04 22:15:00
+C467,Setuju kaprodi,2026-04-07 03:32:00
+C467,Terbit surat,2026-04-07 07:38:00
+C468,Ajukan,2026-03-06 09:43:00
+C468,Periksa berkas,2026-03-07 15:27:00
+C468,Setuju wali,2026-03-11 15:43:00
+C468,Cek keuangan,2026-03-11 20:03:00
+C468,Setuju kaprodi,2026-03-12 21:27:00
+C468,Terbit surat,2026-03-13 01:52:00
+C469,Ajukan,2026-03-11 02:13:00
+C469,Periksa berkas,2026-03-14 02:47:00
+C469,Cek keuangan,2026-03-14 02:51:00
+C469,Setuju wali,2026-03-14 13:17:00
+C469,Setuju kaprodi,2026-03-16 05:47:00
+C469,Terbit surat,2026-03-16 22:24:00
+C470,Ajukan,2026-03-02 11:08:00
+C470,Periksa berkas,2026-03-02 16:50:00
+C470,Setuju wali,2026-03-03 19:01:00
+C470,Cek keuangan,2026-03-03 22:14:00
+C470,Setuju kaprodi,2026-03-05 18:46:00
+C470,Terbit surat,2026-03-05 21:46:00
+C471,Ajukan,2026-03-02 16:07:00
+C471,Periksa berkas,2026-03-05 10:41:00
+C471,Setuju wali,2026-03-06 13:03:00
+C471,Cek keuangan,2026-03-06 18:37:00
+C471,Setuju kaprodi,2026-03-08 05:38:00
+C471,Terbit surat,2026-03-08 19:24:00
+C472,Ajukan,2026-02-15 02:23:00
+C472,Periksa berkas,2026-02-15 09:50:00
+C472,Perbaiki berkas,2026-02-17 07:44:00
+C472,Periksa berkas,2026-02-17 21:19:00
+C472,Cek keuangan,2026-02-18 08:13:00
+C472,Setuju wali,2026-02-20 07:20:00
+C472,Setuju kaprodi,2026-02-20 20:50:00
+C472,Terbit surat,2026-02-21 02:28:00
+C473,Ajukan,2026-03-11 22:01:00
+C473,Periksa berkas,2026-03-12 08:19:00
+C473,Cek keuangan,2026-03-12 14:35:00
+C473,Setuju wali,2026-03-12 14:57:00
+C473,Setuju kaprodi,2026-03-15 19:58:00
+C473,Terbit surat,2026-03-16 01:20:00
+C474,Ajukan,2026-03-14 08:39:00
+C474,Periksa berkas,2026-03-14 13:11:00
+C474,Cek keuangan,2026-03-14 21:43:00
+C474,Setuju wali,2026-03-15 01:22:00
+C474,Setuju kaprodi,2026-03-15 17:11:00
+C474,Terbit surat,2026-03-16 06:14:00
+C475,Ajukan,2026-03-16 03:56:00
+C475,Periksa berkas,2026-03-18 20:40:00
+C475,Cek keuangan,2026-03-18 21:13:00
+C475,Setuju wali,2026-03-19 08:09:00
+C475,Setuju kaprodi,2026-03-20 15:33:00
+C475,Terbit surat,2026-03-20 19:24:00
+C476,Ajukan,2026-03-08 10:56:00
+C476,Periksa berkas,2026-03-08 12:18:00
+C476,Perbaiki berkas,2026-03-12 11:00:00
+C476,Periksa berkas,2026-03-13 16:06:00
+C476,Cek keuangan,2026-03-14 16:23:00
+C476,Setuju wali,2026-03-15 11:26:00
+C476,Setuju kaprodi,2026-03-16 21:07:00
+C476,Terbit surat,2026-03-16 21:30:00
+C477,Ajukan,2026-02-13 21:05:00
+C477,Periksa berkas,2026-02-14 07:17:00
+C477,Setuju wali,2026-02-15 01:16:00
+C477,Cek keuangan,2026-02-15 10:07:00
+C477,Setuju kaprodi,2026-02-17 04:44:00
+C477,Terbit surat,2026-02-17 12:20:00
+C478,Ajukan,2026-02-23 19:39:00
+C478,Periksa berkas,2026-02-23 19:54:00
+C478,Cek keuangan,2026-02-24 08:10:00
+C478,Setuju wali,2026-02-24 16:00:00
+C478,Setuju kaprodi,2026-03-04 05:20:00
+C478,Terbit surat,2026-03-04 10:46:00
+C479,Ajukan,2026-03-08 15:02:00
+C479,Periksa berkas,2026-03-08 17:47:00
+C479,Perbaiki berkas,2026-03-10 18:51:00
+C479,Periksa berkas,2026-03-10 19:31:00
+C479,Setuju wali,2026-03-13 03:54:00
+C479,Cek keuangan,2026-03-13 04:37:00
+C479,Setuju kaprodi,2026-03-13 05:37:00
+C479,Terbit surat,2026-03-13 06:08:00
+C480,Ajukan,2026-02-25 21:34:00
+C480,Periksa berkas,2026-02-26 01:08:00
+C480,Setuju wali,2026-03-01 16:25:00
+C480,Cek keuangan,2026-03-02 16:47:00
+C480,Setuju kaprodi,2026-03-03 12:09:00
+C480,Terbit surat,2026-03-03 17:30:00
+C481,Ajukan,2026-03-30 03:31:00
+C481,Periksa berkas,2026-03-31 20:16:00
+C481,Setuju wali,2026-03-31 22:31:00
+C481,Cek keuangan,2026-04-01 05:01:00
+C481,Setuju kaprodi,2026-04-02 18:13:00
+C481,Terbit surat,2026-04-02 20:08:00
+C482,Ajukan,2026-03-31 20:16:00
+C482,Periksa berkas,2026-04-01 11:02:00
+C482,Cek keuangan,2026-04-03 10:59:00
+C482,Setuju wali,2026-04-04 15:13:00
+C482,Setuju kaprodi,2026-04-07 01:28:00
+C482,Terbit surat,2026-04-07 04:01:00
+C483,Ajukan,2026-03-06 05:33:00
+C483,Periksa berkas,2026-03-07 22:32:00
+C483,Perbaiki berkas,2026-03-08 03:46:00
+C483,Periksa berkas,2026-03-08 15:03:00
+C483,Cek keuangan,2026-03-09 06:00:00
+C483,Setuju wali,2026-03-11 03:45:00
+C483,Setuju kaprodi,2026-03-12 01:13:00
+C483,Terbit surat,2026-03-13 01:05:00
+C484,Ajukan,2026-03-27 17:10:00
+C484,Periksa berkas,2026-03-27 17:20:00
+C484,Cek keuangan,2026-03-27 20:05:00
+C484,Setuju wali,2026-03-30 12:42:00
+C484,Tolak,2026-03-30 18:38:00
+C485,Ajukan,2026-03-31 00:51:00
+C485,Periksa berkas,2026-03-31 06:44:00
+C485,Perbaiki berkas,2026-04-02 13:24:00
+C485,Periksa berkas,2026-04-03 08:36:00
+C485,Cek keuangan,2026-04-03 08:54:00
+C485,Setuju wali,2026-04-05 23:09:00
+C485,Setuju kaprodi,2026-04-15 01:51:00
+C485,Terbit surat,2026-04-15 02:04:00
+C486,Ajukan,2026-02-22 09:15:00
+C486,Periksa berkas,2026-02-22 14:36:00
+C486,Cek keuangan,2026-02-23 10:01:00
+C486,Setuju wali,2026-02-23 22:20:00
+C486,Setuju kaprodi,2026-02-24 02:00:00
+C486,Terbit surat,2026-02-24 08:44:00
+C487,Ajukan,2026-03-26 03:54:00
+C487,Periksa berkas,2026-03-26 04:59:00
+C487,Perbaiki berkas,2026-03-30 12:23:00
+C487,Periksa berkas,2026-03-30 13:21:00
+C487,Setuju wali,2026-04-01 02:56:00
+C487,Cek keuangan,2026-04-01 07:24:00
+C487,Setuju kaprodi,2026-04-01 18:01:00
+C487,Terbit surat,2026-04-01 19:16:00
+C488,Ajukan,2026-02-27 12:32:00
+C488,Periksa berkas,2026-03-01 02:50:00
+C488,Setuju wali,2026-03-04 09:29:00
+C488,Cek keuangan,2026-03-04 12:18:00
+C488,Setuju kaprodi,2026-03-05 21:29:00
+C488,Terbit surat,2026-03-06 02:12:00
+C489,Ajukan,2026-03-08 03:43:00
+C489,Periksa berkas,2026-03-08 03:56:00
+C489,Cek keuangan,2026-03-08 16:19:00
+C489,Setuju wali,2026-03-11 12:54:00
+C489,Setuju kaprodi,2026-03-12 22:49:00
+C489,Terbit surat,2026-03-12 22:50:00
+C490,Ajukan,2026-02-14 05:15:00
+C490,Periksa berkas,2026-02-14 07:55:00
+C490,Cek keuangan,2026-02-14 10:33:00
+C490,Setuju wali,2026-02-16 02:13:00
+C490,Setuju kaprodi,2026-02-24 18:16:00
+C490,Terbit surat,2026-02-24 19:41:00
+C491,Ajukan,2026-02-28 00:44:00
+C491,Periksa berkas,2026-02-28 15:45:00
+C491,Cek keuangan,2026-02-28 17:23:00
+C491,Setuju wali,2026-03-01 21:08:00
+C491,Setuju kaprodi,2026-03-01 23:11:00
+C491,Terbit surat,2026-03-02 00:25:00
+C492,Ajukan,2026-03-25 05:27:00
+C492,Periksa berkas,2026-03-25 21:36:00
+C492,Cek keuangan,2026-03-27 03:20:00
+C492,Setuju wali,2026-03-28 07:47:00
+C492,Setuju kaprodi,2026-03-28 14:25:00
+C492,Terbit surat,2026-03-28 15:56:00
+C493,Ajukan,2026-02-03 18:07:00
+C493,Periksa berkas,2026-02-04 01:43:00
+C493,Perbaiki berkas,2026-02-04 11:46:00
+C493,Periksa berkas,2026-02-07 05:55:00
+C493,Setuju wali,2026-02-09 10:15:00
+C493,Cek keuangan,2026-02-09 13:31:00
+C493,Setuju kaprodi,2026-02-12 14:57:00
+C493,Terbit surat,2026-02-13 03:14:00
+C494,Ajukan,2026-02-17 18:49:00
+C494,Periksa berkas,2026-02-18 01:45:00
+C494,Perbaiki berkas,2026-02-19 04:11:00
+C494,Periksa berkas,2026-02-19 06:42:00
+C494,Cek keuangan,2026-02-19 13:40:00
+C494,Setuju wali,2026-02-21 19:37:00
+C494,Setuju kaprodi,2026-02-23 15:41:00
+C494,Terbit surat,2026-02-23 23:39:00
+C495,Ajukan,2026-02-18 10:01:00
+C495,Periksa berkas,2026-02-19 13:17:00
+C495,Cek keuangan,2026-02-19 18:42:00
+C495,Setuju wali,2026-02-20 09:22:00
+C495,Setuju kaprodi,2026-02-20 15:46:00
+C495,Terbit surat,2026-02-20 18:50:00
+C496,Ajukan,2026-03-15 11:02:00
+C496,Periksa berkas,2026-03-15 13:43:00
+C496,Perbaiki berkas,2026-03-16 08:15:00
+C496,Periksa berkas,2026-03-18 05:31:00
+C496,Perbaiki berkas,2026-03-18 16:56:00
+C496,Periksa berkas,2026-03-19 00:29:00
+C496,Setuju wali,2026-03-26 08:38:00
+C496,Cek keuangan,2026-03-26 14:59:00
+C496,Setuju kaprodi,2026-03-27 01:23:00
+C496,Terbit surat,2026-03-27 03:29:00
+C497,Ajukan,2026-03-26 01:22:00
+C497,Periksa berkas,2026-03-26 04:40:00
+C497,Cek keuangan,2026-03-27 06:12:00
+C497,Setuju wali,2026-03-27 19:45:00
+C497,Setuju kaprodi,2026-04-04 12:50:00
+C497,Terbit surat,2026-04-04 14:03:00
+C498,Ajukan,2026-02-28 07:55:00
+C498,Periksa berkas,2026-02-28 21:27:00
+C498,Setuju wali,2026-03-02 16:11:00
+C498,Cek keuangan,2026-03-05 00:42:00
+C498,Setuju kaprodi,2026-03-05 22:06:00
+C498,Terbit surat,2026-03-06 01:30:00
+C499,Ajukan,2026-02-12 22:55:00
+C499,Periksa berkas,2026-02-14 09:48:00
+C499,Cek keuangan,2026-02-14 13:02:00
+C499,Setuju wali,2026-02-15 03:28:00
+C499,Setuju kaprodi,2026-02-15 05:35:00
+C499,Terbit surat,2026-02-15 09:31:00
+C500,Ajukan,2026-02-23 06:44:00
+C500,Periksa berkas,2026-02-24 03:22:00
+C500,Cek keuangan,2026-02-24 16:49:00
+C500,Setuju wali,2026-02-28 11:40:00
+C500,Setuju kaprodi,2026-02-28 12:11:00
+C500,Terbit surat,2026-02-28 16:58:00

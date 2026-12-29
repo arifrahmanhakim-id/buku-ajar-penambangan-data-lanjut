@@ -1,0 +1,9 @@
+26 titik awal, 7 hari per ramalan, pembagi MASE 18.33
+
+peramal                     MAE   MASE   hari 1  hari 7
+nilai terakhir             25.5   1.39     17.9    30.0
+tahun lalu                 25.6   1.40     25.8    27.2
+rata-rata 7 hari           19.3   1.05     20.5    25.4
+pemulusan eksponensial     22.3   1.22     15.9    29.3
+ARIMA(1,0,1) + musim       21.5   1.17     17.7    20.6
+gradient boosting          19.5   1.07     18.0    19.6

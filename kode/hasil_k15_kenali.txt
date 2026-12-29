@@ -1,0 +1,19 @@
+skala mel: 500 Hz = 607 mel, 1000 Hz = 1000 mel, 4000 Hz = 2146 mel, 8000 Hz = 2840 mel
+satu rekaman: 80000 cuplikan menjadi MFCC (498, 20) lalu 40 angka
+
+tetangga terdekat    akurasi 0.670
+random forest        akurasi 0.802
+SVM RBF              akurasi 0.810
+
+paling sulit: crackling_fire 0.68, clock_tick 0.72, chainsaw 0.75
+paling mudah: rooster 0.88, sneezing 0.90, crying_baby 0.95
+tertukar
+   crackling_fire dikira clock_tick 8x
+   chainsaw dikira helicopter 6x
+   clock_tick dikira crackling_fire 5x
+
+derau ditambahkan hanya pada data uji (SVM RBF)
+  SNR 30 dB  akurasi 0.790
+  SNR 20 dB  akurasi 0.662
+  SNR 10 dB  akurasi 0.380
+  SNR  0 dB  akurasi 0.122

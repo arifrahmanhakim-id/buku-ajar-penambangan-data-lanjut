@@ -1,0 +1,20 @@
+kueri: hidangan lezat
+  TF-IDF  0.35  Sangat cocok untuk bersantap bersama keluarga menikmati hidangan y
+  TF-IDF  0.26  Tempat yang indah dan romantis dengan pemandangan kota bandung den
+  vektor  0.89  Makanannya lezat: ayam goreng, tumis terong, sup ikan, tempe goren
+  vektor  0.87  Tong dji menyajikan aneka makan dan minuman, tidak hanya teh. Yang
+kueri: kendaraan mogok di jalan
+  TF-IDF  0.37  Lokasinya berada di jalan utama sehingga memudahkan kami untuk men
+  TF-IDF  0.25  Sudah lama saya ingin pergi jalan-jalan ke luar negeri
+  vektor  0.81  Bosan banget melihat sampah di ruas jalan kota palangkaraya
+  vektor  0.80  Tempat parkir terlalu sempit, sampai mobil harus dititipkan ke lah
+
+bagian dari lima teks terdekat yang sentimennya sama
+  TF-IDF      0.644
+  vektor kata 0.584
+  gabungan    0.645
+  acak        0.347
+
+kemiripan pasangan berlawanan pada vektor kata
+  baik dan buruk: 0.70
+  mahal dan murah: 0.85

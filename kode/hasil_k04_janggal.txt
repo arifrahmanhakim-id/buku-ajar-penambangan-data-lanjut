@@ -1,0 +1,5 @@
+jenis kejanggalan        z terbesar    LOF    isolation forest
+satu sensor rusak             1.00          0.91          0.20
+susunan mustahil              0.03          0.54          0.05
+
+80 baris buatan di antara 4000 baris asli, tebakan acak 0.02

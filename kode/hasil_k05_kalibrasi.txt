@@ -1,0 +1,12 @@
+model                    ROC-AUC   Brier   galat kalibrasi
+regresi logistik           0.901   0.105       0.033
+naive Bayes                0.858   0.175       0.164
+naive Bayes + kalibrasi    0.859   0.131       0.024
+
+peluang       naive Bayes            sesudah kalibrasi
+yang disebut  banyak  nyatanya putus  banyak  nyatanya putus
+0.0 - 0.2        895        0.15         635        0.08
+0.2 - 0.4         34        0.41         285        0.32
+0.4 - 0.6         16        0.38         140        0.41
+0.6 - 0.8         26        0.50         111        0.77
+0.8 - 1.0        357        0.73         157        0.90

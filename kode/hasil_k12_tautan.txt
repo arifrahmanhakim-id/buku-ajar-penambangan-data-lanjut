@@ -1,0 +1,8 @@
+pengembang 3801, tautan 91430, kepadatan 0.0127
+
+cara                  ROC-AUC   tepat pada 500 teratas
+tetangga bersama        0.849           0.98
+Jaccard                 0.702           0.88
+Adamic-Adar             0.865           0.98
+hasil kali derajat      0.802           0.97
+tautan yang hilang tanpa tetangga bersama: 3.2%

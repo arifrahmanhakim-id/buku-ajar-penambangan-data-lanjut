@@ -1,0 +1,15 @@
+latih 2488, validasi 830, uji 1106
+
+laju    pohon terbaik   validasi     uji   uji pada pohon ke-1000
+0.3             20        0.383    0.373         0.726
+0.1             65        0.377    0.366         0.453
+0.03           264        0.372    0.364         0.378
+
+laju 0,1              10      50     100     300    1000
+rugi latih         0.426   0.325   0.290   0.210   0.086
+rugi validasi      0.446   0.380   0.379   0.402   0.482
+
+random forest   pohon   akurasi OOB   akurasi uji
+                   25       0.839         0.845
+                  100       0.848         0.848
+                  400       0.852         0.847

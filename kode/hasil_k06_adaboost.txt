@@ -1,0 +1,9 @@
+putaran 1: x < 2.5 dijawab +1, galat 0.300, bobot suara 0.424, salah di x = [6, 7, 8]
+   bobot titik 0.071 0.071 0.071 0.071 0.071 0.071 0.167 0.167 0.167 0.071
+   gabungan salah pada 3 titik
+putaran 2: x < 8.5 dijawab +1, galat 0.214, bobot suara 0.650, salah di x = [3, 4, 5]
+   bobot titik 0.045 0.045 0.045 0.167 0.167 0.167 0.106 0.106 0.106 0.045
+   gabungan salah pada 3 titik
+putaran 3: x < 5.5 dijawab -1, galat 0.182, bobot suara 0.752, salah di x = [0, 1, 2, 9]
+   bobot titik 0.125 0.125 0.125 0.102 0.102 0.102 0.065 0.065 0.065 0.125
+   gabungan salah pada 0 titik

@@ -1,0 +1,6 @@
+contoh kecil 400 mahasiswa, putus kuliah 31.0%, data uji 80 orang, 200 kali undian
+
+acak biasa  bagian putus kuliah di data uji 11.2% sampai 41.2%
+            recall 0.62 (simpangan 0.089)
+berstrata   bagian putus kuliah di data uji 31.2% sampai 31.2%
+            recall 0.60 (simpangan 0.084)
